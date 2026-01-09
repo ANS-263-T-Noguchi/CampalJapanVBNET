@@ -1,0 +1,1320 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<doc>
+  <assembly>
+    <name>GrapeCity.ActiveReports.Design.Win.v9</name>
+  </assembly>
+  <members>
+    <member name="T:GrapeCity.ActiveReports.Design.ITrackSelectionService">
+      <summary>ホスト環境に選択の変更関連のイベントを伝播することを許可する共通のインタフェースを定義します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.IVsPackageIntegration">
+      <summary>VSPackage統合サービスのインターフェイスを提供します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.ITrackSelectionService.OnSelectChange">
+      <summary>現在選択されているコンテナが変更されたことを報告します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.ITrackSelectionService.RefreshPropertyBrowser">
+      <summary>プロパティブラウザ内のすべてのプロパティを更新します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.ITrackSelectionService.ShowFrame">
+      <summary>ホスティングウィンドウフレームを活性化することによって、フォーカスまたはコマンドのルーティングが正しく更新されているか確認します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.ITrackSelectionService.SelectionChange">
+      <summary>現在の選択コンテナの状態が変更されるときに発生します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.IVsPackageIntegration.GetStyleSheets">
+      <summary>スタイルシートを返します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.IVsPackageIntegration.OnDebugModeChanged(GrapeCity.ActiveReports.Design.DebugMode)">
+      <summary>デバッグモードが変更されたときに呼び出される機能を設定します。</summary>
+      <param name="dbgmodeNew">新しいデバッグモードを示す、DebugMode構造体の値です。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.IVsPackageIntegration.OnSolutionBuilding">
+      <summary>ソリューションのビルドアクションが初期化される前に呼び出される機能を設定します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.ContextMenuTypes">
+      <summary>このソースオブジェクトに対して開かれるメニューの種類を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ContextMenuTypes.Section">
+      <summary>セクションポップアップメニュー。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ContextMenuTypes.Control">
+      <summary>コントロールポップアップメニュー。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ContextMenuTypes.Report">
+      <summary>レポートオブジェクトポップアップメニュー</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ContextMenuTypes.RichText">
+      <summary>リッチテキストポップアップメニュー。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ContextMenuTypes.Page">
+      <summary>ページポップアップメニュー。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ContextMenuTypes.PageTab">
+      <summary>ページタブポップアップメニユー。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.DebugMode">
+      <summary>デバッグのタイプを示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DebugMode.Design">
+      <summary>設計時のデバッグ。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DebugMode.Break">
+      <summary>実行時にブレークでのデバッグ。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DebugMode.Run">
+      <summary>実行時のデバッグ。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.DesignerAction">
+      <summary>デザイナで有効なアクションの種類です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FileOpen">
+      <summary>ファイル：開く</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FileSave">
+      <summary>ファイル：保存</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.ReportSettings">
+      <summary>ファイル：レポート設定</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.EditCut">
+      <summary>編集：切り取り</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.EditPaste">
+      <summary>編集：貼り付け</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.EditCopy">
+      <summary>編集：コピー</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.EditUndo">
+      <summary>編集：元に戻す</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.EditRedo">
+      <summary>編集：繰り返し</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.EditDelete">
+      <summary>編集：削除</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.InsertReportHF">
+      <summary>編集：レポートヘッダ／フッタの挿入</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.InsertPageHF">
+      <summary>編集：ページヘッダ／フッタの挿入</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.InsertGroupHF">
+      <summary>編集：グループヘッダ／フッタの挿入</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.ReorderGroups">
+      <summary>編集：グループの並べ替え</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.InsertRTFField">
+      <summary>編集：RTFフィールドの挿入</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.DataSourceSetup">
+      <summary>表示：データソースのセットアップ</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.ToggleViewGrid">
+      <summary>［ライン］を有効・無効にします。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.GridMode">
+      <summary>グリッドモードを切り替えます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.ToggleDimensionLines">
+      <summary>ガイドラインを有効・無効にします。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.EditScript">
+      <summary>表示：スクリプトコードエディタの表示</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.ToggleSnapToGrid">
+      <summary>［グリッド］を有効・無効にします。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.ToggleSnapToLines">
+      <summary>［スナップライン］を有効・無効にします。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatAlignLeft">
+      <summary>書式設定：コントロールを左に揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatAlignRight">
+      <summary>書式設定：コントロールを右に揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatAlignCenter">
+      <summary>書式設定：コントロールを横中央に揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatAlignTop">
+      <summary>書式設定：コントロールを上に揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatAlignMiddle">
+      <summary>書式設定：コントロールを縦中央に揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatAlignBottom">
+      <summary>書式設定：コントロールを下に揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatAlignToGrid">
+      <summary>書式設定：コントロールをグリッドに合わせる</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatCenterHorizontally">
+      <summary>書式設定：複数選択時、最後に選択したコントロールのX軸中央に揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatCenterVertically">
+      <summary>書式設定：複数選択時、最後に選択したコントロールのY軸中央に揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatSizeSameWidth">
+      <summary>書式設定：コントロールを同じ幅に揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatSizeSameHeight">
+      <summary>書式設定：コントロールを同じ高さに揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatSizeBoth">
+      <summary>書式設定：コントロールを同じサイズに揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatSpaceEquallyVertical">
+      <summary>書式設定：コントロールの垂直間隔を均等にする</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatSpaceIncreaseVertical">
+      <summary>書式設定：垂直間隔を広くする</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatSpaceDecreaseVertical">
+      <summary>書式設定：垂直間隔を狭くする</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatSpaceEquallyHorizontal">
+      <summary>書式設定：コントロールの水平間隔を均等にする</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatSpaceIncreaseHorizontal">
+      <summary>書式設定：水平間隔を広くする</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatSpaceDecreaseHorizontal">
+      <summary>書式設定：水平間隔を狭くする</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatSpaceRemoveHorizontal">
+      <summary>書式設定：水平間隔を削除する</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatSpaceRemoveVertical">
+      <summary>書式設定：垂直間隔を削除する</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatOrderBringToFront">
+      <summary>書式設定：コントロールを前面に移動</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatOrderSendToBack">
+      <summary>書式設定：コントロールを背面に移動</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatLockControls">
+      <summary>書式設定：コントロールのサイズと位置を固定</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatStyle">
+      <summary>書式設定：スタイル</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatFontName">
+      <summary>書式設定：フォント名</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatFontSize">
+      <summary>書式設定：フォントサイズ</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatFontBold">
+      <summary>書式設定：太字</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatFontItalic">
+      <summary>書式設定：斜体</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatFontUnderline">
+      <summary>書式設定：下線</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatTextAlignLeft">
+      <summary>書式設定：テキストを左に揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatTextAlignCenter">
+      <summary>書式設定：テキストを中央に揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatTextAlignRight">
+      <summary>書式設定：テキストを右に揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatTextAlignJustify">
+      <summary>書式設定：複数行のテキストを均等割り付け</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatTextAlignTop">
+      <summary>書式設定：テキストを上に揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatTextAlignMiddle">
+      <summary>書式設定：テキストを縦中央に揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatTextAlignBottom">
+      <summary>書式設定：テキストを下に揃える</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatForeColor">
+      <summary>書式設定：前景色</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatBackColor">
+      <summary>書式設定：背景色</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatLineStyle">
+      <summary>書式設定：線のスタイル</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatLineColor">
+      <summary>書式設定：線の色</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatBorder">
+      <summary>書式設定：罫線</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatRTFBullets">
+      <summary>書式設定：箇条書きのスタイル</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatRTFIndent">
+      <summary>書式設定：テキストのインデント</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatRTFOutdent">
+      <summary>書式設定：テキストのアウトデント</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.EditOleObject">
+      <summary>編集：OLEオブジェクト</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.EnableChartWizard">
+      <summary>グラフウィザードを有効にします。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.EditDesigner">
+      <summary>表示：デザイナの表示</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.EditPreview">
+      <summary>表示：プレビューの表示</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.OpenOutputFormatDialog">
+      <summary>[OutputFormat]ダイアログを開く。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatSizeToGrid">
+      <summary>書式設定：コントロールのサイズをグリッドマークに合わせます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.NewReport">
+      <summary>
+        <strong>[新規レポートの作成]</strong>ダイアログを開く。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.SelectAll">
+      <summary>レポートのすべてのコントロールを選択します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.ZoomIn">
+      <summary>レポートのデザイン画面を拡大します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.ZoomOut">
+      <summary>レポートのデザイン画面を縮小します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.ZoomActual">
+      <summary>ズームをリセットします。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.ZoomValue">
+      <summary>レポートデザイン画面のズーム値を設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.BordersNone">
+      <summary>枠なし。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.BordersAll">
+      <summary>すべての罫線を設定します</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.BorderTop">
+      <summary>上罫線を設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.BorderBottom">
+      <summary>下罫線を設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.BorderLeft">
+      <summary>左罫線を設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.BorderRight">
+      <summary>右罫線を設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatBringToFront">
+      <summary>コントロールをZオーダーの前面に移動します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.FormatSendToBack">
+      <summary>コントロールをZオーダーの背面に移動します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.ReportParams">
+      <summary>ページレポートの<strong>［パラメータ］</strong>ダイアログを表示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.ReportImages">
+      <summary>ページレポートの<strong>［画像］</strong>ダイアログを開く。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.ReportProperties">
+      <summary>ページレポートの［全般］ダイアログを開く。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.SetMasterReport">
+      <summary>RDLレポートのマスターレポートを設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.PageHeader">
+      <summary>CPLレポートのページヘッダーを追加または削除します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.PageFooter">
+      <summary>CPLレポートのページフッターを追加または削除します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.ConvertToMaster">
+      <summary>RDLレポートをRDLマスターレポートに変換します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.MouseModeSelect">
+      <summary>選択モードを設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.MouseModePan">
+      <summary>パンモードを設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.ForeColorDlg">
+      <summary>前景色のエディタを開きます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.BackColorDlg">
+      <summary>背景色のエディタを開きます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.AddLayer">
+      <summary>新しいレイヤーを追加してアクティブにする。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.DeleteLayer">
+      <summary>アクティブレイヤーを削除します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.LayerSendToBack">
+      <summary>アクティブレイヤーのすべてのコントロールを背面に移動する</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.LayerBringToFront">
+      <summary>アクティブレイヤーのすべてのコントロールを前面に移動する</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.LayerSetActive">
+      <summary>アクティブレイヤーを設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.OpenReportFromServer">
+      <summary>［サーバーから開く］レポートダイアログを表示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerAction.SaveReportToServer">
+      <summary>［サーバーに保存］レポートダイアログを表示します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.DesignerReportType">
+      <summary>利用可能なレポートの種類。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerReportType.Section">
+      <summary>セクションレポートの種類を指定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerReportType.Page">
+      <summary>ページレポートの種類を指定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerReportType.Rdl">
+      <summary>RDLレポートの種類を指定します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.DesignerTab">
+      <summary>デザイナタブの種類を指定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerTab.Designer">
+      <summary>［デザイナ］タブ。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerTab.Script">
+      <summary>［スクリプト］タブ。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerTab.Preview">
+      <summary>［プレビュー］タブ。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.DesignerToolStrips">
+      <summary>デザイナで使用するツールストリップの種類を表す列挙体。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerToolStrips.All">
+      <summary>すべてのツールストリップ。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerToolStrips.Menu">
+      <summary>
+        <para>メニューツールストリップ。次のツールが含まれます。<br />
+［ファイル］メニュー：新規作成、開く、名前を付けて保存。<br />
+［編集］メニュー：元に戻す、やり直し、切り取り、コピー、貼り付け。<br />
+［レポート］メニュー：レポートのパラメータ、画像の埋め込み、レポートのプロパティ、ビュー（デザイナ、スクリプト、プレビュー）<br /></para>
+      </summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerToolStrips.Report">
+      <summary>
+        <para>レポートツールストリップ。次のツールが含まれます。新規作成、開く、名前を付けて保存。<br /></para>
+      </summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerToolStrips.Edit">
+      <summary>
+        <para>編集ツールストリップ。次のツールが含まれます。切り取り、コピー、貼り付け。</para>
+      </summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerToolStrips.Undo">
+      <summary>
+        <para>元に戻すツールストリップ。次のツールが含まれます。元に戻す、やり直し。</para>
+      </summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerToolStrips.Zoom">
+      <summary>
+        <para>ズームツールストリップ。次のツールが含まれます。縮小、拡大、ズーム、実際の大きさ。</para>
+      </summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerToolStrips.Format">
+      <summary>
+        <para>書式ツールストリップ。次のツールが含まれます。フォント、フォントサイズ、太字、斜体、下線、前景色、背景色、左揃え、中央揃え、右揃え、両端揃え、箇条書き、インデント、インデント解除。</para>
+      </summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerToolStrips.Layout">
+      <summary>
+        <para>
+レイアウトツールストリップ。次のツールが含まれます。グリッドに合わせて整列、左揃え、右揃え、上揃え、上下中央整列、下揃え、幅を揃える、高さを揃える、同じサイズに揃える、グリッドのサイズに揃える、左右の間隔を均等にする、左右の間隔を広くする、左右の間隔を狭くする、左右の間隔を削除する、上下の間隔を均等にする、上下の間隔を広くする、上下の間隔を狭くする、上下の間隔を削除する、最前面へ移動、最背面へ移動。</para>
+      </summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.DesignerToolStrips.Borders">
+      <summary>罫線ツールストリップ。次のツールが含まれます。罫線なし、すべての罫線、上罫線、下罫線、左罫線、右罫線。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.ExitType">
+      <summary>ユーザーが編集モードを終了する際の動作を指定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ExitType.Save">
+      <summary>編集モードで行われた変換を保存します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ExitType.Cancel">
+      <summary>コントロールを元の状態に戻ります。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.GridMode">
+      <summary>デザイナ面に描画するグリッドのタイプを指定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.GridMode.Dots">
+      <summary>ドット形式のグリッドを指定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.GridMode.Lines">
+      <summary>ライン形式のグリッドを指定します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.LayoutChangeType">
+      <summary>レポートレイアウトの設定変更の種類です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.LayoutChangeType.ControlAdd">
+      <summary>コントロールが追加されています。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.LayoutChangeType.ControlDelete">
+      <summary>コントロールが削除されています。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.LayoutChangeType.ControlMove">
+      <summary>コントロールが移動されています。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.LayoutChangeType.ControlSize">
+      <summary>コントロールのサイズが変更されています。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.LayoutChangeType.ControlZOrder">
+      <summary>コントロールのZOrderが変更されています。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.LayoutChangeType.SectionAdd">
+      <summary>セクションが追加されています。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.LayoutChangeType.SectionSize">
+      <summary>セクションのサイズが変更されています。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.LayoutChangeType.SectionDelete">
+      <summary>セクションが削除されています。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.LayoutChangeType.SectionMove">
+      <summary>セクションが移動されています。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.LayoutChangeType.ReportClear">
+      <summary>レポートがクリアされています。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.LayoutChangeType.ReportLoad">
+      <summary>レポートがロードされています。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.LayoutChangeType.ReportSize">
+      <summary>レポートのサイズが変更されています。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.LayoutMode">
+      <summary>コントロールをレポートのデザイナにレイアウトするモードを表す列挙体。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.LayoutMode.None">
+      <summary>コントロールを自由に移動できます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.LayoutMode.SnapGrid">
+      <summary>コントロールをグリッドに合わせます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.LayoutMode.SnapLines">
+      <summary>他のコントロールとの位置合わせる線にコントロールを合わせます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.LayoutMode.DimHelperLines">
+      <summary>ガイドラインのレイアウトモードを指定します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.MeasurementUnits">
+      <summary>ルーラの計測単位を取得または設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.MeasurementUnits.Inches">
+      <summary>インチ単位</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.MeasurementUnits.Metric">
+      <summary>センチ単位</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.MeasurementUnits.System">
+      <summary>システムで指定した単位</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.MeasurementUnits.Point">
+      <summary>ポイント単位</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.MouseMode">
+      <summary>利用できるデザイナMouseModeの種類。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.MouseMode.Select">
+      <summary>選択モード</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.MouseMode.Pan">
+      <summary>パンモード</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.ReportExplorerNodes">
+      <summary>レポートエクスプローラに表示するノードを示す列挙体。デフォールトで表示されるすべてのノードを表示しない場合に、VisibleNodesプロパティと共にこの列挙体値を使用します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ReportExplorerNodes.None">
+      <summary>すべてのノードを非表示にします。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ReportExplorerNodes.DataSourceAndFields">
+      <summary>[データソース]および[フィールド]ノードを表示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ReportExplorerNodes.Parameters">
+      <summary>[パラメータ]ノードを表示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ReportExplorerNodes.Settings">
+      <summary>[レポートの設定]ノードを表示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ReportExplorerNodes.All">
+      <summary>すべてのノードを表示します。これはデフォルトの値です。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.SelectionType">
+      <summary>LayoutChangingイベント発生時の選択の種類を表す列挙体</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.SelectionType.Report">
+      <summary>レポート全体が選択されている場合</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.SelectionType.ReportSection">
+      <summary>レポートヘッダ／フッタが選択されている場合</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.SelectionType.PageSection">
+      <summary>追加、および削除のためにページヘッダ／フッタが選択されている場合</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.SelectionType.GroupSection">
+      <summary>追加、および削除のためにグループヘッダ／フッタが選択されている場合</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.SelectionType.Section">
+      <summary>サイズ調整や単独のセクションにおける他の変更のために、いずれかのセクションが選択されている場合</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.SelectionType.Control">
+      <summary>変更のためにコントロールが選択されている場合</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.ToolPanelButton">
+      <summary>デザイナ上でToolPanelButtonコントロールの表示を制御します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ToolPanelButton.None">
+      <summary>全てのボタンを非表示にします。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ToolPanelButton.All">
+      <summary>すべてのボタンを表示・非表示にします。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ToolPanelButton.DimensionLines">
+      <summary>ガイドラインボタンを表示・非表示にします。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ToolPanelButton.GridMode">
+      <summary>［グリッド線の非表示］ボタン、［ドット］ボタン、［副グリッド線］ボタンを表示・非表示にします。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ToolPanelButton.SnapGrid">
+      <summary>［グリッド線にスナップ］ボタンを表示・非表示にします。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ToolPanelButton.SnapLines">
+      <summary>［スナップライン］ボタンを表示・非表示にします。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ToolPanelButton.MouseMode">
+      <summary>［選択モード］ボタン、［パンモード］ボタンを表示・非表示にします。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Design.ToolPanelButton.ZoomSlider">
+      <summary>［ズームバー］を表示・非表示にします。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.ChartDataSourceClickedEventArgs">
+      <summary>Designer.ChartDataSourceClickedイベントにデータを提供します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.ContextMenuOpenArgs">
+      <summary>ContextMenuOpenArgsクラスは、ContextMenuOpenイベントに必要なデータを提供します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.DataSourceIconClickedEventArgs">
+      <summary>Datasourceアイコンがクリックされた時、このクラスは、DialogResultから値を取得します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.DataSourceIconClickEventArgs">
+      <summary>DatasourceIconClickEventArgsは、デフォルトのDatasourDatasourceさせないようにするキャンセル値を保持します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.Designer">
+      <summary>Designerクラスは、デザイナコントロールの基本クラスです。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.DesignerTabChangedEventArgs">
+      <summary>アクティブタブの情報を持ちます。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.EditModeEnteringEventArgs">
+      <summary>このクラスは、ユーザーが編集モードに入ったとき、内容が編集されるコントロールのタイプを取得します。これによって、指定されているコントロールタイプの編集をキャンセルすることが可能です。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.EditModeExitEventArgs">
+      <summary>このクラスは、ユーザーが編集モードを終了した後に、編集されたコントロールのタイプを取得します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.LayerList">
+      <summary>ActiveReports レイヤー一覧を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.LayerSelectionChangedEventArgs">
+      <summary>レイヤー一覧のSelectionChangedイベントのデータを提供します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.LayoutChangedArgs">
+      <summary>LayoutChangedArgsクラスは、LayoutChangedイベントに必要なデータを提供します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.LayoutChangingArgs">
+      <summary>LayoutChangingArgsクラスは、LayoutChangingイベントに必要なデータを提供します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.Selection">
+      <summary>レポートレイアウトで現在選択されているアイテムを示します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.UndoManager">
+      <summary>UndoManagerクラスを使用すると、変更を元に戻したり、繰り返したりできます。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.ChartDataSourceClickedEventArgs.#ctor(GrapeCity.ActiveReports.SectionReportModel.ChartControl)">
+      <summary>ChartDataSourceClickedEventArgsクラスの新しいインスタンスを初期化します。</summary>
+      <param name="control">クリックされたデータソースアイコンを制御する。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.ChartDataSourceClickedEventArgs.Cancel">
+      <summary>デフォルトアクションをスキップするかどうか設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.ChartDataSourceClickedEventArgs.Chart">
+      <summary>
+        <para>コントロールへのアクセスを提供します。</para>
+      </summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.ContextMenuOpenArgs.Cancel">
+      <summary>デフォルトメニューハンドラをキャンセルするかどうかを決定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.ContextMenuOpenArgs.MenuType">
+      <summary>このソースオブジェクトに対して開かれるメニューの種類を示します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.ContextMenuOpenArgs.Source">
+      <summary>このメニューを開くオブジェクトへの参照。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.DataSourceIconClickedEventArgs.#ctor(System.Windows.Forms.DialogResult)">
+      <summary>DatasourceIconClickedEventArgsクラスの新しいインスタンスを初期化します。</summary>
+      <param name="dialogResult">ダイアログから返されたDialogResult列挙値。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.DataSourceIconClickedEventArgs.DialogResult">
+      <summary>Datasourceダイアログから値を取得します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.DataSourceIconClickEventArgs.#ctor">
+      <summary>DatasourceClickEventArgsクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.DataSourceIconClickEventArgs.Cancel">
+      <summary>デフォルトのDatasourceダイアログを表示するかどうかを決定します。値が <strong>True</strong> に設定されている場合、デザイナコントロールでDatasourceアイコンがクリックされたときDatasourceダイアログは開きません。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.#ctor">
+      <summary>Designerクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.#ctor">
+      <summary>Designerクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.CreateToolStrips(GrapeCity.ActiveReports.Design.DesignerToolStrips[])">
+      <summary>ToolStripまたはToolStripContainerコントロール内にActiveReports ツールストリップを作成します。</summary>
+      <param name="strips">ツールストリップの作成のために使用されるToolStripまたはToolStripContainerコントロール。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.Dispose">
+      <summary>Designerインスタンスをメモリから解放します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.ExecuteAction">
+      <summary>指定したDesignerActionコマンドを実行します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.LoadReport">
+      <summary>既存のXML形式のレポートレイアウトをデザイナにロードします。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.LoadReportFromServer(System.String@)">
+      <summary>レポートをActiveReports Serverから読み込みます。</summary>
+      <returns>フォームを開く時の結果を返します。</returns>
+      <param name="reportName">レポートが開いてない場合は、レポート名またはnullです。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.NewReport">
+      <summary>デザイナを新しいレポートレイアウトで初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.PointToSection(System.Object,System.Drawing.Point)">
+      <summary>指定したセクション内の指定したポイントの画面座標を返します。</summary>
+      <returns>セクション内のポイント。</returns>
+      <param name="section">
+        <span style="TEXT-TRANSFORM: none; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; DISPLAY: inline !important; FONT: 13px arial, sans-serif; WHITE-SPACE: normal; FLOAT: none; LETTER-SPACING: normal; COLOR: rgb(34,34,34); WORD-SPACING: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px">
+指定されたポイントを含むセクシ</span>
+        <wbr style="TEXT-TRANSFORM: none; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; FONT: 13px arial, sans-serif; WHITE-SPACE: normal; LETTER-SPACING: normal; COLOR: rgb(34,34,34); WORD-SPACING: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px" />
+        <span style="TEXT-TRANSFORM: none; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; DISPLAY: inline !important; FONT: 13px arial, sans-serif; WHITE-SPACE: normal; FLOAT: none; LETTER-SPACING: normal; COLOR: rgb(34,34,34); WORD-SPACING: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px">ョン。</span>
+      </param>
+      <param name="point">デザイナーの座標内のポイント。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.QueryActionChecked(GrapeCity.ActiveReports.Design.DesignerAction)">
+      <summary>１つまたは複数コマンドのチェックステータスをオブジェクトに問い合わせます。</summary>
+      <param name="action">DesignerActionの種類。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.QueryActionEnabled(GrapeCity.ActiveReports.Design.DesignerAction)">
+      <summary>１つまたは複数の有効ステータスをオブジェクトに問い合わせます。</summary>
+      <returns>有効なステータスがtrueの場合はtrue、そうでない場合はfalseを返します。</returns>
+      <param name="action">DesignerActionの種類。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.SaveReport">
+      <summary>レポートXMLレイアウトを指定した名前のファイルに保存します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.SaveReportToServer">
+      <summary>レポートをActiveReports Serverに保存します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.SectionAt(System.Drawing.Point)">
+      <summary>指定した画面位置のActiveReports.Sectionを返します。</summary>
+      <returns>
+        <para>object。</para>
+      </returns>
+      <param name="point">画面のポイント。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.Dispose">
+      <summary>デザイナが参照しているオブジェクトを破棄します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.ExecuteAction(GrapeCity.ActiveReports.Design.DesignerAction)">
+      <summary>指定したDesignerActionコマンドを実行します。カスタムツールバーやメニューを実装する場合は、このメソッドを使用することができます。このメソッドは、ツールバーまたはメニュー項目への応答でレポートアクションを実行します。</summary>
+      <param name="action">DesignerAction</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.LoadReport(System.IO.FileInfo)">
+      <summary>指定したファイル名から既存のレポートXMLレイアウトをデザイナにロードします。</summary>
+      <param name="file">セクションレポートまたはページレポートを持つファイル</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.LoadReport(System.IO.Stream)">
+      <summary>指定したストリームからレポートレイアウトをロードします。</summary>
+      <param name="stream">レポートレイアウトを含むStreamオブジェクトを示します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.LoadReport(System.Xml.XmlReader,GrapeCity.ActiveReports.Design.DesignerReportType)">
+      <summary>既存のレポートXMLレイアウトをデザイナにロードします。</summary>
+      <param name="reader">セクションまたはページレポートを含むリーダー。</param>
+      <param name="type">ページレポートまたはセクションレポート</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.NewReport">
+      <summary>デザイナを新しいレポートレイアウトで初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.NewReport(GrapeCity.ActiveReports.Design.DesignerReportType)">
+      <summary>型を指定してデザイナを新しいレポートレイアウトで初期化します。</summary>
+      <param name="type">ページレポートまたはセクションレポート</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.SaveReport(System.IO.FileInfo)">
+      <summary>レポートXMLレイアウトを指定したファイル名に保存します。</summary>
+      <param name="file">レポートレイアウトが含まれるファイルオブジェクトを指定します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.SaveReport(System.IO.Stream)">
+      <summary>レポートレイアウトを指定したストリームに保存します。</summary>
+      <param name="stream">レポートレイアウトを保存するStreamオブジェクトを示します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Designer.SaveReport(System.Xml.XmlWriter)">
+      <summary>レポートのXMLレイアウトをライターに保存します。</summary>
+      <param name="writer">レポートを保存するためのwriter.</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.ColorTheme">
+      <summary>デザイナのテーマ色を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.DesignerUnits">
+      <summary>デザイナーの測定単位を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.DrawGrid">
+      <summary>デザイナでグリッドを表示するかどうかを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.EnableOleObject">
+      <summary>Visual StudioのツールボックスでOleObjectを有効または無効にします。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.EnablePreview">
+      <summary>デザイナコントロール内のプレビュータブを、有効にするかどうかを決める値を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.EnableScripting">
+      <summary>デザイナでスクリプトが有効かどうかを示す値を設定するか返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.GridMode">
+      <summary>デザイナーでグリッドを描画するGridModeを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.GridX">
+      <summary>デザイナグリッドのサイズを決定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.GridY">
+      <summary>デザイナグリッドのサイズを決定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.LayoutMode">
+      <summary>ユーザはレポートデザイン上にコントロールをどのようにレイアウトできるかを決定する値を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.LockControls">
+      <summary>コントロールの位置がロックされているかどうかを示します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.PreviewPages">
+      <summary>プレビュータブに表示するページ数を設定または参照します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.PromptUser">
+      <summary>コントロールを削除するときに確認ダイアログを表示するかどうかを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.PropertyGrid">
+      <summary>System.Windows.Forms.PropertyGridをデザイナに接続し、デザイナ内で選択された項目のプロパティを表示します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.Report">
+      <summary>デザイナのレポートオブジェクトへの参照を返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.ReportTabsVisible">
+      <summary>デザイナの下にレポートのタブを表示するかどうかを示す値を設定するか返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.ReportType">
+      <summary>一時的なレポートタイプのインジケータ。レポートエクスプローラとツールボックスによって使用されます。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.ResourceLocator">
+      <summary>デザイナのリソースを検索する型を取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.Selection">
+      <summary>選択したオブジェクトのコレクションを返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.ShowDataSourceIcon">
+      <summary>DataSourceアイコンを詳細セクションバーに表示して、ユーザーがレポートのデータソース設定を変更できるようにするかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.SnapGrid">
+      <summary>コントロールをグリッドに合わせるかどうかを決定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.Toolbox">
+      <summary>レポートデザイナのIToolboxServiceを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.ToolBoxItem">
+      <summary>ツールボックスのコントロールのタイプを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.ToolPanel">
+      <summary>デザイナツールパネルで利用できるツールを示す値を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.UndoManager">
+      <summary>UndoManagerを使用すると、変更を元に戻したり、繰り返したりできます。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Designer.Zoom">
+      <summary>デザイナのズーム値を取得または設定します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.Designer.ChartDataSourceClicked">
+      <summary>
+        <para>グラフのデータソースがクリックされた後に発生します。</para>
+      </summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.Designer.ContextMenuOpen">
+      <summary>ポップアップメニューが開く前に発生します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.Designer.DataSourceIconClick">
+      <summary>デザイナ内のDatasourceアイコンがクリックされたときに発生します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.Designer.DataSourceIconClicked">
+      <summary>Datasourceアイコンがクリックされたときに、DialogResultから値を取得します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.Designer.DesignerTabChanged">
+      <summary>デザイナのタブを変更するときに発生します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.Designer.EditModeEntering">
+      <summary>ユーザーがエンドユーザーデザイナーでTextBox、Label、CheckBoxまたはRichTextBoxコントロール内にクリックして編集モードに入ったときに発生します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.Designer.EditModeExit">
+      <summary>このイベントはユーザーがエンドユーザーデザイナーでTextBox、Label、CheckBoxまたはRichTextBoxコントロールの編集モードを終了したときに発生します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.Designer.LayoutChanged">
+      <summary>レイアウトが変更されたときに発生します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.Designer.LayoutChanging">
+      <summary>レイアウトが変更され、senderに新しいLayoutChangingArgsクラスを渡す場合、このイベントが発生します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.Designer.LocateCredentials">
+      <summary>レポートをプレビューすると資格が必要とされるときに発生します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.Designer.LocateDataSource">
+      <summary>プレビューレポートのデータプロバイダは、実行時にデータを検索する必要がある場合に発生します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.Designer.ScriptChanged">
+      <summary>デザイナコントロールにおけるレポートのスクリプトが変更されてときに発生します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.Designer.SelectionChanged">
+      <summary>選択が変更されたときに発生します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.Designer.StatusChanged">
+      <summary>このイベントは、デザイナアクションのステータスに変化があるたびに発生します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.Designer.ToolboxItemChanged">
+      <summary>ツールボックス内のコントロールがレポートデザイナに描画されたときに発生します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.DesignerTabChangedEventArgs.ActiveTab">
+      <summary>現在どのタブがアクティブになっているかを示すDesignerTab列挙型を取得します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.EditModeEnteringEventArgs.#ctor(System.Object)">
+      <summary>EditModeEnteringEventArgsクラスの新しいインスタンスを初期化します。</summary>
+      <param name="control">
+        <para>編集モードに入るコントロールのタイプ。</para>
+      </param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.EditModeEnteringEventArgs.Cancel">
+      <summary>コントロールの編集モードをキャンセルするかどうかを示す値を取得まは設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.EditModeEnteringEventArgs.Control">
+      <summary>編集モードを開始するコントロールの種類を参照します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.EditModeExitEventArgs.#ctor(System.Object,GrapeCity.ActiveReports.Design.ExitType)">
+      <summary>EditModeExitEventArgsクラスの新しいインスタンスを初期化します。</summary>
+      <param name="control">
+        <para>編集モードが終了されるコントロールのタイプ。</para>
+      </param>
+      <param name="type">終了形式。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.EditModeExitEventArgs.Control">
+      <summary>編集モードを終了するコントロールの種類を参照します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.EditModeExitEventArgs.Type">
+      <summary>終了するタイプを参照します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.LayerList.#ctor">
+      <summary>レイヤー一覧の新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.LayerList.ReportDesigner">
+      <summary>このコントロールを連結するDesignerのインスタンスを取得または設定します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.LayerList.SelectionChanged">
+      <summary>選択されたレイヤーが変更されたときに発生します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.LayerSelectionChangedEventArgs.#ctor(System.ComponentModel.IComponent)">
+      <summary>LayerSelectionChangedEventArgsクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.LayerSelectionChangedEventArgs.SelectedLayer">
+      <summary>現在選択されているレイヤーを取得します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.LayoutChangedArgs.#ctor(GrapeCity.ActiveReports.Design.LayoutChangeType)">
+      <summary>LayoutChangedArgsクラスの新しいインスタンスを初期化します。</summary>
+      <param name="type">レイアウト変更の種類を示します。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.LayoutChangedArgs.Type">
+      <summary>このイベントを発生させるレイアウト変更の種類を取得または設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.LayoutChangingArgs.#ctor(GrapeCity.ActiveReports.Design.LayoutChangeType,GrapeCity.ActiveReports.Design.SelectionType,System.String,System.Object,System.Object,System.String,System.String)">
+      <summary>LayoutChangingArgsクラスの新しいインスタンスを初期化します。</summary>
+      <param name="type">このイベントを発生させるレイアウト変更の種類。</param>
+      <param name="selectionType">内部使用のみ。</param>
+      <param name="name">更新または変更されるコントロールまたはセクションの配列。</param>
+      <param name="newValue">削除されるコントロールまたはセクションの配列。</param>
+      <param name="oldValue">削除されるコントロールまたはセクションの配列。</param>
+      <param name="oldSectionName">元のセクションの名前</param>
+      <param name="newSectionName">新規のセクションの名前</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.LayoutChangingArgs.AllowChange">
+      <summary>変更を許可するべきかどうかを示す値を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.LayoutChangingArgs.Name">
+      <summary>更新、変更されるコントロール、およびセクションの名前の配列。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.LayoutChangingArgs.NewSectionName">
+      <summary>新しいセクションの名前を取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.LayoutChangingArgs.NewValue">
+      <summary>追加されるコントロール、およびセクションの名前の配列。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.LayoutChangingArgs.OldSectionName">
+      <summary>古いセクションの名前を取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.LayoutChangingArgs.OldValue">
+      <summary>削除されるコントロール、およびセクションの名前の配列。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.LayoutChangingArgs.Type">
+      <summary>このイベントを発生させるレイアウト変更の種類を取得または設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Selection.Clear">
+      <summary>レポートデザイナの現在の選択内容をクリアします。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Selection.CopyTo(System.Array,System.Int32)">
+      <summary>開始インデックスを指定して、コレクションを配列にコピーします。</summary>
+      <param name="array">コレクションのコピー先の配列。</param>
+      <param name="index">開始インデックス。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Selection.Select">
+      <summary>Selectメソッドを使用すると、デザイナで１つまたは複数のオブジェクトを選択できます。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Selection.Select(System.Object)">
+      <summary>デザイナで単一のオブジェクトを選択します。</summary>
+      <param name="selectedObject">選択するオブジェクト。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Selection.Select(System.Object,System.Boolean)">
+      <summary>デザイナで複数のオブジェクトを選択します。</summary>
+      <returns>
+        <para>ブール値。デザイナで複数のオブジェクトを選択できる場合は<strong>True</strong>、１つのオブジェクトのみを選択できる場合は<strong>False</strong>。</para>
+      </returns>
+      <param name="selectedObject">選択するオブジェクト。</param>
+      <param name="continuous">ブール値。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Selection.Count">
+      <summary>選択したオブジェクトの数を返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Selection.Item(System.Int32)">
+      <summary>指定した選択アイテムへの参照を返します。</summary>
+      <param name="index">選択したアイテムのインデックスを示します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.UndoManager.Clear">
+      <summary>Undoスタックをクリアします。Redoスタックをクリアします。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.UndoManager.Dispose">
+      <summary>UndoManagerインスタンスをメモリから解放します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.UndoManager.Redo">
+      <summary>直前にUndoされたアクションをやり直します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.UndoManager.RedoDescription(System.Int32)">
+      <summary>Redo可能な最後のアクションの説明を返します。</summary>
+      <param name="index">RedoDescriptionのインデックスを示します。インデックスは0から始まります。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.UndoManager.Undo">
+      <summary>直前に行われたアクションを元に戻します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.UndoManager.UndoDescription(System.Int32)">
+      <summary>Undo可能な最後のアクションの説明を返します。</summary>
+      <param name="index">UndoDescriptionのインデックスを示します。インデックスは０から始まります。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.UndoManager.RedoCount">
+      <summary>Redo可能なアクションの数を返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.UndoManager.UndoCount">
+      <summary>Undo可能なアクションの数を返します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.UndoManager.Changed">
+      <summary>Undoスタックが変更されたときに発生します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.ContextMenuOpenEventHandler">
+      <summary>ContextMenuOpenイベントを処理するメソッドを表します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.DataSourceIconClickedEventHandler">
+      <summary>DataSourceIconClickedイベントをハンドルするメソッドを表します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.DataSourceIconClickEventHandler">
+      <summary>DataSourceIconClickイベントを処理するメソッドを表します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.DesignerTabChangedEventHandler">
+      <summary>DesignerTabChangedイベントを処理するメソッドを表します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.EditModeEnteringEventHandler">
+      <summary>EditModeEnteringイベントをハンドルするメソッドを表します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.EditModeExitEventHandler">
+      <summary>EditModeExitイベントをハンドルするメソッドを表します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.LayoutChangedEventHandler">
+      <summary>LayoutChangedイベントを処理するメソッドを表します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.LayoutChangingEventHandler">
+      <summary>LayoutChangingイベントを処理するメソッドを表します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.ScriptChangedEventHandler">
+      <summary>ScriptChangedイベントを処理するメソッドを表します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.SelectionChangedEventHandler">
+      <summary>SelectionChangedイベントを処理するメソッドを表します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.StatusChangedEventHandler">
+      <summary>StatusChangedイベントを処理するメソッドを表します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.ToolboxItemChangedEventHandler">
+      <summary>ToolboxItemChangedイベントを処理するメソッドを表します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.ReportExplorer.ReportExplorer">
+      <summary>ActiveReportsのレポートエクスプローラを表します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.ReportExplorer.ReportExplorer.#ctor">
+      <summary>ReportExplorerクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.ReportExplorer.ReportExplorer.ContentsVisible">
+      <summary>ReportExplorerのレポート コンテンツ ウィンドウを表示するかどうかを決定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.ReportExplorer.ReportExplorer.ParametersModifiable">
+      <summary>エンドユーザーは引数を変更できるかどうかを示す値を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.ReportExplorer.ReportExplorer.Report">
+      <summary>指定したレポートをReportExplorerコントロールに連結します。 ActiveReportオブジェクト。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.ReportExplorer.ReportExplorer.ReportDesigner">
+      <summary>ReportExplorerコントロールをデザイナコントロールに連結します。 Designerオブジェクト。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.ReportExplorer.ReportExplorer.ReportSettingsVisible">
+      <summary>レポート設定のウインドウが表示されるかどうかを示す値を取得または設定します</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.ReportExplorer.ReportExplorer.VisibleNodes">
+      <summary>レポートエクスプローラに表示されるノードを取得または設定します。デフォールトで表示されるすべてのノードを表示しない場合に、このプロパテイを使用します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Design.ReportExplorer.ReportExplorer.SelectionChanged">
+      <summary>選択が変更されるまたは新規のモデルが設定されるときに発生します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.Toolbox.Group">
+      <summary>
+        <para>Toolboxコントロール内の関連ツールのグループを表します。</para>
+      </summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.Toolbox.GroupChangedEventArgs">
+      <summary>GroupChangedイベントに必要なデータを提供します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.Toolbox.Toolbox">
+      <summary>Toolboxクラスはツールボックスコントロールのベースクラスです。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Design.Toolbox.ToolClickEventArgs">
+      <summary>ToolClickイベントのデータを提供します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Toolbox.Group.Text">
+      <summary>
+        <para>グループのキャプションを設定または参照します。デフォルト値は"Group"です。</para>
+      </summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Toolbox.GroupChangedEventArgs.Group">
+      <summary>選択されたGroupを取得します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.#ctor">
+      <summary>Toolboxクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.EnableCategory(System.String,System.Boolean)">
+      <summary>有効または無効するカテゴリ名を指定します。</summary>
+      <param name="category">指定した名前でカテゴリを有効するかを示す値。</param>
+      <param name="enable">
+        <span style="TEXT-TRANSFORM: none; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; DISPLAY: inline !important; FONT: 13px arial, sans-serif; WHITE-SPACE: normal; FLOAT: none; LETTER-SPACING: normal; COLOR: rgb(34,34,34); WORD-SPACING: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px">
+カテゴリが有効になっているかど</span>
+        <wbr style="TEXT-TRANSFORM: none; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; FONT: 13px arial, sans-serif; WHITE-SPACE: normal; LETTER-SPACING: normal; COLOR: rgb(34,34,34); WORD-SPACING: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px" />
+        <span style="TEXT-TRANSFORM: none; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; DISPLAY: inline !important; FONT: 13px arial, sans-serif; WHITE-SPACE: normal; FLOAT: none; LETTER-SPACING: normal; COLOR: rgb(34,34,34); WORD-SPACING: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px">うかを示します。</span>
+      </param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.GetGroups">
+      <summary>
+        <para>Groupsコレクションの読み取り専用のラッパーを返します。</para>
+      </summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.SelectedToolboxItemUsed">
+      <summary>選択したツールが使用されたことをツールボックスに通知します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.SerializeToolboxItem(System.Drawing.Design.ToolboxItem)">
+      <summary>シリアル化されたツールボックス項目のオブジェクトを作成します。</summary>
+      <returns>System.Object</returns>
+      <param name="toolboxItem">シリアル化するツールボックス項目</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.SetCursor">
+      <summary>
+        <para>現在選択されているツールボックスを示すカーソルを設定します。</para>
+      </summary>
+      <returns>ブール値。ツールボックス項目を選択し、カーソルを設定する場合はTrueを設定します。</returns>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.SetSelectedToolboxItem(System.Drawing.Design.ToolboxItem)">
+      <summary>指定したツールボックス項目を選択します。</summary>
+      <param name="toolboxItem">選択するツールボックス項目。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.AddCreator(System.Drawing.Design.ToolboxItemCreatorCallback,System.String,System.ComponentModel.Design.IDesignerHost)">
+      <summary>
+        <para>指定したデータ形式とデザイナ ホストに対する新規のツールボックス アイテム クリエータを追加します。</para>
+      </summary>
+      <param name="creator">
+        <para>ToolboxItemCreatorCallbackデリゲート</para>
+      </param>
+      <param name="format">クリエータが指定するデータ形式</param>
+      <param name="host">
+        <para>クリエータに関連付けるデザイナ ホストを示す IDesignerHost、 <span class="hs-buildflag-markup" style="hs-build-flags: 163532FF-22E5-4A0F-94F0-AF5C4C13E86B">（Visual Studio
+2008では提供されていません。）</span>null(VBではNothing）が指定された場合は全てのデザイナホストが対象になります。</para>
+      </param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.AddCreator(System.Drawing.Design.ToolboxItemCreatorCallback,System.String)">
+      <summary>
+        <para>指定したデータ形式のツールボックス アイテム クリエータを新規に追加します。</para>
+      </summary>
+      <param name="creator">
+        <para>ToolboxItemCreatorCallbackデリゲート</para>
+      </param>
+      <param name="format">クリエータが指定するデータ形式</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.AddLinkedToolboxItem(System.Drawing.Design.ToolboxItem,System.String,System.ComponentModel.Design.IDesignerHost)">
+      <summary>
+        <para>現在のプロジェクトに有効なリンク済みのツールボックス項目を、指定したカテゴリのツールボックスに追加します。</para>
+      </summary>
+      <param name="toolboxItem">ツールボックスに追加するツールボックス項目</param>
+      <param name="category">ツールボックス項目を追加したいツールボックス項目のカテゴリ</param>
+      <param name="host">
+        <para>ツールボックス項目に関連したIDesignerHost。 <span class="hs-buildflag-markup" style="hs-build-flags: 163532FF-22E5-4A0F-94F0-AF5C4C13E86B">（Visual Studio
+2008では提供されていません。）</span></para>
+      </param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.AddLinkedToolboxItem(System.Drawing.Design.ToolboxItem,System.ComponentModel.Design.IDesignerHost)">
+      <summary>
+        <para>現在のプロジェクトに有効なリンク済みのツールボックス項目をツールボックスに追加します</para>
+      </summary>
+      <param name="toolboxItem">ツールボックスに追加するツールボックス項目</param>
+      <param name="host">ツールボックス項目に関連したIDesignerHost。 <span class="hs-buildflag-markup" style="hs-build-flags: 163532FF-22E5-4A0F-94F0-AF5C4C13E86B">（Visual Studio
+2008では提供されていません。）</span></param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.AddToolboxItem(System.Drawing.Design.ToolboxItem,System.String)">
+      <summary>ツールボックス項目を、ツールボックスの指定したカテゴリに追加します。</summary>
+      <param name="toolboxItem">ツールボックスに追加するツールボックス項目</param>
+      <param name="category">ツールボックス項目を追加したいツールボックス項目のカテゴリ</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.AddToolboxItem(System.Drawing.Design.ToolboxItem)">
+      <summary>ツールボックス項目を追加します。</summary>
+      <param name="toolboxItem">ツールボックスに追加するツールボックス項目</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.DeserializeToolboxItem(System.Object,System.ComponentModel.Design.IDesignerHost)">
+      <summary>指定したツールボックス項目を示すオブジェクトから、シリアル化形式でツールボックス項目を取得します。</summary>
+      <param name="serializedObject">ツールボックス項目を格納しているオブジェクト</param>
+      <param name="host">ツールボックス項目に関連したIDesignerHost。 <span class="hs-buildflag-markup" style="hs-build-flags: 163532FF-22E5-4A0F-94F0-AF5C4C13E86B">（Visual Studio
+2008では提供されていません。）</span></param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.DeserializeToolboxItem(System.Object)">
+      <summary>指定したツールボックス項目を示すオブジェクトから、シリアル化形式でツールボックス項目を取得します。</summary>
+      <param name="serializedObject">ツールボックス項目を格納しているオブジェクト</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.GetSelectedToolboxItem(System.ComponentModel.Design.IDesignerHost)">
+      <summary>現在選択されているツールボックス項目を取得します。</summary>
+      <param name="host">ツールボックス項目に関連したIDesignerHost。 <span class="hs-buildflag-markup" style="hs-build-flags: 163532FF-22E5-4A0F-94F0-AF5C4C13E86B"><span class="hs-buildflag-markup" style="hs-build-flags: 163532FF-22E5-4A0F-94F0-AF5C4C13E86B">（Visual Studio 2008では提供されていません。）</span></span></param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.GetSelectedToolboxItem">
+      <summary>現在選択されているツールボックス項目を取得します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.GetToolboxItems(System.String,System.ComponentModel.Design.IDesignerHost)">
+      <summary>指定したカテゴリと指定したデザイナ ホストに関連付けられているツールボックス項目のコレクションを、ツールボックスから取得します。</summary>
+      <returns>指定したカテゴリとデザイナホストに関連付けられている現在のツールボックス項目を含む。</returns>
+      <param name="category">
+        <para>ツールボックス項目を取得するツールボックス項目のカテゴリ。</para>
+      </param>
+      <param name="host">ツールボックス項目に関連したIDesignerHost。 <span class="hs-buildflag-markup" style="hs-build-flags: 163532FF-22E5-4A0F-94F0-AF5C4C13E86B">（Visual Studio
+2008では提供されていません。）</span></param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.GetToolboxItems(System.String)">
+      <summary>指定したカテゴリに関連付けられているツールボックス項目のコレクションを、ツールボックスから取得します。</summary>
+      <returns>指定したカテゴリとデザイナホストに関連付けられている現在のツールボックス項目を含む。</returns>
+      <param name="category">
+        <para>ツールボックス項目を取得するツールボックス項目のカテゴリ。</para>
+      </param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.GetToolboxItems(System.ComponentModel.Design.IDesignerHost)">
+      <summary>指定したデザイナ ホストに関連付けられているツールボックス項目のコレクションを、ツールボックスから取得します。</summary>
+      <returns>指定したカテゴリとデザイナホストに関連付けられている現在のツールボックス項目を含む。</returns>
+      <param name="host">ツールボックス項目に関連したIDesignerHost。 <span class="hs-buildflag-markup" style="hs-build-flags: 163532FF-22E5-4A0F-94F0-AF5C4C13E86B">（Visual Studio
+2008では提供されていません。）</span></param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.GetToolboxItems">
+      <summary>全てのツールボックス項目のコレクションを、ツールボックスから取得します。</summary>
+      <returns>ツールボックス項目を格納している System.Drawing.Design ToolboxItemCollection</returns>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.IsSupported(System.Object,System.Collections.ICollection)">
+      <summary>指定したシリアル化されたツールボックス項目を表すオブジェクトが、指定した属性と一致するかどうかを示す値を取得します。</summary>
+      <param name="serializedObject">シリアル化されたツールボックス項目を表すオブジェクト</param>
+      <param name="filterAttributes">チェック対象の属性を格納しているSystem.Collections.ICollection。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.IsSupported(System.Object,System.ComponentModel.Design.IDesignerHost)">
+      <summary>指定したシリアル化されたツールボックス項目を表すオブジェクトが、指定したデザイナ ホストと一致するかどうかを示す値を取得します。</summary>
+      <param name="serializedObject">シリアル化されたツールボックス項目を表すオブジェクト</param>
+      <param name="host">ツールボックス項目に関連したIDesignerHost。 <span class="hs-buildflag-markup" style="hs-build-flags: 163532FF-22E5-4A0F-94F0-AF5C4C13E86B">（Visual Studio
+2008では提供されていません。）</span></param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.IsToolboxItem(System.Object,System.ComponentModel.Design.IDesignerHost)">
+      <summary>指定したデザイナ ホストを使用して、指定したオブジェクトがシリアル化されたツールボックス項目かどうかを示す値を取得します。</summary>
+      <param name="serializedObject">シリアル化されたツールボックス項目を表すオブジェクト</param>
+      <param name="host">
+        <para>ツールボックス項目に関連したIDesignerHost。 <span class="hs-buildflag-markup" style="hs-build-flags: 163532FF-22E5-4A0F-94F0-AF5C4C13E86B">（Visual Studio
+2008では提供されていません。）</span></para>
+      </param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.IsToolboxItem(System.Object)">
+      <summary>指定したオブジェクトがシリアル化されたツールボックス項目かどうかを示す値を取得します。</summary>
+      <param name="serializedObject">シリアル化されたツールボックス項目を表すオブジェクト</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.RemoveToolboxItem(System.Drawing.Design.ToolboxItem,System.String)">
+      <summary>指定したツールボックス項目を、ツールボックスの指定したカテゴリから削除します。</summary>
+      <param name="toolboxItem">ツールボックスから削除するツールボックス項目</param>
+      <param name="category">ツールボックス項目を削除したいツールボックス項目のカテゴリ</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.RemoveToolboxItem(System.Drawing.Design.ToolboxItem)">
+      <summary>指定したツールボックス項目を、ツールボックスから削除します。</summary>
+      <param name="toolboxItem">ツールボックスから削除するツールボックス項目</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.CategoryNames">
+      <summary>ツールボックス内のすべてのカテゴリのコレクションを取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.DesignerHost">
+      <summary>DesignerHostは、デザイナーアプリケーションの一部として使用されるツールボックスの追加機能を提供します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.Groups">
+      <summary>グループのコレクションを返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Toolbox.Toolbox.SelectedCategory">
+      <summary>現在選択されているツールボックス内のカテゴリを取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Toolbox.ToolClickEventArgs.Clicks">
+      <summary>ツールボックスにあるクリックの数を示します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Design.Toolbox.ToolClickEventArgs.ToolText">
+      <summary>クリックされたツールのテキストを取得します。</summary>
+    </member>
+  </members>
+</doc>

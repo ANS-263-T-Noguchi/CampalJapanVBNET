@@ -1,0 +1,15 @@
+C:\Users\A_323\Desktop\AppMain\CanpalApp\bin\Debug\CanpalApp.dll
+C:\Users\A_323\Desktop\AppMain\CanpalApp\bin\Debug\CanpalApp.pdb
+C:\Users\A_323\Desktop\AppMain\CanpalApp\bin\Debug\CanpalApp.xml
+C:\Users\A_323\Desktop\AppMain\CanpalApp\bin\Debug\Common.dll
+C:\Users\A_323\Desktop\AppMain\CanpalApp\bin\Debug\GrapeCity.ActiveReports.Interop.v7.dll
+C:\Users\A_323\Desktop\AppMain\CanpalApp\bin\Debug\Common.pdb
+C:\Users\A_323\Desktop\AppMain\CanpalApp\bin\Debug\Common.xml
+C:\Users\A_323\Desktop\AppMain\CanpalApp\obj\Debug\CanpalApp.vbprojResolveAssemblyReference.cache
+C:\Users\A_323\Desktop\AppMain\CanpalApp\obj\Debug\CanpalApp.FrmDL010.resources
+C:\Users\A_323\Desktop\AppMain\CanpalApp\obj\Debug\CanpalApp.Resources.resources
+C:\Users\A_323\Desktop\AppMain\CanpalApp\obj\Debug\CanpalApp.PR_DL010.resources
+C:\Users\A_323\Desktop\AppMain\CanpalApp\obj\Debug\CanpalApp.vbproj.GenerateResource.Cache
+C:\Users\A_323\Desktop\AppMain\CanpalApp\obj\Debug\CanpalApp.dll
+C:\Users\A_323\Desktop\AppMain\CanpalApp\obj\Debug\CanpalApp.xml
+C:\Users\A_323\Desktop\AppMain\CanpalApp\obj\Debug\CanpalApp.pdb

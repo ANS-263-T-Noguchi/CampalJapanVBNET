@@ -1,0 +1,358 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="Line75.Height" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line75.Left" type="System.Single, mscorlib">
+    <value>0.0196850412</value>
+  </data>
+  <data name="Line75.Top" type="System.Single, mscorlib">
+    <value>1.02362216</value>
+  </data>
+  <data name="Line75.Width" type="System.Single, mscorlib">
+    <value>11.0039377</value>
+  </data>
+  <data name="Line6.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line6.Left" type="System.Single, mscorlib">
+    <value>4.389764</value>
+  </data>
+  <data name="Line6.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line6.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line37.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line37.Left" type="System.Single, mscorlib">
+    <value>5.70866156</value>
+  </data>
+  <data name="Line37.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line37.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line38.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line38.Left" type="System.Single, mscorlib">
+    <value>0.01968504</value>
+  </data>
+  <data name="Line38.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line38.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line66.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line66.Left" type="System.Single, mscorlib">
+    <value>11.0236225</value>
+  </data>
+  <data name="Line66.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line66.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line67.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line67.Left" type="System.Single, mscorlib">
+    <value>7.02755928</value>
+  </data>
+  <data name="Line67.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line67.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line68.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line68.Left" type="System.Single, mscorlib">
+    <value>8.34645748</value>
+  </data>
+  <data name="Line68.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line68.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line69.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line69.Left" type="System.Single, mscorlib">
+    <value>9.665354</value>
+  </data>
+  <data name="Line69.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line69.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line71.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line71.Left" type="System.Single, mscorlib">
+    <value>4.8031497</value>
+  </data>
+  <data name="Line71.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line71.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line72.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line72.Left" type="System.Single, mscorlib">
+    <value>5.27559042</value>
+  </data>
+  <data name="Line72.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line72.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line73.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line73.Left" type="System.Single, mscorlib">
+    <value>6.12204742</value>
+  </data>
+  <data name="Line73.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line73.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line74.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line74.Left" type="System.Single, mscorlib">
+    <value>6.594488</value>
+  </data>
+  <data name="Line74.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line74.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line76.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line76.Left" type="System.Single, mscorlib">
+    <value>7.44094467</value>
+  </data>
+  <data name="Line76.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line76.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line77.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line77.Left" type="System.Single, mscorlib">
+    <value>7.913386</value>
+  </data>
+  <data name="Line77.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line77.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line78.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line78.Left" type="System.Single, mscorlib">
+    <value>8.759843</value>
+  </data>
+  <data name="Line78.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line78.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line79.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line79.Left" type="System.Single, mscorlib">
+    <value>9.232284</value>
+  </data>
+  <data name="Line79.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line79.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line80.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line80.Left" type="System.Single, mscorlib">
+    <value>10.07874</value>
+  </data>
+  <data name="Line80.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line80.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line81.Height" type="System.Single, mscorlib">
+    <value>6.964567</value>
+  </data>
+  <data name="Line81.Left" type="System.Single, mscorlib">
+    <value>10.5511808</value>
+  </data>
+  <data name="Line81.Top" type="System.Single, mscorlib">
+    <value>1.023622</value>
+  </data>
+  <data name="Line81.Width" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line1.Height" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line1.Left" type="System.Single, mscorlib">
+    <value>0.01968504</value>
+  </data>
+  <data name="Line1.Top" type="System.Single, mscorlib">
+    <value>7.988189</value>
+  </data>
+  <data name="Line1.Width" type="System.Single, mscorlib">
+    <value>11.0039377</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="$this.ScriptEditorPositionForUndo" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>0, 0</value>
+  </metadata>
+  <metadata name="$this.ScriptEditorPositionForRedo" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>0, 0</value>
+  </metadata>
+</root>

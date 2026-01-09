@@ -1,0 +1,331 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<doc>
+  <assembly>
+    <name>GrapeCity.ActiveReports.Export.Html.v9</name>
+  </assembly>
+  <members>
+    <member name="T:GrapeCity.ActiveReports.Export.Html.Page.IHtmlRenderingExtensionContext">
+      <summary>コントロールのレンダラー間でデータを共有するために使用するのコンテキストを指定します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Html.Page.ILinkProvider">
+      <summary>HTML表示拡張機能用のカスタムリンクプロバイダを作成するためのインタフェース。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.IHtmlRenderingExtensionContext.GetLPath(GrapeCity.ActiveReports.Extensibility.Layout.ILayoutArea)">
+      <summary>提供したの文字列表現を取得します。</summary>
+      <returns>提供したへのパスを表す文字列値。</returns>
+      <param name="layoutArea">LPATH文字列を作成するための。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Page.IHtmlRenderingExtensionContext.BodyWriter">
+      <summary>Htmlの本体セクションに使用する <span style="TEXT-TRANSFORM: none; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; DISPLAY: inline !important; FONT: 11px Verdana, Arial, Helvetica, sans-serif; WHITE-SPACE: normal; FLOAT: none; LETTER-SPACING: normal; COLOR: rgb(0,0,0); WORD-SPACING: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px"><font size="2">XhtmlTextWriter</font></span>を取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Page.IHtmlRenderingExtensionContext.BookmarkDictionary">
+      <summary>レポートのブックマークを含むBookmarkDictionaryを返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Page.IHtmlRenderingExtensionContext.Settings">
+      <summary>ポートをレンダリングするときに使用するISettingsを取得します。これは<see cref="GrapeCity.ActiveReports.Export.Html.v9~GrapeCity.ActiveReports.Export.Html.Page.HtmlRenderingExtension.html">HtmlRenderingExtension</see>クラスの設定へ指します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.ILinkProvider.BookmarkLink(GrapeCity.ActiveReports.Extensibility.Rendering.Components.IMetadataDictionaryEntry,GrapeCity.ActiveReports.Export.Html.Page.IHtmlRenderingExtensionContext)">
+      <summary>見出しマップのリンクとして使用する文字列値を返します。</summary>
+      <returns>hrefの値として使用する文字列値。</returns>
+      <param name="dictionaryEntry">リンクを作成するブックマークリンクエントリのIMetadataDictionaryEntry。</param>
+      <param name="context">レンダリングのための共有情報を含むIHtmlRenderingExtensionContext。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.ILinkProvider.BookmarkLinkTarget(System.String,GrapeCity.ActiveReports.Export.Html.Page.IHtmlRenderingExtensionContext)">
+      <summary>Bookmarklinkターゲットとして使用する文字列値を返します。</summary>
+      <returns>hrefの値のターゲットとして使用する文字列値。</returns>
+      <param name="targetName">Bookmarklinkターゲットのベース名を表す文字列値。</param>
+      <param name="context">レンダリングのための共有情報を含むIHtmlRenderingExtensionContext 。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.ILinkProvider.DocumentMapLink(GrapeCity.ActiveReports.Extensibility.Rendering.Components.IMetadataDictionaryEntry,GrapeCity.ActiveReports.Export.Html.Page.IHtmlRenderingExtensionContext)">
+      <summary>見出しマップのリンクとして使用する文字列値を返します。</summary>
+      <returns>hrefの値として使用する文字列値。</returns>
+      <param name="dictionaryEntry">リンクを作成する見出しマップノードのIMetadataDictionaryEntry。</param>
+      <param name="context">レンダリングのための共有情報を含むIHtmlRenderingExtensionContext 。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.ILinkProvider.DocumentMapTarget(System.String,GrapeCity.ActiveReports.Export.Html.Page.IHtmlRenderingExtensionContext)">
+      <summary>見出しマップのターゲットとして使用する文字列値を返します。</summary>
+      <returns>hrefの値のターゲットとして使用する文字列値。</returns>
+      <param name="targetName">見出しマップのターゲットのベース名を表す文字列値。</param>
+      <param name="context">レンダリングのための共有情報を含むIHtmlRenderingExtensionContext。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.ILinkProvider.DrillthroughLink(GrapeCity.ActiveReports.Extensibility.Rendering.Components.IAction,GrapeCity.ActiveReports.Export.Html.Page.IHtmlRenderingExtensionContext)">
+      <summary>Drillthroughリンクとして使用する文字列値を返します。</summary>
+      <returns>hrefの値として使用する文字列値</returns>
+      <param name="action">ドリルスルーリンクの値を取得するIAction。</param>
+      <param name="context">レンダリングのための共有情報を含むIHtmlRenderingExtensionContext。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.ILinkProvider.FindLink(GrapeCity.ActiveReports.Extensibility.Layout.ILayoutArea,GrapeCity.ActiveReports.Export.Html.Page.IHtmlRenderingExtensionContext,System.String)">
+      <summary>一致するターゲット用のリンクとして使用する文字列値を返します。</summary>
+      <returns>検索した検索項目にナビゲートするために使用する文字列値。</returns>
+      <param name="layoutArea">見つかった文字列に対して使用するILayoutArea。</param>
+      <param name="context">情報を渡すために使用されるIHtmlRenderingExtensionContext。</param>
+      <param name="searchString">検索する文字列。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.ILinkProvider.Hyperlink(GrapeCity.ActiveReports.Extensibility.Rendering.Components.IAction,GrapeCity.ActiveReports.Export.Html.Page.IHtmlRenderingExtensionContext)">
+      <summary>ハイパーリンクとして使用する文字列値を返します。</summary>
+      <returns>hrefの値として使用する文字列値</returns>
+      <param name="action">ハイパーリンクの値を取得するIAction。</param>
+      <param name="context">レンダリングのための共有情報を含むIHtmlRenderingExtensionContext。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.ILinkProvider.SortingToggleImageLink(GrapeCity.ActiveReports.Extensibility.Layout.ILayoutArea,GrapeCity.ActiveReports.Export.Html.Page.IHtmlRenderingExtensionContext)">
+      <summary>切り替えイメージをソートするリンクとして使用する文字列値を返します。</summary>
+      <returns>srcの値として使用する文字列値</returns>
+      <param name="layoutArea">切り替えるアイテムに対するILayoutArea。</param>
+      <param name="context">情報を渡すために使用される IHtmlRenderingExtensionContext。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.ILinkProvider.SortingToggleLink(GrapeCity.ActiveReports.Extensibility.Layout.ILayoutArea,GrapeCity.ActiveReports.Export.Html.Page.IHtmlRenderingExtensionContext)">
+      <summary>切り替えをソートするリンクとして使用する文字列値を返します。</summary>
+      <returns>hrefの値として使用する文字列値</returns>
+      <param name="layoutArea">切り替えるアイテムに対するILayoutArea。</param>
+      <param name="context">情報を渡すために使用されるIHtmlRenderingExtensionContext。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.ILinkProvider.VisibilityToggleImageLink(GrapeCity.ActiveReports.Extensibility.Layout.ILayoutArea,GrapeCity.ActiveReports.Export.Html.Page.IHtmlRenderingExtensionContext)">
+      <summary>表示切り替えイメージにリンクとして使用する文字列値を返します。</summary>
+      <returns>srcの値として使用する文字列値</returns>
+      <param name="layoutArea">切り替えるアイテムに対するILayoutArea。</param>
+      <param name="context">情報を渡すために使用されるIHtmlRenderingExtensionContext。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.ILinkProvider.VisibilityToggleLink(GrapeCity.ActiveReports.Extensibility.Layout.ILayoutArea,GrapeCity.ActiveReports.Export.Html.Page.IHtmlRenderingExtensionContext)">
+      <summary>表示切り替えに対するリンクとして使用する文字列値を返します。<br /></summary>
+      <returns>hrefの値として使用する文字列値</returns>
+      <param name="layoutArea">切り替えるアイテムに対するILayoutArea。</param>
+      <param name="context">情報を渡すために使用されるIHtmlRenderingExtensionContext。</param>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Html.Page.RenderMode">
+      <summary>HTML描画モードを指定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Page.RenderMode.Galley">
+      <summary>レポートが、一つのページヘッダ、一つのページフッタ（存在する場合）、および一つの大きなセクションにレポートの本文を持って、HTMLで描画されることを示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Page.RenderMode.Paginated">
+      <summary>レポートが、各ページに対してページヘッダとページフッタを持ってHTMLで描画され、それらの位置がレポートのページの高さによって決定されることを示します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Html.Page.HtmlRenderingExtension">
+      <summary>レポートをHTML形式に描画する描画拡張機能を表します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Html.Page.Settings">
+      <summary>HTML描画拡張機能を設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.HtmlRenderingExtension.#ctor">
+      <summary>HtmlRenderingExtensionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.HtmlRenderingExtension.Dispose">
+      <summary>クラスの廃棄ロジックを実装します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.HtmlRenderingExtension.GetSupportedSettings">
+      <summary>HtmlRenderingExtensionの設定を返します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.HtmlRenderingExtension.GetSupportedSettings(System.Boolean)">
+      <summary>HtmlRenderingExtensionの設定を返します。</summary>
+      <param name="fpl">HTML描画設定を返します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.Settings.#ctor">
+      <summary>Settingsクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Page.Settings.ApplySettings(System.Collections.Specialized.NameValueCollection)">
+      <summary>NameValueCollectionの設定を適用します。</summary>
+      <param name="settings">a  containing the settings for the renderer.</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Page.Settings.Fragment">
+      <summary>すべてのHTMLテキストか、Bodyタグ内のコンテンツのみが返されるかを取得または設定します。Bodyタグ内のコンテンツの場合はTrue、それ以外の場合はFalse。デフォルト値はFalseです。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Page.Settings.JavaScript">
+      <summary>HTMLテキストにJavaScriptが含まれるかどうかを取得または設定します。JaveScriptが使用される場合はTrue、それ以外の場合はFalse。デフォルト値はTrueです。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Page.Settings.LinkTarget">
+      <summary>レポート内に含まれるハイパーリンクのターゲットを取得または設定します。 デフォルトでは値が設定されていません。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Page.Settings.MhtOutput">
+      <summary>レポートをMHT形式で出力するかを取得または設定します。Trueの場合、レポートをMHT形式で出力します。それ以外の場合は、False。デフォルト値はFalseです。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Page.Settings.Mode">
+      <summary>Htmlに描画するときに使用するモードを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Page.Settings.OutputTOC">
+      <summary>レポートの目次を出力するかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Page.Settings.StyleStream">
+      <summary>CSSスタイル情報はHTMLファイル、または、別のストリームに含まれるかどうかを取得または設定します。Trueの場合、CSSスタイル情報は独自のストリームに含まれることを示し、それ以外の場合はFalse。デフォルト値はTrueです。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Html.Section.BookmarkStyle">
+      <summary>HtmlExport.BookmarkStyleプロパティの各値です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.BookmarkStyle.None">
+      <summary>ブックマークページは作成されません。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.BookmarkStyle.Html">
+      <summary>ActiveReportsのドキュメントに元々ブックマークが含まれている場合は、ドキュメントの各ページへのブックマークリンクを含むHTMLページが作成されます。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Html.Section.HtmlCharacterSet">
+      <summary>HtmlExport.CharacterSetプロパティの各値です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlCharacterSet.Big5">
+      <summary>"Chinese for Taiwan Multi-byte set" です。文字セット名は "Big5" です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlCharacterSet.EucJp">
+      <summary>"Extended UNIX Code Packed Format for Japanese" です。文字セット名は "EUC-JP" です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlCharacterSet.HzGb2312">
+      <summary>RFC1842およびRFC1843によって定義されている "ASCII Printable Characters-BasCharacters Character Encoding" です。文字セット名は "HZ-GB-2312" です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlCharacterSet.Ibm850">
+      <summary>"IBM850" です。文字セット名は "IBM850" です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlCharacterSet.Iso2022Jp">
+      <summary>RFC1468で定義されている "Japanese Character Encoding for Internet Messages" です。文字セット名は "ISO-2022-JP" です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlCharacterSet.Iso2022Kr">
+      <summary>RFC1557で定義されている "Korean Character Encoding for Internet Messages" です。文字セット名は "ISO-2022-KR" です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlCharacterSet.Iso8859_1">
+      <summary>"Latin alphabet No. 1" です。文字セット名は "ISO-8859-1" です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlCharacterSet.Iso8859_2">
+      <summary>"Latin alphabet No. 2" です。文字セット名は "ISO-8859-2" です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlCharacterSet.Iso8859_5">
+      <summary>"Latin/Cyrillic alphabet" です。文字セット名は "ISO-8859-5" です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlCharacterSet.Iso8859_6">
+      <summary>"Latin/Arabic alphabet" です。文字セット名は "ISO-8859-6" です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlCharacterSet.Koi8r">
+      <summary>"Russian Net Character Set" です。文字セット名は "KOI8-R" です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlCharacterSet.Ksc5601">
+      <summary>"Unified Hangeul"（韓国語）です。文字セット名は "KSC5601" です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlCharacterSet.ShiftJis">
+      <summary>文字セット名は "shift-jis" ですjisjis "SjisjisIS"（日本語）です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlCharacterSet.UnicodeUtf16">
+      <summary>RFC2781で定義されている、リトルエンディアンのUTF-16エンコードのユニコード文字セットです。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlCharacterSet.UnicodeUtf8">
+      <summary>RFC3629で定義されている、UTF-8エンコードのユニコード文字セットです。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Html.Section.HtmlOutputType">
+      <summary>ドキュメントのエクスポートに使用する、HTML出力の種類です。OutputTypeで使用されます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlOutputType.DynamicHtml">
+      <summary>インラインスタイルを使用したHTMLをエクスポート</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Html.Section.HtmlOutputType.LegacyHtml">
+      <summary>w3c HTML 3.2勧告に準拠したHTMLをエクスポート</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport">
+      <summary>ActiveReportsのHtmlExportのメインクラスです。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Html.Section.HtmlExportException">
+      <summary>ActiveReportsHtmlExportExceptionの概要の説明です。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Html.Section.OutputHtmlFiles">
+      <summary>OutputHtmlFilesは、HtmlExportオブジェクトのファイルへの出力を命令するIHandleHtmlOutputの実装です。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.#ctor">
+      <summary>HtmlExportクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.AddMetadata(System.String,System.String)">
+      <summary>HTMLメータ要素として書き込まれる指定したメタデータプロパティを追加します。</summary>
+      <param name="name">プロパティ名</param>
+      <param name="value">プロパティ値</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.Export">
+      <summary>指定したドキュメントをHTMLにエクスポートします。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.Export(GrapeCity.ActiveReports.Document.PageDocument,System.String)">
+      <summary>指定したドキュメントをHTMLにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのPageDocumentオブジェクト。</param>
+      <param name="filePath">メインのHTMLファイルを保存するファイル名とパス。 複数のファイル名が生成される場合（画像、目次ページなど）、この引数の値は、他のファイル名のプレフィックスとして使用されます。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.Export(GrapeCity.ActiveReports.Document.PageDocument,System.String,System.String)">
+      <summary>指定したページドキュメントをHTMLにエクスポートします。</summary>
+      <param name="document">エクスポートする。</param>
+      <param name="filePath">メインのHTMLファイルを保存するファイル名とパス。 複数のファイル名が生成される場合（画像、目次ページなど）、この引数の値は、他のファイル名のプレフィックスとして使用されます。</param>
+      <param name="pageRange">カンマで区切られたエクスポートするページ番号の範囲。 各カンマの間には1つのページ番号、または範囲の開始ページ番号と終了ページ番号の間にハイフンがあるページの範囲を持つことができます。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.Export(GrapeCity.ActiveReports.Document.PageDocument,System.IO.Stream)">
+      <summary>指定したPagedocumentを、HTMLと単一のファイル内のすべての画像を含むMIME MHTフォーマット(インターネット・エクスプローラーから保存されるように)のHTMLにエクスポートします。</summary>
+      <param name="document">エクスポートするPageDocument。</param>
+      <param name="stream">MHTファイルを保存する。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.Export(GrapeCity.ActiveReports.Document.PageDocument,System.IO.Stream,System.String)">
+      <summary>指定したを、HTMLと単一のファイル内のすべての画像を含むMIME MHTフォーマット(インターネット・エクスプローラーから保存されるように)のHTMLにエクスポートします。</summary>
+      <param name="document">エクスポートする。</param>
+      <param name="stream">MHTファイルを保存する。</param>
+      <param name="pageRange">カンマで区切られたエクスポートするページ番号の範囲。各カンマの間には1つのページ番号、または範囲の開始ページ番号と終了ページ番号の間にハイフンがあるページの範囲を持つことができます。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.Export(GrapeCity.ActiveReports.Document.PageDocument,GrapeCity.ActiveReports.Export.Html.IOutputHtml,System.String)">
+      <summary>HTMLページ、画像、ブックマークページなどをすべて含む出力をHtmlExportがどのように格納するかを制御する高度な機能を提供します。</summary>
+      <param name="document">HTMLにエクスポートするActiveReportsのPageDocumentオブジェクト。</param>
+      <param name="outputHandler">すべてのHTML出力を受け取るの実装。</param>
+      <param name="pageRange">カンマで区切られたエクスポートするページ番号の範囲。各カンマの間には1つのページ番号、または範囲の開始ページ番号と終了ページ番号の間にハイフンがあるページの範囲を持つことができます。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,System.String)">
+      <summary>指定したドキュメントをHTMLにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="filePath">メインのHTMLファイルを保存するファイル名とパス。複数のファイル名が生成される場合（画像、目次ページなど）、この引数の値は、他のファイル名のプレフィックスとして使用されます。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,System.String,System.String)">
+      <summary>指定したドキュメントをHTMLにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="filePath">メインのHTMLファイルを保存するファイル名とパス。複数のファイル名が生成される場合（画像、目次ページなど）、この引数の値は、他のファイル名のプレフィックスとして使用されます。</param>
+      <param name="pagesRange">エクスポートするページを、カンマで区切って指定するか、2-8のように開始ページと終了ページを指定します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,System.IO.Stream,System.String)">
+      <summary>指定したGrapeCity.ActiveReports.Document.Documentを、MIME MHTフォーマット(インターネット·エクスプローラーから保存されるように)のHTMLにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="outputStream">MHTファイルを保存するSystem.IO.Stream。</param>
+      <param name="pagesRange">エクスポートするページを、カンマで区切って指定するか、2-8のように開始ページと終了ページを指定します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,GrapeCity.ActiveReports.Export.Html.IOutputHtml,System.String)">
+      <summary>HTMLページ、画像、ブックマークページなどをすべて含む出力をHtmlExportがどのように格納するかを制御する高度な機能を提供します。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="outputHandler">すべてのHTML出力を受け取るIOutputHtmlの実装。</param>
+      <param name="pageRange">エクスポートするページを、カンマで区切って指定するか、2-8のように開始ページと終了ページを指定します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,System.IO.Stream)">
+      <summary>指定したGrapeCity.ActiveReports.Document.Documentを、MIME MHTフォーマット(インターネット·エクスプローラーから保存されるように)のHTMLにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="outputStream">MHTファイルを保存するSystem.IO.Stream。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.BookmarkStyle">
+      <summary>ActiveReportsドキュメントにブックマークが含まれる場合に、ブックマークのページが作成されるかどうかを設定するか返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.CharacterSet">
+      <summary>出力後のHTMLページで使用される文字セットのエンコーディングを設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.CreateFramesetPage">
+      <summary>HTMLページをフレームセット内に表示するかどうかを表す値を設定または取得します。フレームセットでは、ブックマークのエントリは左に、レポートドキュメントの内容は右に表示されます。出力されるファイル名では、指定したファイル名に ".frame.html" という拡張子が付けられます。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.IncludeHtmlHeader">
+      <summary>出力後のHTMLファイルに、HTML、HEAD、BODY要素などの通常のページヘッダを含むかどうかを表す値を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.IncludePageMargins">
+      <summary>Pageの余白が出力に含まれるかどうかを設定するか返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.MultiPage">
+      <summary>このドキュメントに対して複数のHTMLページが生成されるかどうかを設定するか返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.OutputType">
+      <summary>ドキュメントのエクスポートに使用する、HTML出力の種類を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.Pagination">
+      <summary>エクスポートされたHTMLドキュメントでページネーションを使用するかどうかを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.RemoveVerticalSpace">
+      <summary>
+        <span style="TEXT-TRANSFORM: none; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; DISPLAY: inline !important; FONT: 11px Verdana, Arial, Helvetica, sans-serif; WHITE-SPACE: normal; FLOAT: none; LETTER-SPACING: normal; COLOR: rgb(0,0,0); WORD-SPACING: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px">
+完全に空の垂直方向の余白がある場合に、それを出力から削除するかどうかを設定するか返します。</span>
+      </summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Html.Section.HtmlExport.Title">
+      <summary>HTMLページの先頭で使用されるタイトルです。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Html.Section.OutputHtmlFiles.#ctor(System.String,GrapeCity.ActiveReports.Export.Html.Section.HtmlExport)">
+      <summary>指定したfilePathをベースHTMLページとして、OutputHtmlFilesのインスタンスを初期化します。</summary>
+      <param name="filePath">メイン／開始HTMLページへのファイルパス。他のファイル名（リンクされた画像やTOCページなど）は、このファイルパスをプレフィックスとして使用します。</param>
+      <param name="htmlExport">このオブジェクトが処理している親のHtmlExportオブジェクト。</param>
+    </member>
+  </members>
+</doc>

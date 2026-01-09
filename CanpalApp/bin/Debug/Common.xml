@@ -1,0 +1,1692 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+Common
+</name>
+</assembly>
+<members>
+<member name="M:Common.Frm_Wait.#ctor">
+	<summary>
+ Constructor
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.Frm_Wait.FNC_SET_MSG(System.String)">
+	<summary>
+ メッセージ設定
+ </summary>
+	<param name="P1">メッセージ</param>
+	<remarks></remarks>
+</member><member name="T:Common.Frm_Wait">
+	<summary>
+ 待機メッセージ表示
+ </summary>
+	<remarks></remarks>
+</member><member name="P:Common.FRM_CODEHELPER.TITLE">
+	<summary>
+ タイトル
+ </summary>
+	<value></value>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="P:Common.FRM_CODEHELPER.D_IDX">
+	<summary>
+ 参照INDEX
+ </summary>
+	<value></value>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="P:Common.FRM_CODEHELPER.D_COL">
+	<summary>
+ カラム名
+ </summary>
+	<value></value>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="F:Common.FRM_CODEHELPER.D_DAT_TBL">
+	<summary>
+ ListTable
+ </summary>
+	<remarks></remarks>
+</member><member name="P:Common.FRM_CODEHELPER.D_SPC">
+	<summary>
+ ストアドプロシージャ名
+ </summary>
+	<value></value>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="P:Common.FRM_CODEHELPER.D_SPD_PRM">
+	<summary>
+ パラメータ
+ </summary>
+	<value></value>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.Initialize">
+	<summary>
+ initialize
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.FNC_PRG_END">
+	<summary>
+ プログラム終了
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.FNC_SCR_INT">
+	<summary>
+ 画面初期化
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.FNC_CMD_SCH">
+	<summary>
+ data search
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.FNC_LST_NOT">
+	<summary>
+ ListView データなし
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.FNC_LST_SET">
+	<summary>
+ ListView セット
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.FNC_LST_CLR">
+	<summary>
+ ListView クリア
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.SUB_DSP_LST">
+	<summary>
+ 項目参照
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.FNC_LST_RTN">
+	<summary>
+ リスト返却
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.FNC_F01">
+	<summary>
+ F1 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.FNC_F02">
+	<summary>
+ F2 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.FNC_F03">
+	<summary>
+ F3 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.FNC_F04">
+	<summary>
+ F4 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.FNC_F09">
+	<summary>
+ F9 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.FNC_F10">
+	<summary>
+ F10 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.FNC_F11">
+	<summary>
+ F10 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.FNC_F12">
+	<summary>
+ F12 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.#ctor(System.Int32,System.String,System.String)">
+	<summary>
+ Constructor
+ </summary>
+	<param name="P1">参照インデｯクス</param>
+	<param name="P2">ストアドプロシージャ</param>
+	<param name="P3">タイトル</param>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.#ctor(System.Int32,System.String,System.String,System.String[])">
+	<summary>
+ Constructor
+ </summary>
+	<param name="P1">参照インデｯクス</param>
+	<param name="P2">ストアドプロシージャ</param>
+	<param name="P3">カラム名</param>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.#ctor(System.Int32,System.String,System.String,System.String[],System.Data.SqlClient.SqlParameterCollection)">
+	<summary>
+ Constructor
+ </summary>
+	<param name="P1">参照インデｯクス</param>
+	<param name="P2">ストアドプロシージャ</param>
+	<param name="P3">タイトル</param>
+	<param name="P4">カラム名</param>
+	<param name="P5">パラメータ</param>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.#ctor(System.Int32,System.String,System.String,System.String[],System.Data.SqlClient.SqlParameter[])">
+	<summary>
+ Constructor
+ </summary>
+	<param name="P1">参照インデｯクス</param>
+	<param name="P2">ストアドプロシージャ</param>
+	<param name="P3">タイトル</param>
+	<param name="P4">カラム名</param>
+	<param name="P5">パラメータ</param>
+	<remarks></remarks>
+</member><member name="M:Common.FRM_CODEHELPER.#ctor(System.Int32,System.String,System.String,System.Data.SqlClient.SqlParameterCollection)">
+	<summary>
+ Constructor
+ </summary>
+	<param name="P1">参照インデｯクス</param>
+	<param name="P2">ストアドプロシージャ</param>
+	<param name="P3">タイトル</param>
+	<param name="P4">パラメータ</param>
+	<remarks></remarks>
+</member><member name="M:Common.Ctl_MOD_IFO.FNC_SET_IFO">
+	<summary>
+ ログインユーザー情報設定
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.Ctl_MOD_IFO.FNC_SET_MOD(System.String)">
+	<summary>
+ モードラベル設定
+ </summary>
+	<param name="P1">モード (A:新規追加 / U:更新 / D:削除 / F:検索 / R:帳票 / M:メニュー / B:バッチ処理 / I:参照 )</param>
+	<remarks></remarks>
+</member><member name="M:Common.UTL_CTL.SUB_SET_FNC(GrapeCity.Win.Bars.GcClassicFunctionKey,System.String[])">
+	<summary>
+ ファンクションキーの設定
+ </summary>
+	<param name="fnckey">設定するファンクションキー</param>
+	<param name="FNCTEXTARR">設定する文字列</param>
+	<remarks></remarks>
+</member><member name="M:Common.UTL_CTL.SUB_SET_FNC(GrapeCity.Win.Bars.GcClassicFunctionKey,System.Int32,System.String)">
+	<summary>
+ ファンクションキーの設定（個別）
+ </summary>
+	<param name="fnckey">設定するファンクションキー</param>
+	<param name="FNCNO">設定するファンクションナンバー</param>
+	<param name="FNCTEXTARR">設定する文字列</param>
+	<remarks>
+     2016.02.02 ADD
+ </remarks>
+</member><member name="T:Common.UTL_CTL">
+	<summary>
+ コントロール制御用クラス
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.MultiColumnComboBox._TextPart">
+	<summary>
+ column name of text part (display)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.MultiColumnComboBox._ValuePart">
+	<summary>
+ column name of value part (not display)
+ </summary>
+	<remarks></remarks>
+</member><member name="P:Common.MultiColumnComboBox._SQL">
+	<summary>
+ SQL sentence to get data for ComboBox
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.MultiColumnComboBox._TextPartIndex">
+	<summary>
+ column name of text part index (display)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.MultiColumnComboBox._ValuePartIndex">
+	<summary>
+ column name of value part index (not display)
+ </summary>
+	<remarks></remarks>
+</member><member name="P:Common.MultiColumnComboBox.SQL">
+	<summary>
+ SQL sentence to get data for ComboBox
+ </summary>
+	<value>Division</value>
+	<returns>Division</returns>
+	<remarks></remarks>
+</member><member name="P:Common.MultiColumnComboBox.TextPart">
+	<summary>
+ column name of text part (display)
+ </summary>
+	<value>Division</value>
+	<returns>Division</returns>
+	<remarks></remarks>
+</member><member name="P:Common.MultiColumnComboBox.ValuePart">
+	<summary>
+ column name of value part (not display)
+ </summary>
+	<value>Division</value>
+	<returns>Division</returns>
+	<remarks></remarks>
+</member><member name="P:Common.MultiColumnComboBox.AutoFilter">
+	<summary>
+ AutoFilter
+ </summary>
+	<value>Division</value>
+	<returns>Division</returns>
+	<remarks></remarks>
+</member><member name="P:Common.MultiColumnComboBox.DataSource">
+	<summary>
+ set data to GcComboBox
+ </summary>
+	<value>DataSource</value>
+	<remarks></remarks>
+</member><member name="P:Common.MultiColumnComboBox.Value">
+	<summary>
+ column value
+ </summary>
+	<value>Value</value>
+	<returns>Value</returns>
+	<remarks></remarks>
+</member><member name="M:Common.MultiColumnComboBox.#ctor">
+	<summary>
+ constructor
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.MultiColumnComboBox._GetDataFromDatabase">
+	<summary>
+ get data from database
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.MultiColumnComboBox._SetData(System.Data.DataTable)">
+	<summary>
+ set data
+ </summary>
+	<param name="Data">data</param>
+	<remarks></remarks>
+</member><member name="M:Common.MultiColumnComboBox._GetValue">
+	<summary>
+ get value of GcComboBox
+ </summary>
+	<returns>value of GcComboBox</returns>
+	<remarks></remarks>
+</member><member name="M:Common.MultiColumnComboBox._SetData(System.String)">
+	<summary>
+ set value to GcComboBox
+ </summary>
+	<remarks></remarks>
+</member><member name="T:Common.MultiColumnComboBox">
+	<summary>
+ CustomComboBox
+ </summary>
+	<remarks></remarks>
+</member><member name="T:Common.IntCmnFrm">
+	<summary>
+ フォームインターフェース
+ </summary>
+	<remarks></remarks>
+</member><member name="P:Common.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:Common.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="T:Common.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="P:Common.Utl_RDB.D_CON">
+	<summary>
+ database connection object
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_RDB.D_TIM_OUT">
+	<summary>
+ timeout (milli second)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_RDB.ConnectionSting">
+	<summary>
+ connection sting
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_RDB.D_CNT">
+	<summary>
+ connection Count
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_RDB.#ctor">
+	<summary>
+ constructor
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_RDB.FNC_RDB_CON">
+	<summary>
+ connect to database
+ </summary>
+	<returns>True:success / False:failure</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_RDB.FNC_CLS_CON">
+	<summary>
+ disonnect from database
+ </summary>
+	<returns>True:success / False:failure</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_RDB.FNC_GET_DAT(System.String)">
+	<summary>
+ get DataSet
+ </summary>
+	<param name="P1">SQL sentence</param>
+	<returns>DataSet</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_RDB.FNC_EXC_CMD(System.Data.SqlClient.SqlCommand)">
+	<summary>
+ get DataSet
+ </summary>
+	<param name="P1">SQL sentence</param>
+	<returns>DataSet</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_RDB.FNC_EXC_CMD_TRN(System.Data.SqlClient.SqlCommand)">
+	<summary>
+ get DataSet
+ </summary>
+	<param name="P1">SQL sentence</param>
+	<returns>DataSet</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_RDB.FNC_GET_TBL(System.String,System.Int32)">
+	<summary>
+ get DataTable
+ </summary>
+	<param name="P1">SQL sentence</param>
+	<param name="OP1">DateSet index</param>
+	<returns>DataTable</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_RDB.FNC_SQL_VAL(System.Object)">
+	<summary>
+ convet string for SQL (for SQL injection)
+ </summary>
+	<param name="Target">target object</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_RDB.FNC_DPS_TBL(System.Data.DataTable@)">
+	<summary>
+ dispose table
+ </summary>
+	<param name="Data">DataTable</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_RDB.FNC_DPS_DAT(System.Data.DataSet@)">
+	<summary>
+ dispose dataSet
+ </summary>
+	<param name="Data">DataSet</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_RDB.FNC_CHK_DAT(System.Data.DataSet,System.Int32,System.Boolean,System.Int32)">
+	<summary>
+ check data exists
+ </summary>
+	<param name="Data">DataSet</param>
+	<param name="Index">index of DataSet</param>
+	<param name="RowCheck">True:check number of datarow</param>
+	<param name="RowNumber">chack number of data row exists (if RowCheck = True)</param>
+	<returns>True:exists / False:not exists</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_RDB.FNC_CHK_DAT(System.Data.DataTable,System.Boolean,System.Int32)">
+	<summary>
+ check data exists
+ </summary>
+	<param name="Data">DataTable</param>
+	<param name="RowCheck">True:check number of datarow</param>
+	<param name="RowNumber">chack number of data row exists (if RowCheck = True)</param>
+	<returns>True:exists / False:not exists</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_RDB.FNC_SET_USR(System.String,System.String,System.Data.SqlClient.SqlCommand)">
+	<summary>
+ 更新ユーザー情報設定
+ </summary>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="F:Common.Frm_Viewer.P_PDF_TTL">
+	<summary>
+ PDF タイトル
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.Frm_Viewer.#ctor">
+	<summary>
+ コンストラクタ
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.Frm_Viewer.#ctor(System.String)">
+	<summary>
+ コンストラクタ
+ </summary>
+	<param name="P1">フォームタイトル</param>
+	<remarks></remarks>
+</member><member name="T:Common.Frm_Viewer">
+	<summary>
+ プレビュー
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_COM.P_FRM_LCN">
+	<summary>
+ 画面位置
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_COM.C_USR_PMN">
+	<summary>
+ 認証情報(認証許可FLAG)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_COM.P_FIL_NAM">
+	<summary>
+ 認証情報(ログイン ID 保存ファイル名)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_COM.C_USR_IDS">
+	<summary>
+ ユーザー情報(ユーザー ID)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_COM.C_USR_CD">
+	<summary>
+ ユーザー情報(社員 ID)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_COM.C_USR_NAM">
+	<summary>
+ ユーザー情報(ユーザー名)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_COM.C_TMA_IPS">
+	<summary>
+ 端末情報(IPアドレス)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_COM.C_TMA_NAM">
+	<summary>
+ 端末情報(端末名)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_COM.C_USR_LVL">
+	<summary>
+ 社員情報(権限レベル)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_COM.C_SOKO_CD">
+	<summary>
+ 倉庫情報(倉庫CD)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_COM.C_SOKO_NAME">
+	<summary>
+ 倉庫情報(倉庫名)
+ </summary>
+	<remarks></remarks>
+</member><member name="P:Common.Utl_COM._WarningFlag">
+	<summary>
+ warning flag
+ </summary>
+	<remarks></remarks>
+</member><member name="P:Common.Utl_COM._DebugMode">
+	<summary>
+ True: debug mode
+ </summary>
+	<remarks></remarks>
+</member><member name="P:Common.Utl_COM._InitialMultiRowCount">
+	<summary>
+ initial multi row count
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_COM.P_KUBN">
+	<summary>
+ 事業所区分
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_COM.P_FRM_WIT">
+	<summary>
+ 待機表示
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_GET_IPS">
+	<summary>
+ 端末 IP アドレス取得
+ </summary>
+	<returns>IP アドレス</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_GET_NAM">
+	<summary>
+ 端末名取得
+ </summary>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_LOD_IDS">
+	<summary>
+ ログイン ID 読込
+ </summary>
+	<returns>ユーザー ID</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_SAV_IDS(System.String)">
+	<summary>
+ ログイン ID 保存
+ </summary>
+	<param name="P1">ユーザーID</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_TITLE(GrapeCity.Win.Buttons.GcLabel,System.String)">
+	<summary>
+ タイトルフォーマット設定 
+ </summary>
+	<param name="P1">TITLE label</param>
+	<param name="P2">TITLE name</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_SET_WAREKI(System.Object)">
+	<summary>
+ 和暦変換
+ </summary>
+	<param name="P1">value</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_SET_SEIREKI(System.Object)">
+	<summary>
+ 西暦変換
+ </summary>
+	<param name="P1">control</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_SET_DTT(System.Object,System.DateTime)">
+	<summary>
+ set DateTime
+ </summary>
+	<param name="P1">target component</param>
+	<param name="P2">value</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_SET_TIM(System.Object,System.TimeSpan)">
+	<summary>
+ set TimeSpan
+ </summary>
+	<param name="P1">target component</param>
+	<param name="P2">value</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_SET_NUM(System.Object,System.Decimal)">
+	<summary>
+ set Number
+ </summary>
+	<param name="P1">target component</param>
+	<param name="P2">value</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_SET_ITM(System.Object,System.Object)">
+	<summary>
+ set 
+ </summary>
+	<param name="P1">target component</param>
+	<param name="P2">value</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_PAD_LFT(System.String,System.Int32)">
+	<summary>
+ シートの設定
+ </summary>
+	<param name="P2"></param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_SET_COMB(System.Object,System.String)">
+	<summary>
+ set value to GcComboBox
+ </summary>
+	<param name="P1">target component</param>
+	<param name="P2">value</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_LEN_DAT(System.String,System.Int32,System.Char,System.Boolean)">
+	<summary>
+ fill in length 固定数文字列生成
+ </summary>
+	<param name="P1">target string</param>
+	<param name="P2">length</param>
+	<param name="OP1">fill string 詰文字</param>
+	<param name="OP2">type (add fill characters to True: back / False: before)</param>
+	<returns>fixed length string</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.Left(System.String,System.Int32)">
+	<summary>
+ left
+ </summary>
+	<param name="str">the leftmost characters are returned</param>
+	<param name="Length">how many characters to return</param>
+	<returns>number of characters from the left side of str</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.Right(System.String,System.Int32)">
+	<summary>
+ right
+ </summary>
+	<param name="str">the rightmost characters are returned</param>
+	<param name="Length">how many characters to return</param>
+	<returns>number of characters from the right side of str</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_BYT_DAT(System.String,System.Int32,System.Char,System.Boolean)">
+	<summary>
+ fill in byte  固定バイト数文字列生成
+ </summary>
+	<param name="P1">target string</param>
+	<param name="P2">byte length</param>
+	<param name="OP1">fill string</param>
+	<param name="OP2">type (add fill characters to True: back / False: before)</param>
+	<returns>fixed byte string</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.LeftB(System.String,System.Int32)">
+	<summary>
+ left (byte count)
+ </summary>
+	<param name="str">the leftmost characters are returned</param>
+	<param name="Length">how many characters to return</param>
+	<returns>number of characters from the left side of str</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.RightB(System.String,System.Int32)">
+	<summary>
+ right (byte count)
+ </summary>
+	<param name="str">the rightmost characters are returned</param>
+	<param name="Length">how many characters to return</param>
+	<returns>number of characters from the right side of str</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_CNF_NUM(System.Decimal,System.Int32,System.Int32)">
+	<summary>
+ 端数処理
+ </summary>
+	<param name="P1">処理対象数値</param>
+	<param name="P2">処理桁数 [小数第○位を指定]</param>
+	<param name="OP1">モード (0:切り上げ / 1:四捨五入 / 2:切り捨て)</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_CAL_TAX(System.Decimal,System.Decimal,System.Int32,System.Int32)">
+	<summary>
+ 消費税計算
+ </summary>
+	<param name="P1">基準金額</param>
+	<param name="P2">税率(% 値)</param>
+	<param name="OP1">端数処理 (0:切り上げ / 1:四捨五入 / 2:切り捨て)</param>
+	<param name="OP2">計算方法 (1:税抜金額から計算 / 2:税込金額から計算)</param>
+	<returns>消費税額</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_SCR_CLR(System.Object@)">
+	<summary>
+ screen clear
+ </summary>
+	<param name="Target">Form object</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_TXT_CLR(System.Object@)">
+	<summary>
+ text clear
+ </summary>
+	<param name="Target"></param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_CMB_SET(System.Object@)">
+	<summary>
+ ComboBox IsSystemLibrary設定
+ </summary>
+	<param name="Target"></param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._BackColorClear(System.Object@,System.Boolean)">
+	<summary>
+ BackColor clear
+ </summary>
+	<param name="Target">Object</param>
+	<param name="Flag">True: Target has readonly propaty / False: Target does not have readonly propaty</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._TabControlClear(System.Object@)">
+	<summary>
+ tab control clear
+ </summary>
+	<param name="Target">TabControl</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._MultiRowClear(GrapeCity.Win.MultiRow.GcMultiRow@)">
+	<summary>
+ GcMultiRow clear
+ </summary>
+	<param name="Target">GcMultiRow</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.TemplateClear(GrapeCity.Win.MultiRow.Template@)">
+	<summary>
+ clear template of MultiRow
+ </summary>
+	<param name="Target">template of MultiRow</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_CMB_SET(System.Object,System.String)">
+	<summary>
+ set value to GcComboBox
+ </summary>
+	<param name="Target">target component</param>
+	<param name="Value">value</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_CNF_LST(System.Data.DataTable,System.Windows.Forms.ListView@,System.String,System.String,System.String,System.String,System.String,System.Collections.Hashtable)">
+	<summary>
+ リストビュー設定
+ </summary>
+	<param name="P1">データテーブル</param>
+	<param name="P2">ListView</param>
+	<param name="OP1">整数フォーマット</param>
+	<param name="OP2">実数フォーマット</param>
+	<param name="OP3">日時フォーマット</param>
+	<param name="OP4">日付フォーマット</param>
+	<param name="OP5">時刻フォーマット</param>
+	<param name="OPC">個別フォーマット [Key:列名 / Value:フォーマット]</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_PRM_SAV(System.Object,System.Int32,System.String,System.String)">
+	<summary>
+ パラメータ情報のセーブ
+ </summary>
+	<param name="P1">ﾌｫｰﾑ</param>
+	<param name="P2">ﾀｲﾌﾟ(1.検索、2.出力、3.入力)</param>
+	<param name="P3">ﾌｧｲﾙ名</param>
+	<param name="P4">バージョン名</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_SAV_PRM_TAB(System.Object@,System.IO.StreamWriter@)">
+	<summary>
+ パラメータ情報のセーブ(TAB)
+ </summary>
+	<param name="P1">TabControl</param>
+	<param name="P2">StreamWriter</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_PRM_LOD(System.Object@,System.Int32,System.String,System.String)">
+	<summary>
+ パラメータ情報のロード
+ </summary>
+	<param name="P1">ﾌｫｰﾑ</param>
+	<param name="P2">ﾀｲﾌﾟ(1.検索、2.出力、3.入力)</param>
+	<param name="P3">ﾌｧｲﾙ名</param>
+	<param name="P4">バージョン情報</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_LOD_PRM_TAB(System.Object@,System.IO.StreamReader@)">
+	<summary>
+ パラメータ情報のロード(TAB)
+ </summary>
+	<param name="P1">TabControl</param>
+	<param name="P2">StreamReader</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.GetListViewItem(System.Windows.Forms.ListView@,System.String,System.String)">
+	<summary>
+ get ListView item
+ </summary>
+	<param name="ListView">ListView</param>
+	<param name="Code">column name for code</param>
+	<param name="Value">column name for value</param>
+	<returns>array(0): code / array(1): value</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_SAV_PRT(System.Windows.Forms.Form)">
+	<summary>
+ プリンター名の保存
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_LOD_PRT(System.Windows.Forms.Form)">
+	<summary>
+ プリンター名の取得
+ </summary>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.AddCommonEvent(System.Object@)">
+	<summary>
+ add common event
+ </summary>
+	<param name="Target">target object</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._TabControlAddCommonEvent(System.Object@)">
+	<summary>
+ tab control add common event
+ </summary>
+	<param name="Target">TabControl</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._ControlKeyDown(System.Object,System.Windows.Forms.KeyEventArgs)">
+	<summary>
+ control KeyDown event
+ </summary>
+	<param name="sender">sender</param>
+	<param name="e">event</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._TabControlKeyDown(System.Object,System.Windows.Forms.KeyEventArgs)">
+	<summary>
+ TabControl KeyDown event
+ </summary>
+	<param name="sender">sender</param>
+	<param name="e">event</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._GcTabControlKeyDown(System.Object,System.Windows.Forms.KeyEventArgs)">
+	<summary>
+ GcTabControl KeyDown event
+ </summary>
+	<param name="sender">sender</param>
+	<param name="e">event</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._ControlGotFocus(System.Object,System.EventArgs)">
+	<summary>
+ GotFocus event
+ </summary>
+	<param name="sender">sender</param>
+	<param name="e">event</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._ControlLostFocus(System.Object,System.EventArgs)">
+	<summary>
+ LostFocus event
+ </summary>
+	<param name="sender">sender</param>
+	<param name="e">event</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._GcNumberTextChanging(System.Object,GrapeCity.Win.Editors.TextChangingEventArgs)">
+	<summary>
+ GcNumber TextChanging event
+ </summary>
+	<param name="sender">sender</param>
+	<param name="e">event</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._GcDateTimeDoubleClick(System.Object,System.EventArgs)">
+	<summary>
+ GcDate / GcDateTime / GcTime DoubleClick event
+ </summary>
+	<param name="sender">sender</param>
+	<param name="e">event</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._GcDateTimeLeave(System.Object,System.EventArgs)">
+	<summary>
+ GcDate / GcDateTime / GcTime Leave event
+ </summary>
+	<param name="sender">sender</param>
+	<param name="e">event</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._ComboBoxLeave(System.Object,System.EventArgs)">
+	<summary>
+ ComboBox Leave event
+ </summary>
+	<param name="sender">sender</param>
+	<param name="e">event</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._GcComboBoxLeave(System.Object,System.EventArgs)">
+	<summary>
+ GcComboBox Leave event
+ </summary>
+	<param name="sender">sender</param>
+	<param name="e">event</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._GcMultiRowCellLeave(System.Object,GrapeCity.Win.MultiRow.CellEventArgs)">
+	<summary>
+ GcMultiRow CellLeave event
+ </summary>
+	<param name="sender">sender</param>
+	<param name="e">event</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._GcMultiRowEditingControlShowing(System.Object,GrapeCity.Win.MultiRow.EditingControlShowingEventArgs)">
+	<summary>
+ GcMultiRow EditingControlShowing event
+ </summary>
+	<param name="sender">sender</param>
+	<param name="e">event</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._EditingControlKeyDown(System.Object,System.Windows.Forms.KeyEventArgs)">
+	<summary>
+ EditingControl KeyDown event
+ </summary>
+	<param name="sender">sender</param>
+	<param name="e">event</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._SearchParent(System.Object)">
+	<summary>
+ search parent
+ </summary>
+	<param name="Control">Control</param>
+	<returns>parent</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM._SearchParentPanel(System.Windows.Forms.Control)">
+	<summary>
+ search parent panel
+ </summary>
+	<param name="Control">RadioButton</param>
+	<returns>parent panel</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_UPD_USR">
+	<summary>
+ 更新ユーザー情報生成
+ </summary>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_CNV_NUL(System.Object,System.Object)">
+	<summary>
+ NULL 値置換
+ </summary>
+	<param name="P1">対象値</param>
+	<param name="P2">変換値</param>
+	<returns>値置換</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_CNV_FIL_NAM(System.String)">
+	<summary>
+ ファイル名編集
+ </summary>
+	<param name="P1">ファイル名</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_CNV_DTE(System.Object)">
+	<summary>
+ 日付項目設定
+ </summary>
+	<param name="P1">対象値</param>
+	<returns>値置換</returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.GcMultiRowDataBind(GrapeCity.Win.MultiRow.GcMultiRow@,System.Data.DataTable)">
+	<summary>
+ data bind to GcMultiRow
+ </summary>
+	<param name="GcMultiRow">target GcMultiRow</param>
+	<param name="DataSource">data source</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.GcComboBoxCellSelectedIndex(GrapeCity.Win.MultiRow.InputMan.GcComboBoxCell)">
+	<summary>
+ SelectedIndex of GcComboBoxCell
+ </summary>
+	<param name="GcComboBoxCell">GcComboBoxCell</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.SetGcComboBoxCell(GrapeCity.Win.MultiRow.GcMultiRow@,System.String,System.Data.DataTable,System.String,System.String)">
+	<summary>
+ set GcComboBoxCell
+ </summary>
+	<param name="GcMultiRow">GcMultiRow</param>
+	<param name="CellName">cell name of GcComboBoxCell that is set in template of GcMultiRow</param>
+	<param name="Data">data</param>
+	<param name="TextPart">column name of text part</param>
+	<param name="ValuePart">column name of value part</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.AddNewRow(GrapeCity.Win.MultiRow.GcMultiRow@)">
+	<summary>
+ add new row
+ </summary>
+	<param name="GcMultiRow">GcMultiRow</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.RemoveRow(GrapeCity.Win.MultiRow.GcMultiRow@,System.Int32)">
+	<summary>
+ remover row 
+ </summary>
+	<param name="GcMultiRow">GcMultiRow</param>
+	<param name="RowIndex">Row Index</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.OpenSearchForm(System.Windows.Forms.Form@,System.Windows.Forms.Form,System.Object@,System.String)">
+	<summary>
+ multirow open search form
+ </summary>
+	<param name="ParentForm">parent form</param>
+	<param name="SearchForm">seach form</param>
+	<param name="SelectedCell">selected cell</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_ERR_RTN(System.Exception@,System.String,System.Boolean)">
+	<summary>
+ エラー詳細表示
+ </summary>
+	<param name="P1">Error Exception</param>
+	<param name="OP1">SQLコマンド</param>
+	<param name="OP2">メッセージ表示有無</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_GET_DEC(System.Object)">
+	<summary>
+ get Number
+ </summary>
+	<param name="P1">target component</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_COM.FNC_GET_INT(System.Object)">
+	<summary>
+ set Number
+ </summary>
+	<param name="P1">target component</param>
+	<remarks></remarks>
+</member><member name="F:Common.CNS_COM.D_VER">
+	<summary>
+ バージョン情報
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CNS_COM.P_PRG_TITLE">
+	<summary>
+	</summary>
+	<remarks>
+ 2015
+ 
+ 
+ 
+ </remarks>
+</member><member name="F:Common.CNS_COM.P_MOD_ADD_MSG">
+	<summary>
+ 処理モードメッセージ
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CNS_COM.P_MSG_ADD_EXC">
+	<summary>
+ 処理メッセージ
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CNS_COM.P_LOCAL">
+	<summary>
+ パラーメータ保存場所
+ </summary>
+	<remarks>参照設定に System.configuration 追加</remarks>
+</member><member name="F:Common.CNS_COM.P_PRM_EXT">
+	<summary>
+ パラメータ保存ファイルの拡張子
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CNS_COM.C_DIR_LST">
+	<summary>
+ 格納ﾃﾞｲﾚｸﾄﾘ
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CNS_COM.C_FIL_PRM_EXN">
+	<summary>
+ 拡張子
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CNS_COM.C_MOD_ADD_MSG">
+	<summary>
+ 処理モードメッセージ
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CNS_COM.C_MOD_ADD_CLR">
+	<summary>
+ 処理モード配色
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CNS_COM.C_MSG_SRC_WIT">
+	<summary>
+ メッセージ
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CNS_COM.C_BTN_MSG_REG">
+	<summary>
+ 処理ボタン
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CNS_COM.C_ERR_WID">
+	<summary>
+ エラー発生時マーク表示幅
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CNS_COM.C_FND_CNT">
+	<summary>
+ 検索表示デフォルト件数
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CNS_COM.C_OUTPUT_COUNT">
+	<summary>
+ 検索画面ファイル出力件数値
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CNS_COM.C_BAK_ACT_CLR">
+	<summary>
+ 更新情報配色(背景)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CNS_COM.C_FNT_ACT_CLR">
+	<summary>
+ 更新情報配色(フォント)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CNS_COM.C_LST_NOT_CLR">
+	<summary>
+ 検索結果配色
+ </summary>
+	<remarks></remarks>
+</member><member name="T:Common.CNS_COM">
+	<summary>
+ 共通定数
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Frm_Error.P_ErrorContent">
+	<summary>
+ error content
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Frm_Error.P_ErrorMessage">
+	<summary>
+ error message
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Frm_Error.P_Location">
+	<summary>
+ location of parent form
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Frm_Error.P_Size">
+	<summary>
+ size of parent form
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.Frm_Error.#ctor">
+	<summary>
+ constructor
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.Frm_Error.#ctor(System.Object[],System.String[],System.Drawing.Point,System.Drawing.Size)">
+	<summary>
+ constructor
+ </summary>
+	<param name="ErrorContent">error content</param>
+	<param name="ErrorMessage">error message</param>
+	<param name="Location">location of parent form</param>
+	<param name="Size">size of parent form</param>
+	<remarks></remarks>
+</member><member name="M:Common.Frm_Error.Initialize">
+	<summary>
+ initialize
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.Frm_Error.CreateListView">
+	<summary>
+ create ListView
+ </summary>
+	<remarks></remarks>
+</member><member name="T:Common.Frm_Error">
+	<summary>
+ error detail
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.Ctl_USR_IFO.FNC_SET_IFO(System.Data.DataTable,System.Int32)">
+	<summary>
+ 登録更新情報設定
+ </summary>
+	<param name="P1">DataTable (registry_user, registry_time, update_user, update_time)</param>
+	<param name="OP1">行インデックス</param>
+	<remarks></remarks>
+</member><member name="M:Common.Ctl_USR_IFO.FNC_CLR_IFO">
+	<summary>
+ クリア
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.Ctl_USR_IFO.FNC_DSP_DEL(System.Int32,System.Windows.Forms.StatusBar@)">
+	<summary>
+ 削除データ画面表記
+ </summary>
+	<param name="P1">削除区分(1:有効 / 2:削除)</param>
+	<param name="P2">ステータスバー</param>
+	<remarks></remarks>
+</member><member name="M:Common.Ctl_USR_IFO.FNC_DEL_IFO">
+	<summary>
+ 削除ステータス設定
+ </summary>
+	<remarks></remarks>
+</member><member name="T:Common.Ctl_USR_IFO">
+	<summary>
+ 処理情報 / ログインユーザー情報表示
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CustomComboBox._TextPart">
+	<summary>
+ column name of text part (display)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CustomComboBox._ValuePart">
+	<summary>
+ column name of value part (not display)
+ </summary>
+	<remarks></remarks>
+</member><member name="P:Common.CustomComboBox._SQL">
+	<summary>
+ SQL sentence to get data for ComboBox
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CustomComboBox._TextPartIndex">
+	<summary>
+ column name of text part index (display)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.CustomComboBox._ValuePartIndex">
+	<summary>
+ column name of value part index (not display)
+ </summary>
+	<remarks></remarks>
+</member><member name="P:Common.CustomComboBox.SQL">
+	<summary>
+ SQL sentence to get data for ComboBox
+ </summary>
+	<value>Division</value>
+	<returns>Division</returns>
+	<remarks></remarks>
+</member><member name="P:Common.CustomComboBox.DataSource">
+	<summary>
+ set data to GcComboBox
+ </summary>
+	<value>DataSource</value>
+	<remarks></remarks>
+</member><member name="P:Common.CustomComboBox.Value">
+	<summary>
+ column value
+ </summary>
+	<value>Value</value>
+	<returns>Value</returns>
+	<remarks></remarks>
+</member><member name="M:Common.CustomComboBox.#ctor">
+	<summary>
+ constructor
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.CustomComboBox._GetDataFromDatabase">
+	<summary>
+ get data from database
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.CustomComboBox._SetData(System.Data.DataTable)">
+	<summary>
+ set data
+ </summary>
+	<param name="Data">data</param>
+	<remarks></remarks>
+</member><member name="M:Common.CustomComboBox._GetValue">
+	<summary>
+ get value of GcComboBox
+ </summary>
+	<returns>value of GcComboBox</returns>
+	<remarks></remarks>
+</member><member name="M:Common.CustomComboBox._SetData(System.String)">
+	<summary>
+ set value to GcComboBox
+ </summary>
+	<remarks></remarks>
+</member><member name="T:Common.CustomComboBox">
+	<summary>
+ CustomComboBox
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_Err.P_ErrorControl">
+	<summary>
+ error control
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_Err.P_ErrorContent">
+	<summary>
+ error content
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_Err.P_ErrorMessage">
+	<summary>
+ error message
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.Utl_Err.P_Form">
+	<summary>
+ error detail form
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_Err.FNC_FID_INT">
+	<summary>
+ error color initialize
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_Err.FNC_ERR_ADD(System.Object,GrapeCity.Win.Buttons.GcLabel,System.String)">
+	<summary>
+ error control add
+ </summary>
+	<param name="Control">error control</param>
+	<param name="Label">GcLabel of error content name</param>
+	<param name="Message">error message</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_Err.ErrorControlAdd(System.Object,System.String,System.String)">
+	<summary>
+ error control add
+ </summary>
+	<param name="Control">error control</param>
+	<param name="Content">error contents name</param>
+	<param name="Message">error message</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_Err.FNC_SHW_ERR(System.Windows.Forms.Form)">
+	<summary>
+ show error
+ </summary>
+	<param name="Parent">parent form</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_Err._ErrorColorSet(System.Object@)">
+	<summary>
+ error color set
+ </summary>
+	<param name="Target">target Control</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_Err._ErrorBackColorSet(System.Object@,System.Boolean)">
+	<summary>
+ error BackColor set
+ </summary>
+	<param name="Target">Object</param>
+	<param name="Flag">True: Target has readonly propaty / False: Target does not have readonly propaty</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_Err.FNC_ERR_INT">
+	<summary>
+ error control clear
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_Err._ErrorColorClear(System.Object@)">
+	<summary>
+ error color clear
+ </summary>
+	<param name="Target">target Control</param>
+	<remarks></remarks>
+</member><member name="M:Common.Utl_Err._ErrorBackColorClear(System.Object@,System.Boolean)">
+	<summary>
+ error BackColor clear
+ </summary>
+	<param name="Target">Object</param>
+	<param name="Flag">True: Target has readonly propaty / False: Target does not have readonly propaty</param>
+	<remarks></remarks>
+</member><member name="M:Common.UTL_RPT.#ctor">
+	<summary>
+ コンストラクタ
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.UTL_RPT.FNC_SET_RPT(GrapeCity.ActiveReports.SectionReport@,System.String,System.String)">
+	<summary>
+ プレビュー表示
+ </summary>
+	<param name="P1">帳票 (ActiveReports)</param>
+	<param name="P2">データ用 SQL</param>
+	<param name="OP1">帳票タイトル</param>
+	<remarks></remarks>
+</member><member name="M:Common.UTL_RPT.FNC_SET_RPT(GrapeCity.ActiveReports.SectionReport@,System.Data.DataTable,System.String)">
+	<summary>
+ プレビュー表示
+ </summary>
+	<param name="P1">帳票 (ActiveReports)</param>
+	<param name="P2">データ</param>
+	<param name="OP1">帳票タイトル</param>
+	<remarks></remarks>
+</member><member name="M:Common.UTL_RPT.FNC_SET_RPT2(GrapeCity.ActiveReports.SectionReport@,System.Data.DataTable,System.String)">
+	<summary>
+ プレビュー表示
+ </summary>
+	<param name="P1">帳票 (ActiveReports)</param>
+	<param name="P2">データ</param>
+	<param name="OP1">帳票タイトル</param>
+	<remarks></remarks>
+</member><member name="M:Common.UTL_RPT.FNC_SAV_PDF(GrapeCity.ActiveReports.SectionReport@,System.String,System.String)">
+	<summary>
+ PDF保存
+ </summary>
+	<param name="P1">帳票 (ActiveReports)</param>
+	<param name="P2">データ用 SQL</param>
+	<param name="OP1">帳票タイトル</param>
+	<remarks></remarks>
+</member><member name="M:Common.UTL_RPT.FNC_SAV_PDF(GrapeCity.ActiveReports.SectionReport@,System.Data.DataTable,System.String)">
+	<summary>
+ PDF保存
+ </summary>
+	<param name="P1">帳票 (ActiveReports)</param>
+	<param name="P2">データ用 SQL</param>
+	<param name="OP1">帳票タイトル</param>
+	<remarks></remarks>
+</member><member name="M:Common.UTL_RPT.FNC_SAV_PDF2(GrapeCity.ActiveReports.SectionReport@,System.Data.DataTable)">
+	<summary>
+ PDF保存
+ </summary>
+	<param name="P1">帳票 (ActiveReports)</param>
+	<param name="P2">データ用 SQL</param>
+	<remarks></remarks>
+</member><member name="M:Common.UTL_RPT.FNC_SAV_XLS(GrapeCity.ActiveReports.SectionReport@,System.String,System.String)">
+	<summary>
+ EXCEL保存
+ </summary>
+	<param name="P1">帳票 (ActiveReports)</param>
+	<param name="P2">データ用 SQL</param>
+	<param name="OP1">帳票タイトル</param>
+	<remarks></remarks>
+</member><member name="M:Common.UTL_RPT.FNC_SAV_XLS(GrapeCity.ActiveReports.SectionReport@,System.Data.DataTable,System.String)">
+	<summary>
+ PDF保存
+ </summary>
+	<param name="P1">帳票 (ActiveReports)</param>
+	<param name="P2">データ用 SQL</param>
+	<param name="OP1">帳票タイトル</param>
+	<remarks></remarks>
+</member><member name="M:Common.UTL_RPT.FNC_SAV_XLS2(GrapeCity.ActiveReports.SectionReport@,System.Data.DataTable)">
+	<summary>
+ EXCEL保存
+ </summary>
+	<param name="P1">帳票 (ActiveReports)</param>
+	<param name="P2">データ用 SQL</param>
+	<remarks></remarks>
+</member><member name="M:Common.UTL_RPT.FNC_SAV_CSV(System.String,System.String)">
+	<summary>
+ CSV保存
+ </summary>
+	<param name="P1">データ用 SQL</param>
+	<param name="OP1">帳票タイトル</param>
+	<remarks></remarks>
+</member><member name="M:Common.UTL_RPT.FNC_SAV_CSV(System.String,System.Data.DataTable,System.String)">
+	<summary>
+ CSV保存
+ </summary>
+	<param name="P1">データ用 SQL</param>
+	<param name="OP1">帳票タイトル</param>
+	<remarks></remarks>
+</member><member name="T:Common.UTL_RPT">
+	<summary>
+ 出力処理
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.FormBackColor">
+	<summary>
+ back color for form
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.FormForeColor">
+	<summary>
+ fore color for form
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.LabelForeColor">
+	<summary>
+ back color for Lable
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.HeaderBackColor">
+	<summary>
+ back color for headser
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.HeaderForeColor">
+	<summary>
+ fore color for headser
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.FunctionBackColor">
+	<summary>
+ back color for function keys
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.FunctionForeColor">
+	<summary>
+ fore color for function keys
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.ObjectGotFocus">
+	<summary>
+ color for got focus
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.ObjectLostFocus">
+	<summary>
+ color for lost focus
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.ButtonGotFocus">
+	<summary>
+ color for got focus (Button)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.ButtonLostFocus">
+	<summary>
+ color for lost focus (Button)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.TextBoxGotFocus">
+	<summary>
+  color for got focus(textbox)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.TextBoxLostFocus">
+	<summary>
+  color for lost focus(textbox)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.ObjectError">
+	<summary>
+ color for error
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.ObjectDisabled">
+	<summary>
+ color for disable
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.PanleGotFocus">
+	<summary>
+ color for got focus (Panel)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.TableBackColor">
+	<summary>
+ back color for table
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.TableMouseOverColor">
+	<summary>
+ back color for table MouseOver
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.TableRowColor">
+	<summary>
+ back color for table row
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.TableOddRowColor">
+	<summary>
+ back color for table odd row
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.TextFont">
+	<summary>
+ text font
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.AutoCompleteBackColor">
+	<summary>
+ back color for auto complete
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.AutoCompleteForeColor">
+	<summary>
+ fore color for auto complete
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.TableOddColor">
+	<summary>
+ table odd color
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.ConstantVariable.TableEvenColor">
+	<summary>
+ table even color
+ </summary>
+	<remarks></remarks>
+</member><member name="T:Common.ConstantVariable">
+	<summary>
+ constant variables
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.LibraryComboBox._Procedure">
+	<summary>
+ stored procedure name
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.LibraryComboBox._TextPart">
+	<summary>
+ column name of text part (display)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.LibraryComboBox._ValuePart">
+	<summary>
+ column name of value part (not display)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.LibraryComboBox._SystemLibrary">
+	<summary>
+ True: System Library / False: Normal Library
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.LibraryComboBox._Division">
+	<summary>
+ library division code
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.LibraryComboBox._TextPartIndex">
+	<summary>
+ column name of text part index (display)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.LibraryComboBox._ValuePartIndex">
+	<summary>
+ column name of value part index (not display)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:Common.LibraryComboBox._InitialIndex">
+	<summary>
+ initial index
+ </summary>
+	<remarks></remarks>
+</member><member name="P:Common.LibraryComboBox.IsSystemLibrary">
+	<summary>
+ True: System Library / False: Normal Library
+ </summary>
+	<value>True: System Library / False: Normal Library</value>
+	<returns>True: System Library / False: Normal Library</returns>
+	<remarks></remarks>
+</member><member name="P:Common.LibraryComboBox.Division">
+	<summary>
+ library division code
+ </summary>
+	<value>Division</value>
+	<returns>Division</returns>
+	<remarks></remarks>
+</member><member name="P:Common.LibraryComboBox.Value">
+	<summary>
+ column value
+ </summary>
+	<value>Value</value>
+	<returns>Value</returns>
+	<remarks></remarks>
+</member><member name="P:Common.LibraryComboBox.InitialIndex">
+	<summary>
+ initial index
+ </summary>
+	<value>initial index</value>
+	<returns>initial index</returns>
+	<remarks></remarks>
+</member><member name="M:Common.LibraryComboBox.#ctor">
+	<summary>
+ constructor
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.LibraryComboBox._GetDataFromDatabase">
+	<summary>
+ get data from database
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Common.LibraryComboBox._SetData(System.Data.DataTable)">
+	<summary>
+ set data
+ </summary>
+	<param name="Data">data</param>
+	<remarks></remarks>
+</member><member name="M:Common.LibraryComboBox._GetValue">
+	<summary>
+ get value of GcComboBox
+ </summary>
+	<returns>value of GcComboBox</returns>
+	<remarks></remarks>
+</member><member name="M:Common.LibraryComboBox._SetData(System.String)">
+	<summary>
+ set value to GcComboBox
+ </summary>
+	<remarks></remarks>
+</member><member name="T:Common.LibraryComboBox">
+	<summary>
+ LibraryComboBox
+ </summary>
+	<remarks></remarks>
+</member>
+</members>
+</doc>

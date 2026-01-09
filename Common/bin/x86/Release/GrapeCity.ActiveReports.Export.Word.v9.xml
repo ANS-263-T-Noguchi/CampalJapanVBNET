@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<doc>
+  <assembly>
+    <name>GrapeCity.ActiveReports.Export.Word.v9</name>
+  </assembly>
+  <members>
+    <member name="T:GrapeCity.ActiveReports.Export.Word.Page.Settings">
+      <summary>Word描画拡張に対してISettingsを実装します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Word.Page.WordRenderingExtension">
+      <summary>IRenderingExtensionを実装します。<see cref="T:GrapeCity.ActiveReports.Extensibility.Rendering.Components.IReport">IReport</see>をWordのHTMLドキュメントにレンダリングすることができます。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Word.Page.Settings.Author">
+      <summary>ドキュメントの作成者の名前を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Word.Page.Settings.BaseUrl">
+      <summary>ドキュメント上のハイパーリンクに使用されるベースURLを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Word.Page.Settings.Generator">
+      <summary>ドキュメントの作成者の名前を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Word.Page.Settings.PageHeight">
+      <summary>レンダリングされたドキュメントのページの高さを取得または設定します。 値は Lengthクラスに渡された値に相当します。（ "8.5インチ"、 "11センチメートル"など）。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Word.Page.Settings.PageWidth">
+      <summary>レンダリングされたドキュメントのページの幅を取得または設定します。 値はLengthクラスに渡された値に相当します。（ "8.5インチ"、 "11センチメートル"など）。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Word.Page.Settings.Title">
+      <summary>ドキュメントのタイトルを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Word.Page.Settings.UseMhtOutput">
+      <summary>MHTの出力が結果のWordドキュメントのために使用されるかどうかを示す値を取得または設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Word.Page.WordRenderingExtension.#ctor">
+      <summary>WordRenderingExtensionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Word.Section.RtfExport">
+      <summary>ActiveReports for .NETドキュメントからRTFファイルを作成するための機能を提供します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Word.Section.RtfExportException">
+      <summary>RTFエクスポートでエラーが発生したときにスローされる例外です。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Word.Section.RtfExport.#ctor">
+      <summary>RtfExportクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Word.Section.RtfExport.Export">
+      <summary>指定したドキュメントをRTFにエクスポートします。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Word.Section.RtfExport.Export(GrapeCity.ActiveReports.Document.PageDocument,System.String)">
+      <summary>リッチテキスト形式（RTF）ファイルに指定したドキュメントをエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのPageDocumentオブジェクト。</param>
+      <param name="filePath">メインHTMLファイルを保存するファイル名とパス。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Word.Section.RtfExport.Export(GrapeCity.ActiveReports.Document.PageDocument,System.String,System.String)">
+      <summary>リッチテキスト形式（RTF）ファイルに指定したドキュメントをエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのPageDocumentオブジェクト。</param>
+      <param name="filePath">メインHTMLファイルを保存するファイル名とパス。</param>
+      <param name="pageRange">カンマで区切られたエクスポートするページ番号の範囲。各カンマの間には1つのページ番号、または範囲の開始ページ番号と終了ページ番号の間にハイフンがあるページの範囲を持つことができます。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Word.Section.RtfExport.Export(GrapeCity.ActiveReports.Document.PageDocument,System.IO.Stream)">
+      <summary>リッチテキスト形式（RTF）で指定したドキュメントを指定したストリームにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのPageDocumentオブジェクト。</param>
+      <param name="stream">RTFを書き込むストリーム。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Word.Section.RtfExport.Export(GrapeCity.ActiveReports.Document.PageDocument,System.IO.Stream,System.String)">
+      <summary>リッチテキスト形式（RTF）で指定したドキュメントを指定したストリームにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのPageDocumentオブジェクト。</param>
+      <param name="stream">RTFを書き込むストリーム。</param>
+      <param name="pageRange">カンマで区切られたエクスポートするページ番号の範囲。各カンマの間には1つのページ番号、または範囲の開始ページ番号と終了ページ番号の間にハイフンがあるページの範囲を持つことができます。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Word.Section.RtfExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,System.String,System.String)">
+      <summary>指定したドキュメントをRTFファイルにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="filePath">RTFファイルを保存するファイル名とパス。</param>
+      <param name="pageRange">エクスポートするページを、カンマで区切って指定するか、2-8のように開始ページと終了ページを指定します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Word.Section.RtfExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,System.String)">
+      <summary>指定したドキュメントをRTFファイルにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="filePath">RTFファイルを保存するファイル名とパス。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Word.Section.RtfExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,System.IO.Stream)">
+      <summary>指定したドキュメントをRTFストリームにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="outputStream">RTFドキュメントを保存するSystem.IO.Stream。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Word.Section.RtfExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,System.IO.Stream,System.String)">
+      <summary>指定したドキュメントをRTFストリームにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="outputStream">RTFドキュメントを保存するSystem.IO.Stream。</param>
+      <param name="pageRange">エクスポートするページを、カンマで区切って指定するか、2-8のように開始ページと終了ページを指定します。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Word.Section.RtfExport.EnableShapes">
+      <summary>
+        <para>この値をTrueに設定すると、図形と線はRTF形式にエクスポートされます。これを正しく表示するにはMicrosoft Wordが必要です。</para>
+        <para>※本バージョンでは、このプロパティをTrueに設定した場合の動作は未サポートです。</para>
+      </summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Word.Section.RtfExport.Pagination">
+      <summary>エクスポートされたRTF文書でページネーションを使用するかどうかを取得または設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Word.Section.RtfExportException.#ctor">
+      <summary>RtfExportExceptionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Word.Section.RtfExportException.#ctor(System.String)">
+      <summary>エラー メッセージを指定して、RtfExportExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="message">例外の原因を説明するエラーメッセージ。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Word.Section.RtfExportException.#ctor(System.String,System.Exception)">
+      <summary>エラーメッセージ、およびこの例外の原因である内部例外への参照を指定して、RtfExportExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="message">例外の原因を説明するエラーメッセージ。</param>
+      <param name="innerException">現在の例外の原因であるExceptionインスタンス。innerExceptionパラメーターがnull参照(Visual Basicの場合はNothing)でない場合、現在の例外は、内部の例外を処理するcatchブロックで発生します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Word.Section.RtfExportException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+      <summary>シリアル化したデータを指定して、RtfExportExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="info">
+        <para>スローされている例外に関するシリアル化済みオブジェクト データを保持しているSerializationInfo。</para>
+      </param>
+      <param name="context">転送元または転送先に関するコンテキスト情報を含んでいるStreamingContext。</param>
+    </member>
+  </members>
+</doc>

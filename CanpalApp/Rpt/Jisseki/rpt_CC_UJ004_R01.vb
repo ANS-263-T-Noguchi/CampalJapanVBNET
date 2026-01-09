@@ -1,0 +1,183 @@
+﻿'****************************************************************************************************
+'*
+'* Summary         : 商品別(簡易)
+'*
+'* Create Date     : 2016/08/22
+'* Author          : A263
+'*
+'* Last Update     :
+'* Updater         :
+'* Updated Contents:
+'*
+'****************************************************************************************************
+'****************************************************************************************************
+'* Imports
+'****************************************************************************************************
+Imports DataDynamics.ActiveReports
+Imports GrapeCity.ActiveReports.Document.Section.Document
+Imports GrapeCity.ActiveReports
+Imports GrapeCity.ActiveReports.Document
+Imports Common
+'****************************************************************************************************
+''' <summary>
+''' 商品別(簡易)
+''' </summary>
+''' <remarks></remarks>
+Public Class rpt_CC_UJ004_R01
+
+#Region "Member Const"
+    ''' <summary>
+    ''' フォーマット：金額
+    ''' </summary>
+    ''' <remarks></remarks>
+    Private C_FMT_PRICE As String = "#,##0"
+    ''' <summary>
+    ''' フォーマット：日付項目
+    ''' </summary>
+    ''' <remarks></remarks>
+    Private C_FMT_DATE As String = "yyyy/MM/dd"
+
+    ''' <summary>
+    ''' フォーマット：数値
+    ''' </summary>
+    ''' <remarks></remarks>
+    Private C_FMT_NUM As String = "##0"
+    ' ''' <summary>
+    ' ''' 明細最大値
+    ' ''' </summary>
+    ' ''' <remarks></remarks>
+    'Const C_DTL_CNT As Integer = 39
+
+#End Region
+
+#Region "Member Variable"
+
+    ' ''' <summary>
+    ' ''' ストックコードカウント
+    ' ''' </summary>
+    ' ''' <remarks></remarks>
+    'Dim D_STOCK_COUNT As Integer = 0
+
+    ' ''' <summary>
+    ' ''' 明細カウント
+    ' ''' </summary>
+    ' ''' <remarks></remarks>
+    'Dim D_DTL_CNT As Integer = 1
+
+    ' ''' <summary>
+    ' ''' 
+    ' ''' </summary>
+    ' ''' <remarks></remarks>
+    'Public P_MAX_CNT As Integer = 0
+#End Region
+
+#Region "Constructor"
+
+    Public Sub New()
+
+        ' この呼び出しはデザイナーで必要です。
+        InitializeComponent()
+
+        ' InitializeComponent() 呼び出しの後で初期化を追加します。
+
+    End Sub
+
+    Private Sub rpt_CC_JU001_R01_DataInitialize(sender As Object, e As EventArgs) Handles Me.DataInitialize
+        Try
+            TXT_output_date.Value = Now.ToString("yyyy/MM/dd HH:mm:ss")
+            TXT_outputUser.Value = Utl_COM.C_USR_NAM
+        Catch ex As Exception
+            Utl_COM.FNC_ERR_RTN(ex)
+        End Try
+    End Sub
+
+#End Region
+
+#Region "Event Code (Common)"
+
+    Private Sub rpt_CC_UK110_R01_ReportStart(sender As Object, e As EventArgs) Handles Me.ReportStart
+        Try
+
+        Catch ex As Exception
+            Utl_COM.FNC_ERR_RTN(ex)
+        End Try
+    End Sub
+
+
+    Private Sub rpt_CC_UK110_R01_ReportEnd(sender As Object, e As EventArgs) Handles Me.ReportEnd
+
+    End Sub
+
+#End Region
+
+#Region "Format"
+
+    Private Sub PageHeader_BeforePrint(sender As Object, e As EventArgs) Handles PageHeader.BeforePrint
+        Try
+            '----------------------------------------
+            ' outputフォーマットの設定
+            '----------------------------------------
+            'Me.TXT_SEIKYU_DAY.OutputFormat = C_FMT_DATE
+            'Me.TXT_SEIKYU_DAY.Value = CDate(Me.TXT_SEIKYU_DAY.Value)
+            'Me.LBL_DTL_TAX_RATE.OutputFormat = C_FMT_NUM
+            'Me.LBL_DTL_TAX_RATE.Value = CInt(Me.LBL_DTL_TAX_RATE.Value)
+            'Me.LBL_DTL_TAX_RATE_2.OutputFormat = C_FMT_NUM
+            'Me.LBL_DTL_TAX_RATE_2.Value = CInt(Me.LBL_DTL_TAX_RATE_2.Value)
+            '
+        Catch ex As Exception
+            Utl_COM.FNC_ERR_RTN(ex)
+        End Try
+    End Sub
+
+    'Private Sub PageHeader_Format(sender As Object, e As EventArgs) Handles PageHeader.Format
+
+    'End Sub
+    
+
+    Private Sub Detail_BeforePrint(sender As Object, e As EventArgs) Handles Detail.BeforePrint
+        Try
+            '----------------------------------------
+            ' outputフォーマットの設定
+            '----------------------------------------
+
+        Catch ex As Exception
+            Utl_COM.FNC_ERR_RTN(ex)
+        End Try
+    End Sub
+
+    Private Sub Detail_Format(sender As Object, e As EventArgs) Handles Detail.Format
+        Try
+            '----------------------------------------
+            ' outputフォーマットの設定
+            '----------------------------------------
+
+            '
+            '--------------------------------------------------------------------------------------------------------------------
+            ' ブックマークの追加
+            '--------------------------------------------------------------------------------------------------------------------
+            'Me.Detail.AddBookmark(Me.TXT_page_title.Text)
+            'Me.Detail.AddBookmark(Me.TXT_page_title.Text & "\" & _
+            '                      Me.TXT_HINCD.Text & Me.TXT_SIZE.Text & Me.TXT_COLOR.Text & Space(1) & _
+            '                      Me.TXT_HIN_NAME.Text & Space(1) & Me.TXT_SIZE_NAME.Text & Space(1) & Me.TXT_COLOR_NAME.Text)
+            'Me.Detail.AddBookmark(Me.TXT_page_title.Text & "\" & _
+            '                      Me.TXT_HINCD.Text & Me.TXT_SIZE.Text & Me.TXT_COLOR.Text & Space(1) & _
+            '                      Me.TXT_HIN_NAME.Text & Space(1) & Me.TXT_SIZE_NAME.Text & Space(1) & Me.TXT_COLOR_NAME.Text & "\" & _
+            '                      Me.TXT_STOCK_SOKO.Text & Space(1) & Me.TXT_STOCK_SOKO_NAME.Text)
+            '--------------------------------------------------------------------------------------------------------------------
+        Catch ex As Exception
+            Utl_COM.FNC_ERR_RTN(ex)
+        End Try
+    End Sub
+    
+
+    Private Sub PageFooter_Format(sender As Object, e As EventArgs) Handles PageFooter.Format
+        Try
+
+        Catch ex As Exception
+            Utl_COM.FNC_ERR_RTN(ex)
+        End Try
+    End Sub
+
+#End Region
+
+End Class

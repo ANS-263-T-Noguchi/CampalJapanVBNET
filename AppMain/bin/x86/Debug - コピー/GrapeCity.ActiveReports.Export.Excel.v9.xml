@@ -1,0 +1,2122 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<doc>
+  <assembly>
+    <name>GrapeCity.ActiveReports.Export.Excel.v9</name>
+  </assembly>
+  <members>
+    <member name="T:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PageOrientation">
+      <summary>有効なページの向きを表します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PageOrientation.Default">
+      <summary>プリンタのデフォルト設定を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PageOrientation.Portrait">
+      <summary>ページを横向きで印刷します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PageOrientation.Landscape">
+      <summary>ページを横向きで印刷します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes">
+      <summary>有効な用紙サイズを指定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Default">
+      <summary>ユーザーにより指定された用紙サイズ</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Letter">
+      <summary>レター (8.5 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.LetterSmall">
+      <summary>レター小 (8.5 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Tabloid">
+      <summary>タブロイド紙 (11 インチ x 17 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Ledger">
+      <summary>レジャー (17 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Legal">
+      <summary>リーガル (8.5 インチ x 14 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Statement">
+      <summary>申告用紙 (5.5 インチ x 8.5 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Executive">
+      <summary>エグゼクティブ (7.25 インチ x 10.5 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A3">
+      <summary>A3 (297 mm x 420 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A4">
+      <summary>A4 (210 mm x 297 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A4Small">
+      <summary>A4 小 (210 mm x 297 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A5">
+      <summary>A5 (148 mm x 210 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.B4">
+      <summary>B4 (250 mm x 353 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.B5">
+      <summary>B5 (176 mm x 250 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Folio">
+      <summary>二つ折り (8.5 インチ x 13 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Quarto">
+      <summary>四つ折り (215 mm x 275 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Standard10x14">
+      <summary>標準紙 (10 インチ x 14 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Standard11x17">
+      <summary>標準紙 (11 インチ x 17 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Note">
+      <summary>ノート用紙 (8.5 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Number9Envelope">
+      <summary>#9 封筒 (3.875 インチ x 8.875 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Number10Envelope">
+      <summary>#10 封筒 (4.125 インチ x 9.5 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Number11Envelope">
+      <summary>#11 封筒 (4.5 インチ x 10.375 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Number12Envelope">
+      <summary>#12 封筒 (4.75 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Number14Envelope">
+      <summary>#14 封筒 (5 インチ x 11.5 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.CSheet">
+      <summary>C (17 インチ x 22 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.DSheet">
+      <summary>D (22 インチ x 34 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.ESheet">
+      <summary>E (34 インチ x 44 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.DLEnvelope">
+      <summary>DL 封筒 (110 mm x 220 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.C5Envelope">
+      <summary>C5 封筒 (162 mm x 229 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.C3Envelope">
+      <summary>C3 封筒 (324 mm x 458 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.C4Envelope">
+      <summary>C4 封筒 (229 mm x 324 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.C6Envelope">
+      <summary>C6 封筒 (114 mm x 162 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.C65Envelope">
+      <summary>C65 封筒 (114 mm x 229 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.B4Envelope">
+      <summary>B4 封筒 (250 mm x 353 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.B5Envelope">
+      <summary>B5 封筒 (176 mm x 250 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.B6Envelope">
+      <summary>B6 封筒 (176 mm x 125 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.ItalyEnvelope">
+      <summary>イタリア封筒 (110 mm x 230 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.MonarchEnvelope">
+      <summary>最高級封筒 (3.875 インチ x 7.5 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PersonalEnvelope">
+      <summary>6 3/4 封筒 (3.625 インチ x 6.5 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.USStandardFanfold">
+      <summary>米国標準ファンフォールド (14.875 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.GermanStandardFanfold">
+      <summary>ドイツ標準ファンフォールド (8.5 インチ x 12 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.GermanLegalFanfold">
+      <summary>ドイツ リーガル ファンフォールド (8.5 インチ x 13 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.IsoB4">
+      <summary>ISO B4 (250 mm x 353 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.JapanesePostcard">
+      <summary>日本はがき (100 mm x 148 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Standard9x11">
+      <summary>標準紙 (9 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Standard10x11">
+      <summary>標準紙 (10 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Standard15x11">
+      <summary>標準紙 (15 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.InviteEnvelope">
+      <summary>招待封筒 (220 mm x 220 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.LetterExtra">
+      <summary>レター上質紙 (9.275 インチ x 12 インチ)。この値は PostScript ドライバ固有の値であり、用紙を節約するために Linotronic プリンタでだけ使用されます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.LegalExtra">
+      <summary>リーガル上質紙 (9.275 インチ x 15 インチ)。この値は PostScript ドライバ固有の値であり、用紙を節約するために Linotronic プリンタでだけ使用されます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.TabloidExtra">
+      <summary>タブロイド上質紙 (11.69 インチ x 18 インチ)。この値は PostScript ドライバ固有の値であり、用紙を節約するために Linotronic プリンタでだけ使用されます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A4Extra">
+      <summary>A4 上質紙 (236 mm x 322 mm)。この値は PostScript ドライバ固有の値であり、用紙を節約するために Linotronic プリンタでだけ使用されます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.LetterTransverse">
+      <summary>レター横長 (8.275 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A4Transverse">
+      <summary>A4 回転紙 (297 mm x 210 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.LetterExtraTransverse">
+      <summary>レター上質横長 (9.275 インチ x 12 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.APlus">
+      <summary>SuperA/SuperA/A4 (227 mm x 356 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.BPlus">
+      <summary>SuperB/SuperB/A3 (305 mm x 487 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.LetterPlus">
+      <summary>レター プラス (8.5 インチ x 12.69 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A4Plus">
+      <summary>A4 プラス (210 mm x 330 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A5Transverse">
+      <summary>A5 横長 (148 mm x 210 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.B5Transverse">
+      <summary>JIS B5 横長 (182 mm x 257 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A3Extra">
+      <summary>A3 上質紙 (322 mm x 445 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A5Extra">
+      <summary>A5 上質紙 (174 mm x 235 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.B5Extra">
+      <summary>ISO B5 上質紙 (201 mm x 276 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A2">
+      <summary>A2 (420 mm x 594 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A3Transverse">
+      <summary>A3 横長 (297 mm x 420 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A3ExtraTransverse">
+      <summary>A3 上質横長 (322 mm x 445 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.JapaneseDoublePostcard">
+      <summary>日本往復はがき (200 mm x 148 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A6">
+      <summary>A6 (105 mm x 148 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.JapaneseEnvelopeKakuNumber2">
+      <summary>日本角形 #2 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.JapaneseEnvelopeKakuNumber3">
+      <summary>日本角形 #3 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.JapaneseEnvelopeChouNumber3">
+      <summary>日本長形 #3 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.JapaneseEnvelopeChouNumber4">
+      <summary>日本洋形 #4 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.LetterRotated">
+      <summary>レター回転紙 (11 インチ x 8.5 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A3Rotated">
+      <summary>A3 回転紙 (420 mm x 297 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A4Rotated">
+      <summary>A4 回転紙 (297 mm x 210 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A5Rotated">
+      <summary>A5 回転紙 (210 mm x 148 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.B4JisRotated">
+      <summary>JIS B4 回転紙 (364 mm x 257 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.B5JisRotated">
+      <summary>JIS B5 回転紙 (257 mm x 182 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.JapanesePostcardRotated">
+      <summary>日本回転はがき (148 mm x 100 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.JapaneseDoublePostcardRotated">
+      <summary>日本回転往復はがき (148 mm x 200 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.A6Rotated">
+      <summary>A6 回転紙 (148 mm x 105 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.JapaneseEnvelopeKakuNumber2Rotated">
+      <summary>日本回転角形 #2 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.JapaneseEnvelopeKakuNumber3Rotated">
+      <summary>日本回転角形 #3 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.JapaneseEnvelopeChouNumber3Rotated">
+      <summary>日本回転長形 #3 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.JapaneseEnvelopeChouNumber4Rotated">
+      <summary>日本回転長形 #4 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.B6Jis">
+      <summary>JIS B6 (128 mm x 182 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.B6JisRotated">
+      <summary>JIS B6 回転紙 (182 mm x 128 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Standard12x11">
+      <summary>標準紙 (12 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.JapaneseEnvelopeYouNumber4">
+      <summary>日本洋形 #4 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.JapaneseEnvelopeYouNumber4Rotated">
+      <summary>日本洋形 #4 回転封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Prc16K">
+      <summary>中華人民共和国 16K (146 mm x 215 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Prc32K">
+      <summary>中華人民共和国 32K (97 mm x 151 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Prc32KBig">
+      <summary>中華人民共和国 32K 大 (97 mm x 151 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber1">
+      <summary>中華人民共和国 #1 封筒 (102 mm x 165 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber2">
+      <summary>中華人民共和国 #2 封筒 (102 mm x 176 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber3">
+      <summary>中華人民共和国 #3 封筒 (125 mm x 176 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber4">
+      <summary>中華人民共和国 #4 封筒 (110 mm x 208 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber5">
+      <summary>中華人民共和国 #5 封筒 (110 mm x 220 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber6">
+      <summary>中華人民共和国 #6 封筒 (120 mm x 230 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber7">
+      <summary>中華人民共和国 #7 封筒 (160 mm x 230 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber8">
+      <summary>中華人民共和国 #8 封筒 (120 mm x 309 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber9">
+      <summary>中華人民共和国 #9 封筒 (229 mm x 324 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber10">
+      <summary>中華人民共和国 #10 封筒 (324 mm by 458 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Prc16KRotated">
+      <summary>中華人民共和国 16K 回転紙 (146 mm x 215 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Prc32KRotated">
+      <summary>中華人民共和国 32K 回転紙 (97 mm x 151 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.Prc32KBigRotated">
+      <summary>中華人民共和国 32K 回転紙大 (97 mm x 151 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber1Rotated">
+      <summary>中華人民共和国 #1 回転封筒 (165 mm x 102 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber2Rotated">
+      <summary>中華人民共和国 #2 回転封筒 (176 mm x 102 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber3Rotated">
+      <summary>中華人民共和国 #3 回転封筒 (176 mm x 125 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber4Rotated">
+      <summary>中華人民共和国 #4 回転封筒 (208 mm x 110 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber5Rotated">
+      <summary>中華人民共和国封筒 #5 回転封筒 (220 mm x 110 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber6Rotated">
+      <summary>中華人民共和国 #6 回転封筒 (230 mm x 120 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber7Rotated">
+      <summary>中華人民共和国 #7 回転封筒 (230 mm x 160 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber8Rotated">
+      <summary>中華人民共和国 #8 回転封筒 (309 mm x 120 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber9Rotated">
+      <summary>中華人民共和国 #9 回転封筒 (324 mm x 229 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSizes.PrcEnvelopeNumber10Rotated">
+      <summary>中華人民共和国 #10 回転封筒 (458 mm x 324 mm)。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Excel.Page.FileFormat">
+      <summary>エクセルドキュメントの出力フォーマットを指定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.FileFormat.Xls">
+      <summary>エクセルのBIFF形式。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.FileFormat.Xlsx">
+      <summary>エクセルのOpen XML形式。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Excel.Page.OpenXmlStandard">
+      <summary>Xlsx形式のファイルをエクスポートするときのOpen XMLドキュメントの適合レベルを指定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.OpenXmlStandard.Strict">
+      <summary>ISO/IEC 29500 の厳密型 (Strict)</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Page.OpenXmlStandard.Transitional">
+      <summary>ISO/IEC 29500 の移行型 (Transitional)</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtension">
+      <summary>レポートレイアウトをエクセルファイルに描画します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings">
+      <summary>Xlsドキュメントの印刷設定を提供するのに必要な情報をカプセル化します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSecurity">
+      <summary>エクセルドキュメントのセキュリティと暗号化を提供するのに必要な情報をカプセル化します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSettings">
+      <summary>の設定クラスを示します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtension.#ctor">
+      <summary>の新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtension.GetSupportedSettings">
+      <summary>オーバーロードされます。 IConfigurable.GetSupportedSettingsを実装します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtension.GetSupportedSettings">
+      <summary>IConfigurable.GetSupportedSettingsを実装します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtension.GetSupportedSettings(System.Boolean)">
+      <summary>IConfigurable.GetSupportedSettingsを実装します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.ToString">
+      <summary>System.ComponentModel.Componentから継承されます。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.Orientation">
+      <summary>Excelシートの印刷向きを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionPageSettings.PaperSize">
+      <summary>Excelシートの印刷用の用紙のサイズを取得または設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSecurity.ToString">
+      <summary>System.ComponentModel.Componentから継承されます。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSecurity.Password">
+      <summary>Excelのドキュメントを開くことを可能にするために入力するパスワードを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSecurity.ProtectedBy">
+      <summary>Excelスプレッドシートをパスワードで保護するユーザー名を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSecurity.ReadOnlyRecommended">
+      <summary>ExcelファイルはReadOnlyRecommendedｆとして保存されるかを指定する値を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSecurity.WritePassword">
+      <summary>Excelファイルの書き込みパスワードを取得または設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSettings.#ctor">
+      <summary>の新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSettings.#ctor(System.Collections.Specialized.NameValueCollection)">
+      <summary>の新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSettings.ApplySettings(System.Collections.Specialized.NameValueCollection)">
+      <summary>NameValueCollectionの設定パラメータに渡された任意の設定が適用されます。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSettings.GetSettings">
+      <summary>エクセルへレポートを描画するための設定を取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSettings.FileFormat">
+      <summary>出力ファイルフォーマットとしてBiffを使用するかOpenXmlを使用するかを指定します。デフォルトはOpenXmlです。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSettings.MultiSheet">
+      <summary>単一シートを生成するか、複数シートを生成するかを指定します。デフォルト値はTrueです。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSettings.OpenXmlStandard">
+      <summary>Open XMLドキュメントの適合レベルを示します。デフォルト値はStrictです。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSettings.PageSettings">
+      <summary>エクセルファイルの印刷設定を初期化するオブジェクトを返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSettings.Pagination">
+      <summary>改ページまたはゲラモードを示します。デフォルト値はTrueです。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSettings.Security">
+      <summary>ドキュメントセキュリティを初期化するオブジェクトを返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSettings.UseCompression">
+      <summary>Xlsx形式のファイルをエクスポートするとき圧縮するかどうかを取得また設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Page.ExcelRenderingExtensionSettings.UseDefaultPalette">
+      <summary>Excelのデフォルトのパレットでエクスポートドキュメントを設定または返します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Excel.Section.FileFormat">
+      <summary>出力されたファイルにおける、Excelファイル形式を設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.FileFormat.Xls97Plus">
+      <summary>Excelデータは、BIFF8（Microsoft Binary Interchange File Formatバージョン8）の規格を満たしたものであり、このBIFF8はMicrosoft Excel 97、2000、XP、2003に対応した形式です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.FileFormat.Xls95">
+      <summary>Excelデータは、BIFF7（Microsoft Binary Interchange File Formatバージョン7）の規格を満たしたものであり、このBIFF7はMicrosoft Excel 95に対応した形式です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.FileFormat.Xlsx">
+      <summary>MicrosoftエクセルのOpenXml形式。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Excel.Section.OpenXmlStandard">
+      <summary>Xlsx形式のファイルをエクスポートするときのOpen XMLドキュメントの適合レベルを指定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.OpenXmlStandard.Strict">
+      <summary>ISO/IEC 29500 の厳密型 (Strict)</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.OpenXmlStandard.Transitional">
+      <summary>ISO/IEC 29500 の移行型 (Transitional)</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes">
+      <summary>標準の用紙サイズを指定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Default">
+      <summary>用紙は指定なし。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Letter">
+      <summary>レター (8.5 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.LetterSmall">
+      <summary>レター小 (8.5 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Tabloid">
+      <summary>タブロイド紙 (11 インチ x 17 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Ledger">
+      <summary>レジャー (17 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Legal">
+      <summary>リーガル (8.5 インチ x 14 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Statement">
+      <summary>申告用紙 (5.5 インチ x 8.5 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Executive">
+      <summary>エグゼクティブ (7.25 インチ x 10.5 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A3">
+      <summary>A3 (297 mm x 420 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A4">
+      <summary>A4 (210 mm x 297 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A4Small">
+      <summary>A4 小 (210 mm x 297 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A5">
+      <summary>A5 (148 mm x 210 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.B4">
+      <summary>B4 (250 mm x 353 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.B5">
+      <summary>B5 (176 mm x 250 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Folio">
+      <summary>二つ折り (8.5 インチ x 13 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Quarto">
+      <summary>四つ折り (215 mm x 275 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Standard10x14">
+      <summary>標準紙 (10 インチ x 14 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Standard11x17">
+      <summary>標準紙 (11 インチ x 17 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Note">
+      <summary>ノート用紙 (8.5 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Number9Envelope">
+      <summary>#9 封筒 (3.875 インチ x 8.875 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Number10Envelope">
+      <summary>#10 封筒 (4.125 インチ x 9.5 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Number11Envelope">
+      <summary>#11 封筒 (4.5 インチ x 10.375 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Number12Envelope">
+      <summary>#12 封筒 (4.75 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Number14Envelope">
+      <summary>#14 封筒 (5 インチ x 11.5 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.CSheet">
+      <summary>C (17 インチ x 22 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.DSheet">
+      <summary>D (22 インチ x 34 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.ESheet">
+      <summary>E (34 インチ x 44 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.DLEnvelope">
+      <summary>DL 封筒 (110 mm x 220 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.C5Envelope">
+      <summary>C5 封筒 (162 mm x 229 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.C3Envelope">
+      <summary>C3 封筒 (324 mm x 458 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.C4Envelope">
+      <summary>C4 封筒 (229 mm x 324 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.C6Envelope">
+      <summary>C6 封筒 (114 mm x 162 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.C65Envelope">
+      <summary>C65 封筒 (114 mm x 229 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.B4Envelope">
+      <summary>B4 封筒 (250 mm x 353 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.B5Envelope">
+      <summary>B5 封筒 (176 mm x 250 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.B6Envelope">
+      <summary>B6 封筒 (176 mm x 125 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.ItalyEnvelope">
+      <summary>イタリア封筒 (110 mm x 230 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.MonarchEnvelope">
+      <summary>最高級封筒 (3.875 インチ x 7.5 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PersonalEnvelope">
+      <summary>6 3/4 封筒 (3.625 インチ x 6.5 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.USStandardFanfold">
+      <summary>米国標準ファンフォールド (14.875 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.GermanStandardFanfold">
+      <summary>ドイツ標準ファンフォールド (8.5 インチ x 12 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.GermanLegalFanfold">
+      <summary>ドイツ リーガル ファンフォールド (8.5 インチ x 13 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.IsoB4">
+      <summary>ISO B4 (250 mm x 353 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.JapanesePostcard">
+      <summary>日本はがき (100 mm x 148 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Standard9x11">
+      <summary>標準紙 (9 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Standard10x11">
+      <summary>標準紙 (10 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Standard15x11">
+      <summary>標準紙 (15 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.InviteEnvelope">
+      <summary>招待封筒 (220 mm x 220 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.LetterExtra">
+      <summary>レター上質紙 (9.275 インチ x 12 インチ)。この値は PostScript ドライバ固有の値であり、用紙を節約するために Linotronic プリンタでだけ使用されます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.LegalExtra">
+      <summary>リーガル上質紙 (9.275 インチ x 15 インチ)。この値は PostScript ドライバ固有の値であり、用紙を節約するために Linotronic プリンタでだけ使用されます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.TabloidExtra">
+      <summary>タブロイド上質紙 (11.69 インチ x 18 インチ)。この値は PostScript ドライバ固有の値であり、用紙を節約するために Linotronic プリンタでだけ使用されます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A4Extra">
+      <summary>A4 上質紙 (236 mm x 322 mm)。この値は PostScript ドライバ固有の値であり、用紙を節約するために Linotronic プリンタでだけ使用されます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.LetterTransverse">
+      <summary>レター横長 (8.275 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A4Transverse">
+      <summary>A4 横長 (210 mm x 297 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.LetterExtraTransverse">
+      <summary>レター上質横長 (9.275 インチ x 12 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.APlus">
+      <summary>SuperA/SuperA/A4 (227 mm x 356 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.BPlus">
+      <summary>SuperB/SuperB/A3 (305 mm x 487 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.LetterPlus">
+      <summary>レター プラス (8.5 インチ x 12.69 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A4Plus">
+      <summary>A4 プラス (210 mm x 330 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A5Transverse">
+      <summary>A5 横長 (148 mm x 210 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.B5Transverse">
+      <summary>JIS B5 横長 (182 mm x 257 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A3Extra">
+      <summary>A3 上質紙 (322 mm x 445 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A5Extra">
+      <summary>A5 上質紙 (174 mm x 235 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.B5Extra">
+      <summary>ISO B5 上質紙 (201 mm x 276 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A2">
+      <summary>A2 (420 mm x 594 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A3Transverse">
+      <summary>A3 横長 (297 mm x 420 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A3ExtraTransverse">
+      <summary>A3 上質横長 (322 mm x 445 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.JapaneseDoublePostcard">
+      <summary>日本往復はがき (200 mm x 148 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A6">
+      <summary>A6 (105 mm x 148 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.JapaneseEnvelopeKakuNumber2">
+      <summary>日本角形 #2 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.JapaneseEnvelopeKakuNumber3">
+      <summary>日本角形 #3 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.JapaneseEnvelopeChouNumber3">
+      <summary>日本長形 #3 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.JapaneseEnvelopeChouNumber4">
+      <summary>日本長形 #4 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.LetterRotated">
+      <summary>レター回転紙 (11 インチ x 8.5 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A3Rotated">
+      <summary>A3 回転紙 (420 mm x 297 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A4Rotated">
+      <summary>A4 回転紙 (297 mm x 210 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A5Rotated">
+      <summary>A5 回転紙 (210 mm x 148 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.B4JisRotated">
+      <summary>JIS B4 回転紙 (364 mm x 257 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.B5JisRotated">
+      <summary>JIS B5 回転紙 (257 mm x 182 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.JapanesePostcardRotated">
+      <summary>日本回転はがき (148 mm x 100 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.JapaneseDoublePostcardRotated">
+      <summary>日本回転往復はがき (148 mm x 200 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.A6Rotated">
+      <summary>A6 回転紙 (148 mm x 105 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.JapaneseEnvelopeKakuNumber2Rotated">
+      <summary>日本回転角形 #2 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.JapaneseEnvelopeKakuNumber3Rotated">
+      <summary>日本回転角形 #3 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.JapaneseEnvelopeChouNumber3Rotated">
+      <summary>日本回転長形 #3 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.JapaneseEnvelopeChouNumber4Rotated">
+      <summary>日本回転長形 #4 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.B6Jis">
+      <summary>JIS B6 (128 mm x 182 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.B6JisRotated">
+      <summary>JIS B6 回転紙 (182 mm x 128 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Standard12x11">
+      <summary>標準紙 (12 インチ x 11 インチ)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.JapaneseEnvelopeYouNumber4">
+      <summary>日本洋形 #4 封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.JapaneseEnvelopeYouNumber4Rotated">
+      <summary>日本洋形 #4 回転封筒。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Prc16K">
+      <summary>中華人民共和国 16K (146 mm x 215 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Prc32K">
+      <summary>中華人民共和国 32K (97 mm x 151 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Prc32KBig">
+      <summary>中華人民共和国 32K 大 (97 mm x 151 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber1">
+      <summary>中華人民共和国 #1 封筒 (102 mm x 165 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber2">
+      <summary>中華人民共和国 #2 封筒 (102 mm x 176 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber3">
+      <summary>中華人民共和国 #3 封筒 (125 mm x 176 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber4">
+      <summary>中華人民共和国 #4 封筒 (110 mm x 208 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber5">
+      <summary>中華人民共和国 #5 封筒 (110 mm x 220 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber6">
+      <summary>中華人民共和国 #6 封筒 (120 mm x 230 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber7">
+      <summary>中華人民共和国 #7 封筒 (160 mm x 230 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber8">
+      <summary>中華人民共和国 #8 封筒 (120 mm x 309 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber9">
+      <summary>中華人民共和国 #9 封筒 (229 mm x 324 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber10">
+      <summary>中華人民共和国 #10 封筒 (324 mm x 458 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Prc16KRotated">
+      <summary>中華人民共和国 16K 回転紙 (146 mm x 215 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Prc32KRotated">
+      <summary>中華人民共和国 32K 回転紙 (97 mm x 151 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.Prc32KBigRotated">
+      <summary>中華人民共和国 32K 回転紙大 (97 mm x 151 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber1Rotated">
+      <summary>中華人民共和国 #1 回転封筒 (165 mm x 102 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber2Rotated">
+      <summary>中華人民共和国 #2 回転封筒 (176 mm x 102 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber3Rotated">
+      <summary>中華人民共和国 #3 回転封筒 (176 mm x 125 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber4Rotated">
+      <summary>中華人民共和国 #4 回転封筒 (208 mm x 110 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber5Rotated">
+      <summary>中華人民共和国封筒 #5 回転封筒 (220 mm x 110 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber6Rotated">
+      <summary>中華人民共和国 #6 回転封筒 (230 mm x 120 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber7Rotated">
+      <summary>中華人民共和国 #7 回転封筒 (230 mm x 160 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber8Rotated">
+      <summary>中華人民共和国 #8 回転封筒 (309 mm x 120 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber9Rotated">
+      <summary>中華人民共和国 #9 回転封筒 (324 mm x 229 mm)。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Export.Excel.Section.PaperSizes.PrcEnvelopeNumber10Rotated">
+      <summary>中華人民共和国 #10 回転封筒 (458 mm x 324 mm)。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport">
+      <summary>ActiveReportsドキュメントからExcelファイルを作成するための機能を提供します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Excel.Section.XlsExportException">
+      <summary>Excelエクスポートでエラーが発生したときにスローされる例外です。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Excel.Section.XlsPageSettings">
+      <summary>XLSドキュメントの印刷設定を提供するために必要な情報をカプセル化します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Excel.Section.XlsSecurity">
+      <summary>Excelドキュメントのセキュリティと暗号化を提供するために必要な情報をカプセル化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.#ctor">
+      <summary>XlsExportクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.Export">
+      <summary>指定したドキュメントをExcel形式にエクスポートします。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.Export(GrapeCity.ActiveReports.Document.PageDocument,System.String)">
+      <summary>.xlsファイルに指定したドキュメントをエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="filePath">主な.xlsファイルを保存するパスとファイル名。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.Export(GrapeCity.ActiveReports.Document.PageDocument,System.String,System.String)">
+      <summary>エクセルに指定したページドキュメントをエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="filePath">主な.xlsファイルを保存するパスとファイル名。</param>
+      <param name="pageRange">カンマで区切られたエクスポートするページ番号の範囲。各カンマの間には1つのページ番号、または範囲の開始ページ番号と終了ページ番号の間にハイフンがあるページの範囲を持つことができます。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.Export(GrapeCity.ActiveReports.Document.PageDocument,System.IO.Stream)">
+      <summary>エクセルに指定したページドキュメントをエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="stream">Excelワークブックを書き込むストリーム。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.Export(GrapeCity.ActiveReports.Document.PageDocument,System.IO.Stream,System.String)">
+      <summary>エクセルに指定したドキュメントをエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="stream">Excelワークブックを書き込むストリーム。</param>
+      <param name="pageRange">カンマで区切られたエクスポートするページ番号の範囲。各カンマの間には1つのページ番号、または範囲の開始ページ番号と終了ページ番号の間にハイフンがあるページの範囲を持つことができます。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,System.String)">
+      <summary>指定したドキュメントをExcelファイルにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="filePath">Excelワークブックを保存するファイル名とパス。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,System.String,System.String)">
+      <summary>指定した範囲のドキュメントをExcelファイルにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="filePath">Excelワークブックを保存するファイル名とパス。</param>
+      <param name="pageRange">カンマで区切られたエクスポートするページ番号の範囲。各カンマの間には1つのページ番号、または範囲内の開始ページ番号と終了ページ番号の間にハイフンがあるページの範囲を含めることができます。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,System.IO.Stream)">
+      <summary>指定したドキュメントをExcel形式でストリームにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="outputStream">The Stream to write the Excel workbook to.</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,System.IO.Stream,System.String)">
+      <summary>指定した範囲のドキュメントをExcel形式でストリームにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="outputStream">ドキュメントを保存するSystem.IO.Stream。</param>
+      <param name="pageRange">エクスポートするページを、カンマで区切って指定するか、2-8のように開始ページと終了ページを指定します。 カンマで区切られたエクスポートするページ番号の範囲。各カンマの間には1つのページ番号、または範囲内の開始ページ番号と終了ページ番号の間にハイフンがあるページの範囲を含めることができます。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.AutoRowHeight">
+      <summary>行内で最も大きいオブジェクトに合わせて、Excelが自動的に行の高さを調整するようにするかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.DisplayGridLines">
+      <summary>ワークブック内のグリッド線を表示するかどうかを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.FileFormat">
+      <summary>出力するExcelファイル形式のバージョンを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.MinColumnWidth">
+      <summary>エクスポートされたファイル内における、空の列の最小幅（Twips単位）を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.MinRowHeight">
+      <summary>Excelドキュメントで、行の最小の高さ（インチ単位）を示す値を取得または返します。より大きい値が、空のスペースに 一致するように追加された行の数を減らすことで、単一行に複数のコントロールを配置するように強制します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.MultiSheet">
+      <summary>レポートを１枚のExcelシートとして作成するか、マルチシートのワークブックとして生成するかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.OpenXmlStandard">
+      <summary>Xlsx形式のファイルをエクスポートするときのOpen XMLドキュメントの適合レベルを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.PageSettings">
+      <summary>Excelファイルの印刷設定を初期化するためにオブジェクトを返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.Pagination">
+      <summary>エクスポートされたXlsxドキュメントページネーションを使用するかどうかを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.RemoveVerticalSpace">
+      <summary>出力結果から、空の行間を完全に取り除くかどうかを、取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.Security">
+      <summary>ドキュメントのセキュリティを初期化するためにオブジェクトを返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.UseCellMerging">
+      <summary>セルをマージすべきかどうかを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.UseCompression">
+      <summary>Xlsx形式のファイルをエクスポートするとき圧縮するかどうかを取得また設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsExport.UseDefaultPalette">
+      <summary>Excelのデフォルトのパレットでエクスポートドキュメントを設定または返します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Section.XlsExportException.#ctor">
+      <summary>ExcelExportExceptionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Section.XlsExportException.#ctor(System.String)">
+      <summary>エラー メッセージを指定して、XlsExportExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="message">例外の原因を説明するエラーメッセージ。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Section.XlsExportException.#ctor(System.String,System.Exception)">
+      <summary>エラーメッセージ、およびこの例外の原因である内部例外への参照を指定して、XlsExportExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="message">例外の原因を説明するエラーメッセージ。</param>
+      <param name="innerException">現在の例外の原因であるExceptionインスタンス。innerExceptionパラメーターがnull参照(Visual Basicの場合はNothing)でない場合、現在の例外は、内部の例外を処理するcatchブロックで発生します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Section.XlsExportException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+      <summary>シリアル化したデータを指定して、XlsExportExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="info">
+        <para>スローされている例外に関するシリアル化済みオブジェクト データを保持しているSerializationInfo。</para>
+      </param>
+      <param name="context">転送元または転送先に関するコンテキスト情報を含んでいるStreamingContext。指定したシリアル化ストリームの転送元および転送先を記述し、そのコンテキストと追加の呼び出し元定義のコンテキストを保持するためのシリアル化の手段を記述します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Excel.Section.XlsPageSettings.Reset">
+      <summary>XlsPageSettingsクラスのプロパティをリセットします。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsPageSettings.Orientation">
+      <summary>Excelシートの印刷の向きを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsPageSettings.PaperSize">
+      <summary>Excelシートの印刷用紙サイズを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsSecurity.Password">
+      <summary>Excelのドキュメントを開くことを可能にするために入力するパスワードを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsSecurity.ProtectedBy">
+      <summary>Excelスプレッドシートをパスワードで保護するユーザー名を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsSecurity.ReadOnlyRecommended">
+      <summary>お勧めの読み取り専用としてExcelファイルが保存されているかどうかを示す値を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Excel.Section.XlsSecurity.WritePassword">
+      <summary>Excelファイルの書き込みパスワードを取得または設定します。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.FileFormat">
+      <summary>出力されたファイルがサポートするファイル形式を指定します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.FileFormat.Xls97Plus">
+      <summary>Microsoft Excel 97以降のバージョン用に最適化。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.FileFormat.Xls95">
+      <summary>Microsoft Excel 95に対応した形式。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.FileFormat.Xlsx">
+      <summary>Microsoft Excelに対応したOpenXml形式。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.ColumnCountOutOfRangeException">
+      <summary>列の数が特定のExcel形式で範囲外である場合にスローされます。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.CompressionException">
+      <summary>圧縮ライブラリで、画像に関連するエラーが発生したときにスローされる例外です。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.DDColumn">
+      <summary>シート内の単一の列を表します。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.DDRow">
+      <summary>シート内の単一の行を表します。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.DDSecurity">
+      <summary>スプレッドシートのドキュメントのセキュリティと暗号化を提供するために必要な情報をカプセル化します。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.DDSheet">
+      <summary>ワークシートを表します。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.DDSheetNameAlreadyExistsException">
+      <summary>Nameプロパティをすでに使用されている値に設定しようとするとスローされます。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.DDSheets">
+      <summary>DDSheetオブジェクトのコレクションです。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.InvalidDDSheetNameException">
+      <summary>シートの名前を無効な値に変更した場合にスローされます。名前は空か、31文字を超えることはできないし、次のいずれかの文字を含めることもできません。\ / ? * [ or ]</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.InvalidPasswordException">
+      <summary>パスワードが特定のExcel形式で無効であるときにスローされます。（例：パスワードの長さが範囲外。）</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.NoDDSheetsException">
+      <summary>Sheetsコレクション内の１つ以上のシートを操作したとき（たとえば、ワークブックを保存したとき）にスローされる例外です。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.RowCountOutOfRangeException">
+      <summary>行のカウントが特定のExcel形式で範囲外である場合にスローされます。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.SpreadBuilderException">
+      <summary>GrapeCity.SpreadBuilderアセンブリでアプリケーションエラーが発生したときにスローされる一般的な例外です。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.VersionNotImplementedException">
+      <summary>Excelファイル形式／BIFFファイル形式の特定のバージョンに、１つまたは複数の機能が実装されなかったときにスローされる例外です。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Workbook">
+      <summary>複数のシートを含むワークブックを表します。このオブジェクトは、ワークブック内のすべてのシートに関する情報（著者、BIFFファイルのバージョン、など）を表します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.ColumnCountOutOfRangeException.#ctor">
+      <summary>
+        <br />
+ColumnCountOutOfRangeExceptionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.ColumnCountOutOfRangeException.#ctor(System.String)">
+      <summary>特定のエラーメッセージを使用して、ColumnCountOutOfRangeExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="message">エラーを説明するメッセージ。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.ColumnCountOutOfRangeException.#ctor">
+      <summary>デフォルトのエラーメッセージを使用して、ColumnCountOutOfRangeExceptionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.CompressionException.#ctor">
+      <summary>CompressionExceptionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.CompressionException.#ctor">
+      <summary>CompressionExceptionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.CompressionException.#ctor(System.String)">
+      <summary>エラーメッセージを指定して、CompressionExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="sMessage">例外の原因を説明するエラーメッセージ。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.CompressionException.#ctor(System.String,System.Exception)">
+      <summary>エラーメッセージ、およびこの例外の原因である内部例外への参照を指定して、CompressionExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="sMessage">例外の原因を説明するエラーメッセージ。</param>
+      <param name="oInnerException">現在の例外の原因であるExceptionインスタンス。innerExceptionパラメーターがnull参照(Visual Basicの場合はNothing)でない場合、現在の例外は、内部の例外を処理するcatchブロックで発生します。</param>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDColumn.Column">
+      <summary>列の番号を返します（０から始まります）。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDColumn.OwnerSheet">
+      <summary>列が置かれているDDSheetオブジェクトを返します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDColumn.Width">
+      <summary>列の幅を設定または取得します（Twips単位）。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDRow.#ctor(GrapeCity.SpreadBuilder.DDSheet,System.Int32)">
+      <summary>指定した親シートおよび行の番号の、DDRowインスタンスを作成します。</summary>
+      <param name="parentSheet">親となるシート。</param>
+      <param name="row">インスタンスが表す行番号（０から始まります）。</param>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDRow.AutoSize">
+      <summary>Excelが、コンテンツに合わせて行の高さを自動調整するかどうかを設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDRow.Height">
+      <summary>行の高さを設定または取得します（Twips単位）。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDSecurity.Password">
+      <summary>スプレッドシートのドキュメントを開くために入力できるパスワードを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDSecurity.ProtectedBy">
+      <summary>スプレッドシートのドキュメントをパスワードで保護するユーザー名を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDSecurity.ReadOnlyRecommended">
+      <summary>スプレッドシートのドキュメントが読み取り専用として保存されたかを示す値を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDSecurity.WritePassword">
+      <summary>スプレッドシートのドキュメントの書き込みパスワードを取得または設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheet.AddHorizontalPageBreak(System.UInt16,System.UInt16,System.UInt16)">
+      <summary>水平方向（行）のページ区切りを追加します。</summary>
+      <param name="row">ページ区切りを追加する行（１から始まります）。</param>
+      <param name="columnstart">ページ区切りを開始する列（１から始まります）。</param>
+      <param name="columnend">ページ区切りを終了する列（１から始まります）。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheet.AddImage">
+      <summary>指定した画像（PNG形式で格納されます）を、位置およびプロパティを指定してシートに追加します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheet.AddLine(GrapeCity.SpreadBuilder.Imaging.LineInfo)">
+      <summary>座標およびプロパティを指定して、線を追加します。</summary>
+      <param name="li">適切な線設定値に設定されたメンバを持つLineInfoオブジェクト。詳細については、LineInfoクラスを参照してください。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheet.AddVerticalPageBreak(System.UInt16,System.UInt16,System.UInt16)">
+      <summary>垂直方向（列）のページ区切りを追加します。</summary>
+      <param name="col">ページ区切りを追加する列（１から始まります）。</param>
+      <param name="rowstart">ページ区切りを開始する行（１から始まります）。</param>
+      <param name="rowend">ページ区切りを終了する行（１から始まります）。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheet.Cell(System.Int32,System.Int32)">
+      <summary>指定した行および列を表す DDCell オブジェクトを返します。</summary>
+      <returns>
+        <para>指定した行および列を表すDDCellオブジェクト</para>
+      </returns>
+      <param name="iRow">セルの行番号（０から始まります）。</param>
+      <param name="iColumn">
+        <para>セルの列番号（０から始まります）。</para>
+      </param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheet.Cells(GrapeCity.SpreadBuilder.Cells.DDCell,GrapeCity.SpreadBuilder.Cells.DDCell)">
+      <summary>指定した範囲の DDCells オブジェクトを返します。</summary>
+      <param name="start">始点のセル位置を示すDDCell</param>
+      <param name="end">終点のセル位置を示すDDCell</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheet.Clear">
+      <summary>すべてのプロパティおよびコンテンツを削除し、空のシートを効率的に作成します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheet.Columns(System.Int16)">
+      <summary>指定した列を表すDDColumnオブジェクトを返します。</summary>
+      <returns>
+        <para>指定した列を表すDDColumnオブジェクト</para>
+      </returns>
+      <param name="column">
+        <para>列のインデックス（０から始まる正数）。</para>
+      </param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheet.IsMerged(System.Int32,System.Int32)">
+      <summary>指定したセルが、マージされたグループに属する場合にtrueを返します。</summary>
+      <returns>ブール値。デフォルト値はFalseです。</returns>
+      <param name="row">マージ状態をチェックするセルが存在する行（０ベース）。</param>
+      <param name="column">マージ状態をチェックするセルが存在する列（０ベース）。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheet.Rows(System.Int32)">
+      <summary>指定した行を表すDDRowオブジェクトを返します。</summary>
+      <returns>
+        <para>指定した行を表すDDRowオブジェクト</para>
+      </returns>
+      <param name="iRow">DDRowを表す行のインデックス（０から始まる正数）。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheet.UnMergeCells(System.Int32,System.Int32)">
+      <summary>シートの指定したセルにマージされているマージ領域を解除し、それぞれ個々の値とスタイルを持つ別個のセルにします。</summary>
+      <param name="row">マージを解除する行（０～）。</param>
+      <param name="column">マージを解除する列（０～）。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheet.AddImage(System.Drawing.Image,GrapeCity.SpreadBuilder.Imaging.ImageInfo,System.Drawing.Color,System.Drawing.Color,System.Int32,System.Int16,System.Int32,System.Int16,System.Int32,System.Int16,System.Int32,System.Int16,System.String)">
+      <summary>指定した画像（PNG形式で格納されます）を、位置およびプロパティを指定してシートに追加します。</summary>
+      <param name="img">シートに配置するイメージを表す画像オブジェクト。<br /></param>
+      <param name="imageOptions">SpreadBuilder.Imaging.ImageInfo。<br /></param>
+      <param name="lineColor">画像上の罫線のSystem.Drawing.Color。</param>
+      <param name="backColor">画像の背景のSystem.Drawing.Color。</param>
+      <param name="columnLeft">画像を配置する左上角の列（０～）。</param>
+      <param name="dxL">colLで指定したセルの水平方向のどの位置に配置するかを、セル幅の1/1024単位で表す。</param>
+      <param name="rowTop">画像を配置する左上角の行（０～）。</param>
+      <param name="dyT">セルの垂直方向のどの位置に配置するかを、セルの高さの1/256単位で表す 。</param>
+      <param name="columnRight">画像を配置する右下角の列（０～）。</param>
+      <param name="dxR">columnRightで指定したセルの水平方向のどの位置に配置するかを、セル幅の1/1024単位で表す。</param>
+      <param name="rowBottom">画像を配置する右下角の行（０～）。</param>
+      <param name="dyB">rowBottomで指定したセルの垂直方向のどの位置に配置するかを、セルの高さの1/256単位で表す。</param>
+      <param name="hyperlink">画像にハイパーリンクを設定する場合は、ここにURLを指定します。設定しない場合は、空の文字列にします。</param>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDSheet.DisplayGridLines">
+      <summary>グリッド線をシートに表示するかどうかを示すフラグを、設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDSheet.Name">
+      <summary>シートの名前を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDSheet.PageSetup">
+      <summary>シートの現在の情報を表すPageSetupクラスを印刷時に返します。この情報は、Excelの［ページ設定］ダイアログボックスに表示されます。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDSheet.ParentSheets">
+      <summary>DDSheetオブジェクトが属するDDSheetsコレクションを返します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheetNameAlreadyExistsException.#ctor">
+      <summary>DDSheetNameAlreadyExistsExceptionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheets.AddNew">
+      <summary>空のDDSheetオブジェクトをコレクションに追加し、そのオブジェクトへの参照を返します。</summary>
+      <returns>
+        <para>新しく追加されたDDSheetオブジェクト</para>
+      </returns>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheets.Clear">
+      <summary>コレクションに含まれるすべてのDDSheetオブジェクトを削除します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheets.Move">
+      <summary>シートを、指定した位置へ移動します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheets.RemoveAt(System.Int32)">
+      <summary>指定したインデックス位置にあるDDSheetをコレクションから削除します。</summary>
+      <param name="iIndex">
+        <para>削除するDDSheetのインデックス。インデックスは０から始まります。</para>
+      </param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheets.Select">
+      <summary>Excelでファイルを開いたときに選択された状態となるシートを指定します。指定したインデックス位置にあるシートを選択し、その他のシートをすべて選択されていない状態にします。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheets.Move(System.String,System.Int16)">
+      <summary>指定した名前を持つシートを、指定した別の位置に移動します。</summary>
+      <param name="sName">移動するシートの名前。</param>
+      <param name="newPosition">移動させる新しいシートの位置。新しい位置が０未満である場合、シートはコレクションの先頭(０)に移動されます。新しい位置がこのコレクションの上限より大きな場合、シートはコレクションの末尾に移動されます。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheets.Move(System.Int16,System.Int16)">
+      <summary>指定した位置にあるシートを、指定した別の位置に移動します。</summary>
+      <param name="oldPosition">移動するシートの位置。</param>
+      <param name="newPosition">移動させる新しいシートの位置。新しい位置が０未満である場合、シートはコレクションの先頭(０)に移動されます。新しい位置がこのコレクションの上限より大きな場合、シートはコレクションの末尾に移動されます。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheets.Select(System.String)">
+      <summary>指定した名前を持つシートを選択し、その他のシートをすべて選択されていない状態にします。</summary>
+      <param name="sheetName">選択するDDSheetオブジェクトのNameプロパティの値 。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.DDSheets.Select(System.Int32)">
+      <summary>指定したインデックス位置にあるシートを選択し、その他のシートをすべて選択されていない状態にします。</summary>
+      <param name="sheetIndex">選択するシートのインデックス（０～）。</param>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDSheets.Count">
+      <summary>DDSheetsコレクションに含まれる要素の数を取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDSheets.Item(System.Int32)">
+      <summary>指定したDDSheetを取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDSheets.Item(System.Int32)">
+      <summary>指定したインデックス位置にあるDDSheetを取得します。C# では、このプロパティはDDSheetsクラスのインデクサになります。</summary>
+      <param name="iIndex">コレクション内の、取得するDDSheetのインデックス。</param>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.DDSheets.Item(System.String)">
+      <summary>指定した名前を持つDDSheetを取得します。C# では、このプロパティはDDSheetsクラスのインデクサになります。指定した名前のDDSheetがコレクションに存在しない場合は、nullが返されます。</summary>
+      <param name="sheetName">取得するDDSheetの名前。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.InvalidDDSheetNameException.#ctor">
+      <summary>
+        <span style="TEXT-ALIGN: left; TEXT-TRANSFORM: none; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; LETTER-SPACING: normal; DISPLAY: inline !important; FONT: 13px arial, sans, sans-serif; WHITE-SPACE: pre-wrap; FLOAT: none; COLOR: rgb(0,0,0); WORD-SPACING: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px">
+InvalidDDSheetNameExceptionクラスの新しいインスタンスを初期化します。</span>
+      </summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.InvalidDDSheetNameException.#ctor(System.String)">
+      <summary>パラメータ名を使用して、InvalidDDSheetNameExceptionインスタンスを作成します。</summary>
+      <param name="paramName">例外の原因であるパラメータの名前を取得します。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.InvalidDDSheetNameException.#ctor">
+      <summary>InvalidDDSheetNameExceptionインスタンスを作成します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.InvalidPasswordException.#ctor">
+      <summary>
+        <span style="TEXT-ALIGN: left; TEXT-TRANSFORM: none; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; LETTER-SPACING: normal; DISPLAY: inline !important; FONT: 13px arial, sans, sans-serif; WHITE-SPACE: pre-wrap; FLOAT: none; COLOR: rgb(0,0,0); WORD-SPACING: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px">
+InvalidPasswordExceptionクラスの新しいインスタンスを初期化します。</span>
+      </summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.InvalidPasswordException.#ctor(System.String)">
+      <summary>特定のエラーメッセージを使用して、InvalidPasswordExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="message">エラーを説明するメッセージ。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.InvalidPasswordException.#ctor">
+      <summary>デフォルトのエラー·メッセージを使用して、InvalidPasswordExceptionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.NoDDSheetsException.#ctor">
+      <summary>NoDDSheetsExceptionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.NoDDSheetsException.#ctor">
+      <summary>NoDDSheetsExceptionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.NoDDSheetsException.Message">
+      <summary>例外の原因を説明するエラーメッセージを返します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.RowCountOutOfRangeException.#ctor">
+      <summary>
+        <span style="TEXT-ALIGN: left; TEXT-TRANSFORM: none; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; LETTER-SPACING: normal; DISPLAY: inline !important; FONT: 13px arial, sans, sans-serif; WHITE-SPACE: pre-wrap; FLOAT: none; COLOR: rgb(0,0,0); WORD-SPACING: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px">
+RowCountOutOfRangeExceptionクラスの新しいインスタンスを初期化します。</span>
+      </summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.RowCountOutOfRangeException.#ctor(System.String)">
+      <summary>特定のエラーメッセージを使用して、RowCountOutOfRangeExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="message">エラーを説明するメッセージ。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.RowCountOutOfRangeException.#ctor">
+      <summary>デフォルトのエラーメッセージを使用して、RowCountOutOfRangeExceptionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.SpreadBuilderException.#ctor">
+      <summary>SpreadBuilderExceptionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.SpreadBuilderException.#ctor(System.String,System.Exception)">
+      <summary>エラーメッセージ、およびこの例外の原因である内部例外への参照を指定して、SpreadBuilderExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="message">例外の原因を説明するエラーメッセージ。</param>
+      <param name="innerException">現在の例外の原因であるExceptionインスタンス。innerExceptionパラメーターがnull参照(Visual Basicの場合はNothing)でない場合、現在の例外は、内部の例外を処理するcatchブロックで発生します。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.SpreadBuilderException.#ctor(System.String)">
+      <summary>エラーメッセージを指定して、SpreadBuilderExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="message">例外の原因を説明するエラーメッセージ。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.SpreadBuilderException.#ctor">
+      <summary>SpreadBuilderExceptionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.VersionNotImplementedException.#ctor">
+      <summary>VersionNotImplementedExceptionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.VersionNotImplementedException.#ctor(System.String)">
+      <summary>エラーメッセージを指定して、VersionNotImplementedExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="message">例外の原因を説明するエラーメッセージ。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.VersionNotImplementedException.#ctor(System.String,System.Exception)">
+      <summary>エラーメッセージ、およびこの例外の原因である内部例外への参照を指定して、VersionNotImplementedExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="message">例外の原因を説明するエラーメッセージ。</param>
+      <param name="innerException">現在の例外の原因であるExceptionインスタンス。innerExceptionパラメーターがnull参照(Visual Basicの場合はNothing)でない場合、現在の例外は、内部の例外を処理するcatchブロックで発生します。</param>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.VersionNotImplementedException.Message">
+      <summary>例外の原因を説明するエラーメッセージを返します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Workbook.#ctor">
+      <summary>Workbookクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Workbook.Clear">
+      <summary>すべてのシートを削除し、すべてのメンバのクラス変数のインスタンスを新規作成し、データ変数をデフォルトの値に初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Workbook.Save">
+      <summary>現在のワークブックを保存します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Workbook.Save(System.IO.Stream)">
+      <summary>現在のワークブックを、指定したストリームに保存します。</summary>
+      <param name="outputStream">
+        <para>ワークブックのデータを保存する出力ストリーム（MemoryStream、HttpResponse.OutputStreamなど）。</para>
+      </param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Workbook.Save(System.String)">
+      <summary>現在のワークブックを、指定したファイルに保存します。</summary>
+      <param name="filePath">保存先のファイル名。</param>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Workbook.FileFormat">
+      <summary>スプレッドシートが保存されるファイル形式を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Workbook.OpenXmlStandard">
+      <summary>Xlsx形式のファイルをエクスポートするときのOpen XMLドキュメントの適合レベルを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Workbook.ProtectWorkbookPassword">
+      <summary>ワークブック内の要素を保護するパスワードを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Workbook.ProtectWorkBookStructure">
+      <summary>シート構成を保護するかどうかを設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Workbook.ProtectWorkbookWindows">
+      <summary>ウィンドウを保護するかどうかを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Workbook.Security">
+      <summary>ドキュメントのセキュリティを初期化するためにDDSecurityオブジェクトを返します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Workbook.Sheets">
+      <summary>シートのコレクションを、DDSheetsコレクションオブジェクトで返します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Workbook.UseCompression">
+      <summary>Xlsx形式のファイルをエクスポートするとき圧縮するかどうかを取得また設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Workbook.UseDefaultPalette">
+      <summary>Excelのデフォルトのパレットでエクスポートドキュメントを設定または返します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Workbook.DefaultFontName">
+      <summary>デフォルトのフォントの名前を返します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Workbook.DefaultFontSizeInPoints">
+      <summary>デフォルトのフォントのサイズを返します（point単位）。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Cells.BiffCellBoolErrValues">
+      <summary>SetValue(BiffCellBoolErrValue)
+メソッドで設定可能な値です。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Cells.BiffCellBoolErrValues.Null">
+      <summary>ERROR.TYPE(エラー値) #NULL! を意味します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Cells.BiffCellBoolErrValues.False">
+      <summary>論理値FALSEを意味します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Cells.BiffCellBoolErrValues.True">
+      <summary>論理値TRUEを意味します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Cells.BiffCellBoolErrValues.Div0">
+      <summary>ERROR.TYPE(エラー値) #DIV/0! を意味します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Cells.BiffCellBoolErrValues.Value">
+      <summary>ERROR.TYPE(エラー値) #VALUE! を意味します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Cells.BiffCellBoolErrValues.Ref">
+      <summary>ERROR.TYPE(エラー値) #REF! を意味します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Cells.BiffCellBoolErrValues.Name">
+      <summary>ERROR.TYPE(エラー値) #NAME? を意味します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Cells.BiffCellBoolErrValues.Num">
+      <summary>ERROR.TYPE(エラー値) #NUM! を意味します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Cells.BiffCellBoolErrValues.NA">
+      <summary>ERROR.TYPE(エラー値) #N/Aを意味します。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Cells.CellTypes">
+      <summary>SpreadBuilderがサポートする、シート内のセルの種類です。値はDDCellクラスの Type
+プロパティで使用します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Cells.CellTypes.Blank">
+      <summary>SetValueBlankを使用してセルをクリアした場合、もしくは何も値を設定していない場合</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Cells.CellTypes.Label">
+      <summary>SetValue(string) を使用してセルに値を設定した場合</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Cells.CellTypes.Number">
+      <summary>SetValue(double)を使用してセルに値を設定た場合</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Cells.CellTypes.BoolErr">
+      <summary>SetValue(BiffCellBoolErrValues) を使用してセルに値を設定した場合</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Cells.MergeArea">
+      <summary>
+        <para>スプレッドシート内のマージ矩形領域を表す構造体。</para>
+        <para>この型のすべてのメンバの一覧については、MergeAreaメンバを参照してください。</para>
+      </summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Cells.MergeArea.#ctor(System.UInt16,System.UInt16,System.UInt16,System.UInt16)">
+      <summary>セルの座標を指定して、MergeAreaクラスの新しいインスタンスを初期化します。</summary>
+      <param name="rowFrom">マージ領域の先頭行。</param>
+      <param name="rowTo">マージ領域の末尾行。</param>
+      <param name="columnFrom">マージ領域の最左列。</param>
+      <param name="columnTo">マージ領域の最右列。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Cells.MergeArea.ContainsCell(System.Int32,System.Int32)">
+      <summary>指定したセルがMergeAreaに含まれているかどうかを示すブール値を返します。</summary>
+      <param name="row">セルの行。</param>
+      <param name="column">セルの列。</param>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.MergeArea.ColumnFrom">
+      <summary>マージ領域の最左列。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.MergeArea.ColumnTo">
+      <summary>マージ領域の最右列。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.MergeArea.RowFrom">
+      <summary>マージ領域の先頭行。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.MergeArea.RowTo">
+      <summary>マージ領域の末尾行。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Cells.MergeArea.Empty">
+      <summary>空のマージ領域を表します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Cells.MergeArea.SizeOf">
+      <summary>BIFFに書き込むときのマージ領域のサイズを返します。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Cells.DDCell">
+      <summary>シート内の単一のセルを表します。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Cells.DDCells">
+      <summary>シート内のセルのコレクションを表します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Cells.DDCell.GetValue">
+      <summary>セルの現在の値を返します。</summary>
+      <returns>
+        <para>
+返される値の種類は次のいずれかになります。null参照（セルの種類がCellTypes.Blankの場合）、System.String（セルの種類がCellTypes.Labelの場合）、System.Double（セルの種類がCellTypes.Numberの場合）、またはBiffCellBoolErrValues列挙体の１つの値（セルの種類がCellTypes.BoolErrの場合）。値を返す前にDDCellのTypeプロパティを使用してセルの種類を判断するか、返された値の種類をチェックします。</para>
+      </returns>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Cells.DDCell.Merge(System.UInt16,System.UInt16)">
+      <summary>セルを隣接するセルにマージします。</summary>
+      <param name="numberOfRowsToMerge">下方向にマージする行数。１に設定すると、１つ下のセルとマージされます。</param>
+      <param name="numberOfColumnsToMerge">マージする列数。１に設定すると、１つ右隣のセルとマージされます。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Cells.DDCell.SetValue">
+      <summary>指定したセルのタイプに、現在の値を格納します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Cells.DDCell.SetValueBlank">
+      <summary>セルのTypeをCellTypes.Blankに設定し、現在の値をクリアします。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Cells.DDCell.UnMerge">
+      <summary>セルに現在マージされているすべてのセルのマージを解除し、それぞれ個々の値とスタイルを持つ別個のセルにします。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Cells.DDCell.SetValue(System.Double)">
+      <summary>指定した数値をセルに格納します。セルの TypeはCellTypes.Numberに設定されます。</summary>
+      <param name="dblValue">セルの値として格納する数値。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Cells.DDCell.SetValue(System.String)">
+      <summary>指定した文字列をセルに格納します。セルの TypeはCellTypes.Labelに設定されます。</summary>
+      <param name="sValue">セルの値として格納する文字列。</param>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Cells.DDCell.SetValue(GrapeCity.SpreadBuilder.Cells.BiffCellBoolErrValues)">
+      <summary>指定したBiffCellBoolErrValues列挙体の値をセルに格納します。セルの Type
+はCellTypes.BoolErrに設定されます。</summary>
+      <param name="boolerrValue">セルに格納するBiffCellBoolErrValues列挙体の値。</param>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.Alignment">
+      <summary>セルの水平方向の文字の配置（横位置）を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.BorderBottomColor">
+      <summary>下罫線の色を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.BorderBottomStyle">
+      <summary>セルの下罫線の描画に使用する線のスタイルを設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.BorderDiagonalColor">
+      <summary>斜線の色を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.BorderDiagonalEnum">
+      <summary>斜線を右上がりにするか左上がりにするか両方（この場合はセルがXになります）にするかを設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.BorderDiagonalStyle">
+      <summary>斜線の描画に使用する線のスタイルを設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.BorderLeftColor">
+      <summary>左罫線の色を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.BorderLeftStyle">
+      <summary>セルの左罫線の描画に使用する線のスタイルを設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.BorderRightColor">
+      <summary>右罫線の色を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.BorderRightStyle">
+      <summary>セルの右罫線の描画に使用する線のスタイルを設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.BorderTopColor">
+      <summary>上罫線の色を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.BorderTopStyle">
+      <summary>セルの上罫線の描画に使用する線のスタイルを設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.FillColor">
+      <summary>セルの背景色（パターン）を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.FontBold">
+      <summary>太字のフォントを使用するかどうかを設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.FontItalic">
+      <summary>斜体のフォントを使用するかどうかを設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.FontName">
+      <summary>フォントの名前を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.FontSize">
+      <summary>フォントのサイズを設定または取得します（point単位）。指定した数字は0.5 point単位で一番近いサイズに丸められます。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.FontStrikeOut">
+      <summary>水平のテキスト取り消し線を付けてセル内のテキストを描画するかどうかを示す値を設定するか返します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.FontUnderlineStyle">
+      <summary>セルの下線のスタイルを設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.ForeColor">
+      <summary>セルの前景色（テキストの色）を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.Hyperlink">
+      <summary>セルをクリックしたときに、Excelが自動的に立ち上げるセルのハイパーリンクを設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.IsMerged">
+      <summary>セルが、マージされたグループに属する場合にTrueを返します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.MergeArea">
+      <summary>セルを含むマージ領域を表すMergeAreaオブジェクトを返します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.NumberFormat">
+      <summary>Excelの数値の表示形式を示す文字列を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.TextAngle">
+      <summary>セルのテキストの回転角度を設定または取得します。０は回転していない水平の状態を意味します。1～90は上方向に1～90度回転します。91～180は下方向に1～90度回転します。255は垂直になります。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.Type">
+      <summary>DDCellオブジェクトが表すセルの種類を取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.VertAlignment">
+      <summary>セルの垂直方向の文字の配置（縦位置）を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCell.WrapText">
+      <summary>セルのテキストを、折り返して全体を表示するかどうかを設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.Alignment">
+      <summary>セルの水平方向の文字の配置（横位置）を設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.BorderBottomColor">
+      <summary>下罫線の色を設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.BorderBottomStyle">
+      <summary>セルの下罫線の描画に使用する線のスタイルを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.BorderDiagonalColor">
+      <summary>斜線の色を設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.BorderDiagonalEnum">
+      <summary>斜線を右上がりにするか左上がりにするか両方（この場合はセルがXになります）にするかを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.BorderDiagonalStyle">
+      <summary>斜線の描画に使用する線のスタイルを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.BorderLeftColor">
+      <summary>左罫線の色を設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.BorderLeftStyle">
+      <summary>セルの左罫線の描画に使用する線のスタイルを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.BorderRightColor">
+      <summary>右罫線の色を設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.BorderRightStyle">
+      <summary>セルの右罫線の描画に使用する線のスタイルを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.BorderTopColor">
+      <summary>上罫線の色を設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.BorderTopStyle">
+      <summary>セルの上罫線の描画に使用する線のスタイルを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.Count">
+      <summary>DDCells内のセル数を取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.FillColor">
+      <summary>セルの背景色（パターン）を設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.FontBold">
+      <summary>太字のフォントを使用するかどうかを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.FontItalic">
+      <summary>斜体のフォントを使用するかどうかを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.FontName">
+      <summary>フォントの名前を設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.FontSize">
+      <summary>フォントのサイズを設定します（point単位）。指定した数字は0.5 point単位で一番近いサイズに丸められます。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.FontStrikeOut">
+      <summary>水平のテキスト取り消し線を付けてセル内のテキストを描画するかどうかを示す値を設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.FontUnderlineStyle">
+      <summary>セルの下線のスタイルを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.ForeColor">
+      <summary>セルの前景色（テキストの色）を設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.NumberFormat">
+      <summary>Excelの数値の表示形式を示す文字列を設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.TextAngle">
+      <summary>セルのテキストの回転角度を設定します。０は回転していない水平の状態を意味します。1～90は上方向に1～90度回転します。91～180は下方向に1～90度回転します。255は垂直になります。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.VertAlignment">
+      <summary>セルの垂直方向の文字の配置（縦位置）を設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Cells.DDCells.WrapText">
+      <summary>セルのテキストを、折り返して全体を表示するかどうかを設定します。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Imaging.ImageLineStyle">
+      <summary>画像に接する線のスタイルを指定します。ImageInfo.LineStyleで使用します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ImageLineStyle.Solid">
+      <summary>実線。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ImageLineStyle.Dash">
+      <summary>破線。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ImageLineStyle.Dot">
+      <summary>点線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ImageLineStyle.DashDot">
+      <summary>一点鎖線。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ImageLineStyle.DashDotDot">
+      <summary>二点鎖線。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ImageLineStyle.Null">
+      <summary>なし。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ImageLineStyle.DarkGray">
+      <summary>システム定義色。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ImageLineStyle.MediumGray">
+      <summary>システム定義色。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ImageLineStyle.LightGray">
+      <summary>システム定義色。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Imaging.ImageLineWeight">
+      <summary>画像に接する線の太さを指定します。ImageInfo.LineWeightで使用します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ImageLineWeight.Hairline">
+      <summary>極細線。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ImageLineWeight.Single">
+      <summary>細線。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ImageLineWeight.Double">
+      <summary>太線。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ImageLineWeight.Thick">
+      <summary>極太線。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Imaging.LineArrowHeadLengths">
+      <summary>Excelで使用する矢印の長さを表します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineArrowHeadLengths.Short">
+      <summary>短い</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineArrowHeadLengths.Medium">
+      <summary>標準</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineArrowHeadLengths.Long">
+      <summary>長い</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Imaging.LineArrowHeadStyles">
+      <summary>Excelで使用する矢印のスタイルを表します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineArrowHeadStyles.None">
+      <summary>なし。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineArrowHeadStyles.Open">
+      <summary>矢印１。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineArrowHeadStyles.Filled">
+      <summary>矢印２。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineArrowHeadStyles.DoubleEndedOpen">
+      <summary>ひし型。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineArrowHeadStyles.DoubleEndedFilled">
+      <summary>丸。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Imaging.LineArrowHeadWidths">
+      <summary>Excelで使用する矢印の幅を表します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineArrowHeadWidths.Narrow">
+      <summary>細い。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineArrowHeadWidths.Medium">
+      <summary>標準。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineArrowHeadWidths.Wide">
+      <summary>太い。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Imaging.LineStyles">
+      <summary>BIFFで使用する線のスタイルを表します。ExcelのBIFFファイル形式のバージョンによって、有効でない値があるので注意してください。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineStyles.Solid">
+      <summary>実線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineStyles.SmallDash">
+      <summary>破線（Excel 2000にはないメニュー項目）</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineStyles.SquareDot">
+      <summary>点線（四角い点）</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineStyles.SmallDashSquareDot">
+      <summary>一点鎖線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineStyles.SmallDashSquareDotSquareDot">
+      <summary>二点鎖線（Excel 2000にはないメニュー項目）</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineStyles.LooselySpacedSquareDot">
+      <summary>離れている点線（角四角い点）（Excel 2000にはないメニュー項目）</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineStyles.Dash">
+      <summary>破線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineStyles.LongDash">
+      <summary>長い破線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineStyles.DashDot">
+      <summary>長い鎖線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineStyles.LongDashDot">
+      <summary>長い一点鎖線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineStyles.LongDashDotDot">
+      <summary>長い二点鎖線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineStyles.RoundDot">
+      <summary>点線（丸い点）</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineStyles.OldTransparent">
+      <summary>透明（線なし）。BIFFのバージョン3、4、5、7でのみ有効</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Imaging.ObjectDirection">
+      <summary>線または画像の向きを決定します。DDSheet.AddLineとDDSheet.AddImageで使用します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ObjectDirection.UpperLeftToLowerRight">
+      <summary>左上から右下へ</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ObjectDirection.UpperRightToLowerLeft">
+      <summary>右上から左下へ</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ObjectDirection.LowerRightToUpperLeft">
+      <summary>右下から左上へ</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.ObjectDirection.LowerLeftToUpperRight">
+      <summary>左下から右上へ</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Imaging.SBFloatingMoveType">
+      <summary>セルと共に線を移動かリサイズできるかをで定義します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.SBFloatingMoveType.MoveNoSize">
+      <summary>サイズを変更せずに線とセルを移動する。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.SBFloatingMoveType.MoveSize">
+      <summary>線とセルをリサイズか移動します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.SBFloatingMoveType.NoMoveNoSize">
+      <summary>線は固定で、セルと共にリサイズか移動できません。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Imaging.ImageInfo">
+      <summary>画像に関するさまざまなオプションを指定するために、DDSheet.AddImage によって使用されます。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Imaging.ImageInfo.AutoFill">
+      <summary>書式設定ダイアログボックスのパターンタブで、パターンを自動にするならばTrueを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Imaging.ImageInfo.AutoSize">
+      <summary>セルに合わせて移動やサイズ変更をするならばTrueを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Imaging.ImageInfo.FillPattern">
+      <summary>画像の背景を塗りつぶすかどうかを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Imaging.ImageInfo.LineStyle">
+      <summary>画像の枠線のスタイルを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Imaging.ImageInfo.LineWeight">
+      <summary>画像の枠線の幅を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Imaging.ImageInfo.MoveWithCells">
+      <summary>書式設定ダイアログボックスのプロパティタブで、セルに合わせて移動するに設定するならばTrueを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Imaging.ImageInfo.QuadrantIndex">
+      <summary>画像の始点と終点の方向を定義します。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Imaging.Biff7PictureRecord">
+      <summary>このクラスは、BIFF7 PicturesのOBJレコードのバイナリ表現を表します。 画像データは、プログラムにより適切であると判断された形式（WMFやBMP）として保存されます。 本質的にそれがBIFF7の画像に固有のいくつかの追加の "サブレコードのフィールを持つOBJレコードとして保存されます。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Imaging.LineInfo">
+      <summary>罫線情報を表します。Sheet.AddLineメソッドで使用して、線に関する情報を指定します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Imaging.Biff7PictureRecord.#ctor">
+      <summary>Biff7PictureRecordクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Imaging.LineInfo.#ctor">
+      <summary>LineInfoクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.SpreadBuilder.Imaging.LineInfo.#ctor">
+      <summary>LineInfoクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Imaging.LineInfo.ColumnLeft">
+      <summary>オブジェクトのバウンドしている四角形の左上隅を含む列。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Imaging.LineInfo.ColumnRight">
+      <summary>オブジェクトのバウンドしている四角形の右下隅を含む列。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Imaging.LineInfo.RowBottom">
+      <summary>オブジェクトのバウンドしている四角形の右下隅を含む行。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Imaging.LineInfo.RowTop">
+      <summary>オブジェクトのバウンドしている四角形の左上隅を含む行。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineInfo.Color">
+      <summary>Excelのラインの色。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineInfo.dxL">
+      <summary>セルの幅の1/1024の長さを１単位として、セルの左側の境界線からラインの左端までの距離を指定します。つまり、dxL引数に０を渡すとセルの左側の境界線、1023を渡すとセルの右側の境界線の位置になります。したがって511を渡すと、ラインの左端がだいたいセルの中央（横方向）に位置します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineInfo.dxR">
+      <summary>セルの幅の1/1024の長さを１単位として、セルの右側の境界線からラインの右端までの距離を指定します。つまり、dxR引数に０を渡すとセルの右側の境界線の位置になります。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineInfo.dyB">
+      <summary>セルの幅の1/1024の長さを１単位として、セルの下側の境界線からラインの下端までの距離を指定します。つまり、dyB引数に０を渡すとセルの下側の境界線の位置になります。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineInfo.dyT">
+      <summary>セルの高さの1/1024の長さを１単位として、セルの上側の境界線からラインの上端までの距離を指定します。つまり、dyT引数に０を渡すとセルの上側の境界線、255を渡すとセルの右側の境界線の位置になります。したがって127を渡すと、ラインの上端がだいたいセルの中央（縦方向）に位置します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineInfo.EndAHLength">
+      <summary>Excelの終了矢印の長さ。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineInfo.EndAHStyle">
+      <summary>Excelの終了矢印のスタイル。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineInfo.EndAHWidth">
+      <summary>Excelの終了矢印の幅。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineInfo.fAuto">
+      <summary>Excelにおける自動罫線オプション。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineInfo.iQu">
+      <summary>ライン方向を指定するには、GrapeCity.SpreadBuilder.Imaging.ObjectDirection列挙体を使用します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineInfo.MoveType">
+      <summary>セルと共にラインを移動するかリサイズするかを設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineInfo.StartAHLength">
+      <summary>Excelの開始矢印の長さ。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineInfo.StartAHStyle">
+      <summary>Excelの開始矢印のスタイル。LineArrowHeadStyles列挙型を使用して、行の先頭に開始矢印のスタイルを指定します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineInfo.StartAHWidth">
+      <summary>Excelの開始矢印の幅。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineInfo.Style">
+      <summary>線のスタイルを指定します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Imaging.LineInfo.Weight">
+      <summary>線の太さを指定します。Excelで列挙された線の太さの値のいずれかに設定されています。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Printing.PagePrintOrder">
+      <summary>PageSetup.Orderプロパティで使用します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Printing.PagePrintOrder.DownThenOver">
+      <summary>単一のページより広くて長いスプレッドシートの場合は、Excelはシートの左側を上から下に印刷した後、シートの右側を上から下に印刷します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Printing.PagePrintOrder.OverThenDown">
+      <summary>単一のページより広くて長いスプレッドシートの場合は、Excelはシートの先頭ページを左から右に印刷した後、次のページを左から右に印刷します。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Printing.PagePrintOrientation">
+      <summary>
+        <para>PageSetup.Orientationプロパティで使用して、ページを横で印刷するか、縦で印刷するか、を設定します。</para>
+      </summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Printing.PagePrintOrientation.Portrait">
+      <summary>縦で印刷します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Printing.PagePrintOrientation.Landscape">
+      <summary>横で印刷します。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Printing.PageSetup">
+      <summary>ワークシートのページ設定の情報（余白、用紙サイズなど）を表します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.BlackAndWhite">
+      <summary>ドキュメントの要素を白黒印刷する場合は、trueに設定します。読み取り／書き込み可能なブール型です。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.BottomMargin">
+      <summary>下余白の値を設定または取得します（point単位）。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.Draft">
+      <summary>シートの印刷時に画像を含めない場合はtrueに設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.FirstPageNumber">
+      <summary>先頭ページ番号を設定または取得します。PageSetup.FirstPageNumberAuto（デフォルト）に設定すると、先頭ページ番号は自動になります。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.FitToPage">
+      <summary>〈次のページ数に合わせて印刷〉オプションボタンがONかどうかを返します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.FitToPagesTall">
+      <summary>ページの高さに合わせて印刷するワークシートのページ数を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.FitToPagesWide">
+      <summary>ページの幅に合わせて印刷する、ワークシートのページ数を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.FooterMargin">
+      <summary>ページの下端からフッタまでの距離を設定または取得します（point単位）。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.HeaderMargin">
+      <summary>ページの上端からヘッダまでの距離を設定または取得します（point単位）。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.LeftMargin">
+      <summary>左余白の値を設定または取得します（point単位）。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.Order">
+      <summary>大きなワークシートを印刷する場合に、ページ番号を付ける順番を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.Orientation">
+      <summary>印刷の向き（ページを、横に印刷するか縦に印刷するか）を設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.PaperSize">
+      <summary>印刷する用紙のサイズを設定または取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.PrintNotes">
+      <summary>コメントを、画面表示イメージで印刷する場合はtrueに設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.RightMargin">
+      <summary>右余白の値を設定または取得します（point単位）。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.TopMargin">
+      <summary>上余白の値を設定または取得します（point単位）。</summary>
+    </member>
+    <member name="P:GrapeCity.SpreadBuilder.Printing.PageSetup.Zoom">
+      <summary>〈拡大/縮小〉オプションボタンをONにし、拡大縮小率を設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Printing.PageSetup.FirstPageNumberAuto">
+      <summary>
+        <para>この値をPageSetup.FirstPageNumberプロパティで使用すると、先頭ページ番号は自動になります。</para>
+      </summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Style.BorderDiagonalStyles">
+      <summary>DDCell.BorderDiagonalEnum プロパティで使用します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderDiagonalStyles.None">
+      <summary>斜めの罫線を描画しません。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderDiagonalStyles.Down">
+      <summary>左上端から右下端に向かって罫線を描画します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderDiagonalStyles.Up">
+      <summary>左下端から右上端に向かって罫線を描画します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderDiagonalStyles.Both">
+      <summary>左上端から右下端と、左下端から右上端に向かって罫線を描画します。</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Style.BorderLineStyle">
+      <summary>罫線の描画に使用する線のスタイルです。DDCell.BorderTopStyle、<see cref="GrapeCity.ActiveReports.Export.Excel.v9~GrapeCity.SpreadBuilder.Cells.DDCell~BorderBottomStyle.html">DDCell.BorderBottomStyle</see>プロパティなどで使用します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderLineStyle.None">
+      <summary>なし</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderLineStyle.Thin">
+      <summary>１倍幅の実線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderLineStyle.Medium">
+      <summary>２倍幅の実線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderLineStyle.Dashed">
+      <summary>１倍幅の点線（点と点の間が狭い）</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderLineStyle.Dotted">
+      <summary>１倍幅の点線（点と点の間がさらに狭い）</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderLineStyle.Thick">
+      <summary>３倍幅の実線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderLineStyle.Double">
+      <summary>１倍幅の二重線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderLineStyle.Hair">
+      <summary>１倍幅の点線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderLineStyle.MediumDashed">
+      <summary>２倍幅の点線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderLineStyle.DashDot">
+      <summary>１倍幅の一点鎖線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderLineStyle.MediumDashDot">
+      <summary>２倍幅の一点鎖線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderLineStyle.DashDotDot">
+      <summary>１倍幅の二点鎖線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderLineStyle.MediumDashDotDot">
+      <summary>２倍幅の二点鎖線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.BorderLineStyle.SlantedDashDot">
+      <summary>２倍幅の一点鎖線（傾斜線）</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Style.FontUnderlineStyles">
+      <summary>下線のスタイルです。DDCell.<see cref="GrapeCity.ActiveReports.Export.Excel.v9~GrapeCity.SpreadBuilder.Cells.DDCell~FontUnderlineStyle.html">FontUnderlineStyle</see>プロパティで使用します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.FontUnderlineStyles.None">
+      <summary>下線なし</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.FontUnderlineStyles.Single">
+      <summary>下線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.FontUnderlineStyles.Double">
+      <summary>二重下線</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.FontUnderlineStyles.SingleAcc">
+      <summary>下線（会計）</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.FontUnderlineStyles.DoubleAcc">
+      <summary>二重下線（会計）</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Style.HorzAlignments">
+      <summary>セルの文字の水平配置（横位置）の種類です。DDCell.Alignmentプロパティで使用します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.HorzAlignments.General">
+      <summary>標準</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.HorzAlignments.Left">
+      <summary>左詰め（インデント）</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.HorzAlignments.Center">
+      <summary>中央揃え</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.HorzAlignments.Right">
+      <summary>右詰め（インデント）</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.HorzAlignments.Fill">
+      <summary>繰り返し</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.HorzAlignments.Justify">
+      <summary>両端揃え</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.HorzAlignments.CenterAcrossSelection">
+      <summary>選択範囲ないで中央</summary>
+    </member>
+    <member name="T:GrapeCity.SpreadBuilder.Style.VertAlignments">
+      <summary>セルの文字の垂直配置（縦位置）の種類です。DDCell.VertAlignmentプロパティで使用します。</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.VertAlignments.Top">
+      <summary>上詰め</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.VertAlignments.Center">
+      <summary>中央揃え</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.VertAlignments.Bottom">
+      <summary>下詰め</summary>
+    </member>
+    <member name="F:GrapeCity.SpreadBuilder.Style.VertAlignments.Justify">
+      <summary>両端揃え</summary>
+    </member>
+  </members>
+</doc>

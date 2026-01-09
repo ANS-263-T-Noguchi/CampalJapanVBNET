@@ -1,0 +1,227 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+CanpalApp
+</name>
+</assembly>
+<members>
+<member name="P:CanpalApp.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:CanpalApp.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="T:CanpalApp.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="F:CanpalApp.FrmDL010.D_PRG_ID">
+	<summary>
+ ストアド(表示用)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:CanpalApp.FrmDL010.D_SQL">
+	<summary>
+ SQL
+ </summary>
+	<remarks></remarks>
+</member><member name="F:CanpalApp.FrmDL010.D_TBL">
+	<summary>
+ データテーブル
+ </summary>
+	<remarks></remarks>
+</member><member name="F:CanpalApp.FrmDL010.D_MOD">
+	<summary>
+ モード
+ </summary>
+	<remarks></remarks>
+</member><member name="F:CanpalApp.FrmDL010.D_KEY">
+	<summary>
+ キー保存
+ </summary>
+	<remarks></remarks>
+</member><member name="F:CanpalApp.FrmDL010.S_FLG">
+	<summary>
+ 0:初回画面起動時 1:それ以外
+ </summary>
+	<remarks></remarks>
+</member><member name="F:CanpalApp.FrmDL010.D_PRG_VER">
+	<summary>
+ バージョン
+ </summary>
+	<remarks></remarks>
+</member><member name="F:CanpalApp.FrmDL010.P_Changed">
+	<summary>
+ data changed flag (if data registered or updated, return True)
+ </summary>
+	<remarks></remarks>
+</member><member name="F:CanpalApp.FrmDL010.D_TGT_VAL">
+	<summary>
+ ラジオボタンvalue
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.#ctor">
+	<summary>
+ Constructor
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.TXT_GotFocus(System.Object,System.EventArgs)">
+	<summary>
+ 参照キーのコントロール:MultiRow以外
+ </summary>
+	<param name="sender"></param>
+	<param name="e"></param>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.Number_TextChanging(System.Object,GrapeCity.Win.Editors.TextChangingEventArgs)">
+	<summary>
+ 数値が変更されたら
+ </summary>
+	<param name="sender"></param>
+	<param name="e"></param>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.SUB_BTN_CTL">
+	<summary>
+ 検索ボタン制御
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_F01">
+	<summary>
+ F1 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_F02">
+	<summary>
+ F2 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_F03">
+	<summary>
+ F3 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_F04">
+	<summary>
+ F4 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_F05">
+	<summary>
+ F5 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_F06">
+	<summary>
+ F6 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_F07">
+	<summary>
+ F7 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_F08">
+	<summary>
+ F8 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_F09">
+	<summary>
+ F9 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_F10">
+	<summary>
+ F10 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_F11">
+	<summary>
+ F11 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_F12">
+	<summary>
+ F12 処理
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_PRG_INT">
+	<summary>
+ プログラム初期化
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.SUB_RMV_EVT">
+	<summary>
+ イベントの削除
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.SUB_ADD_EVT">
+	<summary>
+ イベントの追加
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_SCR_INT">
+	<summary>
+ 画面初期化
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_SET_MOD(System.String)">
+	<summary>
+ 処理モードセット
+ </summary>
+	<param name="P1">モード</param>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_PRG_END">
+	<summary>
+ プログラム終了
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_SCR_CHK">
+	<summary>
+ 画面入力値検査
+ </summary>
+	<returns>True:入力エラーなし / False:入力エラーあり</returns>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_GET_DAT">
+	<summary>
+ データの取得
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.SUB_DSP_LST">
+	<summary>
+ 項目参照
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_CMD_RPT">
+	<summary>
+ 出力
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_SAV_PDF">
+	<summary>
+ PDF保存
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_SAV_CSV">
+	<summary>
+ CSV保存
+ </summary>
+	<remarks></remarks>
+</member><member name="M:CanpalApp.FrmDL010.FNC_RCV_LST(System.Int32,System.Data.DataRow)">
+	<summary>
+ 検索結果受取
+ </summary>
+	<param name="P1">参照インデｯクス</param>
+	<param name="P2">DataRow</param>
+	<remarks></remarks>
+</member><member name="T:CanpalApp.FrmDL010">
+	<summary>
+ 受注チェックリスト出力
+ </summary>
+	<remarks></remarks>
+</member>
+</members>
+</doc>

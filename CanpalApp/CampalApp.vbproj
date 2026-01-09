@@ -1,0 +1,2167 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A65F6AF7-6496-416B-9928-A8117F04F88E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>CampalApp</RootNamespace>
+    <AssemblyName>CampalApp</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>CampalApp.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>CampalApp.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DocumentationFile>CampalApp.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DocumentationFile>CampalApp.xml</DocumentationFile>
+    <Optimize>true</Optimize>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="GrapeCity.ActiveReports.Calendar.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Chart.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Dashboard.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Design.Win.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Diagnostics.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Document.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Export.Document.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Export.Excel.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Export.Html.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Export.Image.Unsafe.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Export.Image.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Export.Pdf.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Export.Rdf.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Export.Word.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Export.Xaml.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Export.Xml.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Extensibility.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Interop.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.OracleClient.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Serializer.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Viewer.Win.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Viewer.Wpf.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.VisualStudio.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Web.Design.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.ActiveReports.Web.v9, Version=9.3.6979.1, Culture=neutral, PublicKeyToken=cc4967777c49a3ff">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.Framework.InputMan.v23, Version=2.3.2015.918, Culture=neutral, PublicKeyToken=fdd90f5c44b73170, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.Framework.MultiRow.v23, Version=2.3.2015.918, Culture=neutral, PublicKeyToken=fdd90f5c44b73170, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.Framework.PlusPak.v22, Version=2.2.2014.423, Culture=neutral, PublicKeyToken=fdd90f5c44b73170" />
+    <Reference Include="GrapeCity.Framework.PlusPak.v23, Version=2.3.2015.918, Culture=neutral, PublicKeyToken=fdd90f5c44b73170, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.PDF, Version=8.0.2015.918, Culture=neutral, PublicKeyToken=63a9ba12b6923243, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.Win.Editors.Design.v80, Version=8.0.2015.918, Culture=neutral, PublicKeyToken=0ce01a33ce55ca12, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.Win.Editors.v80, Version=8.0.2015.918, Culture=neutral, PublicKeyToken=0ce01a33ce55ca12, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.Win.FunctionKey.Design.v80, Version=8.0.2015.918, Culture=neutral, PublicKeyToken=aa208f7e417ecbb3, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.Win.FunctionKey.v80, Version=8.0.2015.918, Culture=neutral, PublicKeyToken=aa208f7e417ecbb3, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.Win.Input.Interop.v80, Version=8.0.2015.918, Culture=neutral, PublicKeyToken=40ae1c5c604f43d6, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.Win.MultiRow.v80, Version=8.0.2015.918, Culture=neutral, PublicKeyToken=0f7a722ee3c2bdd9, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.Win.PlusPak.Calendar.Design.v80, Version=8.0.2015.918, Culture=neutral, PublicKeyToken=63a9ba12b6923243, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.Win.PlusPak.Calendar.v80, Version=8.0.2015.918, Culture=neutral, PublicKeyToken=63a9ba12b6923243, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.Win.PlusPak.Design.v80, Version=8.0.2015.918, Culture=neutral, PublicKeyToken=63a9ba12b6923243, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="GrapeCity.Win.PlusPak.v80, Version=8.0.2015.918, Culture=neutral, PublicKeyToken=63a9ba12b6923243, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Frm\Jisseki\frm_CC_UJ001_R01.Designer.vb">
+      <DependentUpon>frm_CC_UJ001_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UJ001_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UJ002_R01.Designer.vb">
+      <DependentUpon>frm_CC_UJ002_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UJ002_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UJ003_R01.Designer.vb">
+      <DependentUpon>frm_CC_UJ003_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UJ003_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UJ004_R01.Designer.vb">
+      <DependentUpon>frm_CC_UJ004_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UJ004_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UJ005_R01.Designer.vb">
+      <DependentUpon>frm_CC_UJ005_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UJ005_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UJ006_R01.Designer.vb">
+      <DependentUpon>frm_CC_UJ006_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UJ006_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UJ007_R01.Designer.vb">
+      <DependentUpon>frm_CC_UJ007_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UJ007_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UK003_R01.Designer.vb">
+      <DependentUpon>frm_CC_UK003_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UK003_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UK004_R01.Designer.vb">
+      <DependentUpon>frm_CC_UK004_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UK004_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UJ008_R01.Designer.vb">
+      <DependentUpon>frm_CC_UJ008_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UJ008_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UK005_R01.Designer.vb">
+      <DependentUpon>frm_CC_UK005_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_UK005_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Kaikake\frm_CK_F201_U301.Designer.vb">
+      <DependentUpon>frm_CK_F201_U301.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Kaikake\frm_CK_F201_U301.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Kaikake\frm_CK_TH001_F01.Designer.vb">
+      <DependentUpon>frm_CK_TH001_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Kaikake\frm_CK_TH001_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Kaikake\frm_CK_TH001_I01.Designer.vb">
+      <DependentUpon>frm_CK_TH001_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Kaikake\frm_CK_TH001_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M002_F01.Designer.vb">
+      <DependentUpon>frm_CC_M002_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M002_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M002_I01.Designer.vb">
+      <DependentUpon>frm_CC_M002_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M002_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M004_F01 .Designer.vb">
+      <DependentUpon>frm_CC_M004_F01 .vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M004_F01 .vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M004_I01.Designer.vb">
+      <DependentUpon>frm_CC_M004_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M004_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M005_F01.Designer.vb">
+      <DependentUpon>frm_CC_M005_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M005_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M005_I01.Designer.vb">
+      <DependentUpon>frm_CC_M005_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M005_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M010_F01.Designer.vb">
+      <DependentUpon>frm_CC_M010_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M010_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M010_I01.Designer.vb">
+      <DependentUpon>frm_CC_M010_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M010_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M101_I01.Designer.vb">
+      <DependentUpon>frm_CC_M101_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M101_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M103_I01.Designer.vb">
+      <DependentUpon>frm_CC_M103_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M103_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M104_F01.Designer.vb">
+      <DependentUpon>frm_CC_M104_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M104_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M104_I01.Designer.vb">
+      <DependentUpon>frm_CC_M104_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M104_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M105_F01.Designer.vb">
+      <DependentUpon>frm_CC_M105_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M105_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M105_I01.Designer.vb">
+      <DependentUpon>frm_CC_M105_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M105_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M106_I01.Designer.vb">
+      <DependentUpon>frm_CC_M106_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M106_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M107_F01.Designer.vb">
+      <DependentUpon>frm_CC_M107_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M107_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M107_I01.Designer.vb">
+      <DependentUpon>frm_CC_M107_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M107_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M401_F01.Designer.vb">
+      <DependentUpon>frm_CC_M401_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M401_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M401_I01.Designer.vb">
+      <DependentUpon>frm_CC_M401_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M401_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M402_F01.Designer.vb">
+      <DependentUpon>frm_CC_M402_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M402_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M402_I01.Designer.vb">
+      <DependentUpon>frm_CC_M402_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M402_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CK_F401_I01.Designer.vb">
+      <DependentUpon>frm_CK_F401_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CK_F401_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CK_F401_F01.Designer.vb">
+      <DependentUpon>frm_CK_F401_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CK_F401_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M110_F01.Designer.vb">
+      <DependentUpon>frm_CC_M110_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M110_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M110_I01.Designer.vb">
+      <DependentUpon>frm_CC_M110_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M110_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M201_F01.Designer.vb">
+      <DependentUpon>frm_CC_M201_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M201_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M201_I01.Designer.vb">
+      <DependentUpon>frm_CC_M201_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M201_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M904_F01.Designer.vb">
+      <DependentUpon>frm_CC_M904_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M904_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M904_I01.Designer.vb">
+      <DependentUpon>frm_CC_M904_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M904_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M202_F01.Designer.vb">
+      <DependentUpon>frm_SYS_M202_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M202_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M202_I01.Designer.vb">
+      <DependentUpon>frm_SYS_M202_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M202_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M801_F01.Designer.vb">
+      <DependentUpon>frm_SYS_M801_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M801_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M801_I01.Designer.vb">
+      <DependentUpon>frm_SYS_M801_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M801_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M802_F01.Designer.vb">
+      <DependentUpon>frm_SYS_M802_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M802_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M802_I01.Designer.vb">
+      <DependentUpon>frm_SYS_M802_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M802_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M101_F01.Designer.vb">
+      <DependentUpon>frm_CC_M101_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M101_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M803_F01.Designer.vb">
+      <DependentUpon>frm_SYS_M803_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M803_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M803_I01.Designer.vb">
+      <DependentUpon>frm_SYS_M803_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M803_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M805_I01.Designer.vb">
+      <DependentUpon>frm_SYS_M805_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M805_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M902_F01.Designer.vb">
+      <DependentUpon>frm_SYS_M902_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M902_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M902_I01.Designer.vb">
+      <DependentUpon>frm_SYS_M902_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_SYS_M902_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M106_F01.Designer.vb">
+      <DependentUpon>frm_CC_M106_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M106_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CU_F305_F01.designer.vb">
+      <DependentUpon>frm_CU_F305_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CU_F305_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CU_F305_I01.designer.vb">
+      <DependentUpon>frm_CU_F305_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CU_F305_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CU_POS701_I01.Designer.vb">
+      <DependentUpon>frm_CU_POS701_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CU_POS701_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_F101_U01.Designer.vb">
+      <DependentUpon>frm_CC_F101_U01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_F101_U01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_F803_I02.Designer.vb">
+      <DependentUpon>frm_CC_F803_I02.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_F803_I02.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_F803_I01.Designer.vb">
+      <DependentUpon>frm_CC_F803_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_F803_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_JU001_F01.Designer.vb">
+      <DependentUpon>frm_CC_JU001_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_JU001_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_JU001_I01.Designer.vb">
+      <DependentUpon>frm_CC_JU001_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_JU001_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_JU001_R01.Designer.vb">
+      <DependentUpon>frm_CC_JU001_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_JU001_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_JU003_F01.Designer.vb">
+      <DependentUpon>frm_CC_JU003_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_JU003_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_JU003_I01.Designer.vb">
+      <DependentUpon>frm_CC_JU003_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_JU003_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_JU004_F01.Designer.vb">
+      <DependentUpon>frm_CC_JU004_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_JU004_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_JU004_I01.Designer.vb">
+      <DependentUpon>frm_CC_JU004_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_JU004_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_NI001_F01.designer.vb">
+      <DependentUpon>frm_CC_NI001_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_NI001_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_NI001_I01.designer.vb">
+      <DependentUpon>frm_CC_NI001_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_NI001_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_NI001_U01.Designer.vb">
+      <DependentUpon>frm_CC_NI001_U01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_NI001_U01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK001_F01.Designer.vb">
+      <DependentUpon>frm_CC_UK001_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK001_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK001_I01.Designer.vb">
+      <DependentUpon>frm_CC_UK001_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK001_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK001_R01.Designer.vb">
+      <DependentUpon>frm_CC_UK001_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK001_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK002_F01.Designer.vb">
+      <DependentUpon>frm_CC_UK002_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK002_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK002_I01.Designer.vb">
+      <DependentUpon>frm_CC_UK002_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK002_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK110_R01.Designer.vb">
+      <DependentUpon>frm_CC_UK110_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK110_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK113_R01.Designer.vb">
+      <DependentUpon>frm_CC_UK113_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK113_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK201_U01.Designer.vb">
+      <DependentUpon>frm_CC_UK201_U01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK201_U01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK202_U01.Designer.vb">
+      <DependentUpon>frm_CC_UK202_U01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CC_UK202_U01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_KC_UK001_I02.Designer.vb">
+      <DependentUpon>frm_KC_UK001_I02.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_KC_UK001_I02.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_KC_UK113_R01.Designer.vb">
+      <DependentUpon>frm_KC_UK113_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_KC_UK113_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CU_F501_I01.Designer.vb">
+      <DependentUpon>frm_CU_F501_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Urikake\frm_CU_F501_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_UK002_R01.Designer.vb">
+      <DependentUpon>frm_CC_UK002_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_UK002_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Utility\Cls_RPT.vb" />
+    <Compile Include="Frm\Zaiko\frm_CC_F101_I01.Designer.vb">
+      <DependentUpon>frm_CC_F101_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_F101_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_KK901_U03.Designer.vb">
+      <DependentUpon>frm_CC_KK901_U03.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_KK901_U03.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK001_R01.Designer.vb">
+      <DependentUpon>frm_CC_SK001_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK001_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SK001_R01.Designer.vb">
+      <DependentUpon>frm_CS_SK001_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SK001_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SK005_R01.Designer.vb">
+      <DependentUpon>frm_CS_SK005_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SK005_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_TN001_F01.Designer.vb">
+      <DependentUpon>frm_CS_TN001_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_TN001_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_KK901_U01.Designer.vb">
+      <DependentUpon>frm_CC_KK901_U01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_KK901_U01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_KK901_U02.Designer.vb">
+      <DependentUpon>frm_CC_KK901_U02.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_KK901_U02.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK004_F01.Designer.vb">
+      <DependentUpon>frm_CC_SK004_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK004_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK901_U01.Designer.vb">
+      <DependentUpon>frm_CC_SK901_U01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK901_U01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK901_U02.Designer.vb">
+      <DependentUpon>frm_CC_SK901_U02.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK901_U02.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SK004_R01.Designer.vb">
+      <DependentUpon>frm_CS_SK004_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SK004_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SY001_R01.Designer.vb">
+      <DependentUpon>frm_CS_SY001_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SY001_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK001_F03.Designer.vb">
+      <DependentUpon>frm_CC_SK001_F03.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK001_F03.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK001_I03.Designer.vb">
+      <DependentUpon>frm_CC_SK001_I03.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK001_I03.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK001_F01.Designer.vb">
+      <DependentUpon>frm_CC_SK001_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK001_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK001_I01.Designer.vb">
+      <DependentUpon>frm_CC_SK001_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK001_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK002_F01.Designer.vb">
+      <DependentUpon>frm_CC_SK002_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK002_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK002_I01.Designer.vb">
+      <DependentUpon>frm_CC_SK002_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK002_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SM003_I01.Designer.vb">
+      <DependentUpon>frm_CS_SM003_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SM003_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK001_F02.Designer.vb">
+      <DependentUpon>frm_CC_SK001_F02.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK001_F02.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK001_F02_1.Designer.vb">
+      <DependentUpon>frm_CC_SK001_F02_1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_SK001_F02_1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SM001_F01.Designer.vb">
+      <DependentUpon>frm_CS_SM001_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SM001_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SM001_I01.Designer.vb">
+      <DependentUpon>frm_CS_SM001_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SM001_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SM002_I01.Designer.vb">
+      <DependentUpon>frm_CS_SM002_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SM002_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SM004_F01.Designer.vb">
+      <DependentUpon>frm_CS_SM004_F01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SM004_F01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SM004_I01.Designer.vb">
+      <DependentUpon>frm_CS_SM004_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SM004_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_TN001_I01.Designer.vb">
+      <DependentUpon>frm_CS_TN001_I01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_TN001_I01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_TN001_R01.Designer.vb">
+      <DependentUpon>frm_CS_TN001_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_TN001_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_TN001_R02.Designer.vb">
+      <DependentUpon>frm_CS_TN001_R02.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_TN001_R02.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_TN001_U01.Designer.vb">
+      <DependentUpon>frm_CS_TN001_U01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_TN001_U01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_TN001_U02.Designer.vb">
+      <DependentUpon>frm_CS_TN001_U02.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_TN001_U02.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_KI001_R01.Designer.vb">
+      <DependentUpon>frm_CC_KI001_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Jisseki\frm_CC_KI001_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M104_U01.Designer.vb">
+      <DependentUpon>frm_CC_M104_U01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M104_U01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M101_U01.Designer.vb">
+      <DependentUpon>frm_CC_M101_U01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Master\frm_CC_M101_U01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SK006_R01.Designer.vb">
+      <DependentUpon>frm_CS_SK006_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CS_SK006_R01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_KK901_U02_1.Designer.vb">
+      <DependentUpon>frm_CC_KK901_U02_1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\Zaiko\frm_CC_KK901_U02_1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ001_R01.Designer.vb">
+      <DependentUpon>rpt_CC_UJ001_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ001_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ002_R01.Designer.vb">
+      <DependentUpon>rpt_CC_UJ002_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ002_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ003_R01.Designer.vb">
+      <DependentUpon>rpt_CC_UJ003_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ003_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ004_R01.Designer.vb">
+      <DependentUpon>rpt_CC_UJ004_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ004_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ005_R01.Designer.vb">
+      <DependentUpon>rpt_CC_UJ005_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ005_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ005_R01_o.Designer.vb">
+      <DependentUpon>rpt_CC_UJ005_R01_o.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ005_R01_o.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ006_R01.Designer.vb">
+      <DependentUpon>rpt_CC_UJ006_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ006_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ007_R01.Designer.vb">
+      <DependentUpon>rpt_CC_UJ007_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ007_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UK003_R01.Designer.vb">
+      <DependentUpon>rpt_CC_UK003_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UK003_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UK004_R01.Designer.vb">
+      <DependentUpon>rpt_CC_UK004_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UK004_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ008_R01.Designer.vb">
+      <DependentUpon>rpt_CC_UJ008_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UJ008_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UK005_R01.Designer.vb">
+      <DependentUpon>rpt_CC_UK005_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UK005_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\PR_DL010.Designer.vb">
+      <DependentUpon>PR_DL010.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\PR_DL010.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Urikake\rpt_CC_JU001_R01.Designer.vb">
+      <DependentUpon>rpt_CC_JU001_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Urikake\rpt_CC_JU001_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Urikake\rpt_CC_UK001_R01.Designer.vb">
+      <DependentUpon>rpt_CC_UK001_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Urikake\rpt_CC_UK001_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Urikake\rpt_CC_UK110_R01.Designer.vb">
+      <DependentUpon>rpt_CC_UK110_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Urikake\rpt_CC_UK110_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Urikake\rpt_CC_UK113_R01.Designer.vb">
+      <DependentUpon>rpt_CC_UK113_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Urikake\rpt_CC_UK113_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UK002_R01.Designer.vb">
+      <DependentUpon>rpt_CC_UK002_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Jisseki\rpt_CC_UK002_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Zaiko\rpt_CS_SK001_R01.Designer.vb">
+      <DependentUpon>rpt_CS_SK001_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Zaiko\rpt_CS_SK001_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Zaiko\rpt_CS_SK005_R01.Designer.vb">
+      <DependentUpon>rpt_CS_SK005_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Zaiko\rpt_CS_SK005_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Zaiko\rpt_CS_TN001_R02.Designer.vb">
+      <DependentUpon>rpt_CS_TN001_R02.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Zaiko\rpt_CS_TN001_R02.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Rpt\Zaiko\rpt_CS_SY002_R01.Designer.vb">
+      <DependentUpon>rpt_CS_SY002_R01.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt\Zaiko\rpt_CS_SY002_R01.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_POSレジ売上処理.designer.vb">
+      <DependentUpon>tmp_POSレジ売上処理.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_POSレジ売上処理.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_カレンダーマスタ.designer.vb">
+      <DependentUpon>tmp_カレンダーマスタ.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_カレンダーマスタ.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_セット品マスタ.designer.vb">
+      <DependentUpon>tmp_セット品マスタ.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_セット品マスタ.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_会計システムデータ作成.designer.vb">
+      <DependentUpon>tmp_会計システムデータ作成.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_会計システムデータ作成.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_倉庫マスタ .designer.vb">
+      <DependentUpon>tmp_倉庫マスタ .vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_倉庫マスタ .vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_入出庫入力照会.designer.vb">
+      <DependentUpon>tmp_入出庫入力照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_入出庫入力照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_入庫入力.designer.vb">
+      <DependentUpon>tmp_入庫入力.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_入庫入力.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_入庫入力照会.designer.vb">
+      <DependentUpon>tmp_入庫入力照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_入庫入力照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_入金データ取り込み.designer.vb">
+      <DependentUpon>tmp_入金データ取り込み.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_入金データ取り込み.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_消費税調整照会.designer.vb">
+      <DependentUpon>tmp_消費税調整照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_消費税調整照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_入金データ照会.designer.vb">
+      <DependentUpon>tmp_入金データ照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_入金データ照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_消費税調整.designer.vb">
+      <DependentUpon>tmp_消費税調整.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_消費税調整.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_入金入力.designer.vb">
+      <DependentUpon>tmp_入金入力.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_入金入力.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_出庫入力.designer.vb">
+      <DependentUpon>tmp_出庫入力.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_出庫入力.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_出庫入力照会.designer.vb">
+      <DependentUpon>tmp_出庫入力照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_出庫入力照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_出荷指示入力.designer.vb">
+      <DependentUpon>tmp_出荷指示入力.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_出荷指示入力.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_出荷指示入力_倉庫一覧.designer.vb">
+      <DependentUpon>tmp_出荷指示入力_倉庫一覧.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_出荷指示入力_倉庫一覧.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_入庫待ち照会.designer.vb">
+      <DependentUpon>tmp_入庫待ち照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_入庫待ち照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_原価_検索.designer.vb">
+      <DependentUpon>tmp_原価_検索.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_原価_検索.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_原価_登録.designer.vb">
+      <DependentUpon>tmp_原価_登録.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_原価_登録.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_入庫待ち入力セット品明細.designer.vb">
+      <DependentUpon>tmp_入庫待ち入力セット品明細.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_入庫待ち入力セット品明細.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_受注入力セット品明細.designer.vb">
+      <DependentUpon>tmp_受注入力セット品明細.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_受注入力セット品明細.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫報告入力.designer.vb">
+      <DependentUpon>tmp_在庫報告入力.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫報告入力.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫報告入力表作成.designer.vb">
+      <DependentUpon>tmp_在庫報告入力表作成.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫報告入力表作成.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫棚卸表作成.designer.vb">
+      <DependentUpon>tmp_在庫棚卸表作成.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫棚卸表作成.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫棚卸更新.designer.vb">
+      <DependentUpon>tmp_在庫棚卸更新.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫棚卸更新.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫棚卸照会.designer.vb">
+      <DependentUpon>tmp_在庫棚卸照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫棚卸照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_売上伝票発行_倉庫一覧.designer.vb">
+      <DependentUpon>tmp_売上伝票発行_倉庫一覧.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_売上伝票発行_倉庫一覧.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_集会用テント受注照会.designer.vb">
+      <DependentUpon>tmp_集会用テント受注照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_集会用テント受注照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_受注照会.designer.vb">
+      <DependentUpon>tmp_受注照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_受注照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_売上照会.designer.vb">
+      <DependentUpon>tmp_売上照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_売上照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_移動入力照会.designer.vb">
+      <DependentUpon>tmp_移動入力照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_移動入力照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_名称マスタ.designer.vb">
+      <DependentUpon>tmp_名称マスタ.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_名称マスタ.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_商品別入庫照会.designer.vb">
+      <DependentUpon>tmp_商品別入庫照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_商品別入庫照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_商品別販売単価_上代_検索.designer.vb">
+      <DependentUpon>tmp_商品別販売単価_上代_検索.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_商品別販売単価_上代_検索.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_商品別販売単価_上代_登録.designer.vb">
+      <DependentUpon>tmp_商品別販売単価_上代_登録.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_商品別販売単価_上代_登録.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_商品別販売単価_得意先別_検索.designer.vb">
+      <DependentUpon>tmp_商品別販売単価_得意先別_検索.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_商品別販売単価_得意先別_検索.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_商品区分マスタ.designer.vb">
+      <DependentUpon>tmp_商品区分マスタ.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_商品区分マスタ.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫CSV.designer.vb">
+      <DependentUpon>tmp_在庫CSV.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫CSV.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫報告データ取込.designer.vb">
+      <DependentUpon>tmp_在庫報告データ取込.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫報告データ取込.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫照会.designer.vb">
+      <DependentUpon>tmp_在庫照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫照会2.designer.vb">
+      <DependentUpon>tmp_在庫照会2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫照会2.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫照会3.designer.vb">
+      <DependentUpon>tmp_在庫照会3.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫照会3.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫照会セット品1.designer.vb">
+      <DependentUpon>tmp_在庫照会セット品1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫照会セット品1.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫照会セット品2.designer.vb">
+      <DependentUpon>tmp_在庫照会セット品2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_在庫照会セット品2.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_報告なし棚卸数報告.designer.vb">
+      <DependentUpon>tmp_報告なし棚卸数報告.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_報告なし棚卸数報告.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_売上伝票発行.designer.vb">
+      <DependentUpon>tmp_売上伝票発行.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_売上伝票発行.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_売上計上画面.designer.vb">
+      <DependentUpon>tmp_売上計上画面.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_売上計上画面.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_売掛金元帳.designer.vb">
+      <DependentUpon>tmp_売掛金元帳.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_売掛金元帳.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_売掛金元帳請求先別.designer.vb">
+      <DependentUpon>tmp_売掛金元帳請求先別.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_売掛金元帳請求先別.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_得意先マスタ.designer.vb">
+      <DependentUpon>tmp_得意先マスタ.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_得意先マスタ.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_得意先区分商品分類別掛け率マスタ.designer.vb">
+      <DependentUpon>tmp_得意先区分商品分類別掛け率マスタ.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_得意先区分商品分類別掛け率マスタ.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_手配先マスタ.designer.vb">
+      <DependentUpon>tmp_手配先マスタ.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_手配先マスタ.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_手配入力照会.designer.vb">
+      <DependentUpon>tmp_手配入力照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_手配入力照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_移動指示入力照会.designer.vb">
+      <DependentUpon>tmp_移動指示入力照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_移動指示入力照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_月次締更新.designer.vb">
+      <DependentUpon>tmp_月次締更新.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_月次締更新.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_棚卸数変更.designer.vb">
+      <DependentUpon>tmp_棚卸数変更.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_棚卸数変更.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_権限別利用設定マスタ.designer.vb">
+      <DependentUpon>tmp_権限別利用設定マスタ.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_権限別利用設定マスタ.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_社員マスタ.designer.vb">
+      <DependentUpon>tmp_社員マスタ.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_社員マスタ.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_移動指示完了入力.designer.vb">
+      <DependentUpon>tmp_移動指示完了入力.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_移動指示完了入力.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_組織マスタ.designer.vb">
+      <DependentUpon>tmp_組織マスタ.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_組織マスタ.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_製造入荷入庫照会.designer.vb">
+      <DependentUpon>tmp_製造入荷入庫照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_製造入荷入庫照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_請求締更新.designer.vb">
+      <DependentUpon>tmp_請求締更新.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_請求締更新.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_返品照会.designer.vb">
+      <DependentUpon>tmp_返品照会.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_返品照会.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_送付先マスタ.designer.vb">
+      <DependentUpon>tmp_送付先マスタ.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_送付先マスタ.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_目標額入力.designer.vb">
+      <DependentUpon>tmp_目標額入力.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_目標額入力.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tmp\tmp_得意先区分商品分類別掛け率マスタ一覧.designer.vb">
+      <DependentUpon>tmp_得意先区分商品分類別掛け率マスタ一覧.vb</DependentUpon>
+    </Compile>
+    <Compile Include="tmp\tmp_得意先区分商品分類別掛け率マスタ一覧.vb">
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Frm\Jisseki\frm_CC_UJ001_R01.resx">
+      <DependentUpon>frm_CC_UJ001_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Jisseki\frm_CC_UJ002_R01.resx">
+      <DependentUpon>frm_CC_UJ002_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Jisseki\frm_CC_UJ003_R01.resx">
+      <DependentUpon>frm_CC_UJ003_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Jisseki\frm_CC_UJ004_R01.resx">
+      <DependentUpon>frm_CC_UJ004_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Jisseki\frm_CC_UJ005_R01.resx">
+      <DependentUpon>frm_CC_UJ005_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Jisseki\frm_CC_UJ006_R01.resx">
+      <DependentUpon>frm_CC_UJ006_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Jisseki\frm_CC_UJ007_R01.resx">
+      <DependentUpon>frm_CC_UJ007_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Jisseki\frm_CC_UK003_R01.resx">
+      <DependentUpon>frm_CC_UK003_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Jisseki\frm_CC_UK004_R01.resx">
+      <DependentUpon>frm_CC_UK004_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Jisseki\frm_CC_UJ008_R01.resx">
+      <DependentUpon>frm_CC_UJ008_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Jisseki\frm_CC_UK005_R01.resx">
+      <DependentUpon>frm_CC_UK005_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Kaikake\frm_CK_F201_U301.resx">
+      <DependentUpon>frm_CK_F201_U301.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Kaikake\frm_CK_TH001_F01.resx">
+      <DependentUpon>frm_CK_TH001_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Kaikake\frm_CK_TH001_I01.resx">
+      <DependentUpon>frm_CK_TH001_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M002_F01.resx">
+      <DependentUpon>frm_CC_M002_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M002_I01.resx">
+      <DependentUpon>frm_CC_M002_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M004_F01 .resx">
+      <DependentUpon>frm_CC_M004_F01 .vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M004_I01.resx">
+      <DependentUpon>frm_CC_M004_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M005_F01.resx">
+      <DependentUpon>frm_CC_M005_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M005_I01.resx">
+      <DependentUpon>frm_CC_M005_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M010_F01.resx">
+      <DependentUpon>frm_CC_M010_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M010_I01.resx">
+      <DependentUpon>frm_CC_M010_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M101_I01.resx">
+      <DependentUpon>frm_CC_M101_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M103_I01.resx">
+      <DependentUpon>frm_CC_M103_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M104_F01.resx">
+      <DependentUpon>frm_CC_M104_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M104_I01.resx">
+      <DependentUpon>frm_CC_M104_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M105_F01.resx">
+      <DependentUpon>frm_CC_M105_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M105_I01.resx">
+      <DependentUpon>frm_CC_M105_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M106_I01.resx">
+      <DependentUpon>frm_CC_M106_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M107_F01.resx">
+      <DependentUpon>frm_CC_M107_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M107_I01.resx">
+      <DependentUpon>frm_CC_M107_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M401_F01.resx">
+      <DependentUpon>frm_CC_M401_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M401_I01.resx">
+      <DependentUpon>frm_CC_M401_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M402_F01.resx">
+      <DependentUpon>frm_CC_M402_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M402_I01.resx">
+      <DependentUpon>frm_CC_M402_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CK_F401_I01.resx">
+      <DependentUpon>frm_CK_F401_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CK_F401_F01.resx">
+      <DependentUpon>frm_CK_F401_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M110_F01.resx">
+      <DependentUpon>frm_CC_M110_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M110_I01.resx">
+      <DependentUpon>frm_CC_M110_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M201_F01.resx">
+      <DependentUpon>frm_CC_M201_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M201_I01.resx">
+      <DependentUpon>frm_CC_M201_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M904_F01.resx">
+      <DependentUpon>frm_CC_M904_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M904_I01.resx">
+      <DependentUpon>frm_CC_M904_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_SYS_M202_F01.resx">
+      <DependentUpon>frm_SYS_M202_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_SYS_M202_I01.resx">
+      <DependentUpon>frm_SYS_M202_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_SYS_M801_F01.resx">
+      <DependentUpon>frm_SYS_M801_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_SYS_M801_I01.resx">
+      <DependentUpon>frm_SYS_M801_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_SYS_M802_F01.resx">
+      <DependentUpon>frm_SYS_M802_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_SYS_M802_I01.resx">
+      <DependentUpon>frm_SYS_M802_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M101_F01.resx">
+      <DependentUpon>frm_CC_M101_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_SYS_M803_F01.resx">
+      <DependentUpon>frm_SYS_M803_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_SYS_M803_I01.resx">
+      <DependentUpon>frm_SYS_M803_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_SYS_M805_I01.resx">
+      <DependentUpon>frm_SYS_M805_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_SYS_M902_F01.resx">
+      <DependentUpon>frm_SYS_M902_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_SYS_M902_I01.resx">
+      <DependentUpon>frm_SYS_M902_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M106_F01.resx">
+      <DependentUpon>frm_CC_M106_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CU_F305_F01.resx">
+      <DependentUpon>frm_CU_F305_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CU_F305_I01.resx">
+      <DependentUpon>frm_CU_F305_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CU_POS701_I01.resx">
+      <DependentUpon>frm_CU_POS701_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_F101_U01.resx">
+      <DependentUpon>frm_CC_F101_U01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_F803_I02.resx">
+      <DependentUpon>frm_CC_F803_I02.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_F803_I01.resx">
+      <DependentUpon>frm_CC_F803_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_JU001_F01.resx">
+      <DependentUpon>frm_CC_JU001_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_JU001_I01.resx">
+      <DependentUpon>frm_CC_JU001_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_JU001_R01.resx">
+      <DependentUpon>frm_CC_JU001_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_JU003_F01.resx">
+      <DependentUpon>frm_CC_JU003_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_JU003_I01.resx">
+      <DependentUpon>frm_CC_JU003_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_JU004_F01.resx">
+      <DependentUpon>frm_CC_JU004_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_JU004_I01.resx">
+      <DependentUpon>frm_CC_JU004_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_NI001_F01.resx">
+      <DependentUpon>frm_CC_NI001_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_NI001_I01.resx">
+      <DependentUpon>frm_CC_NI001_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_NI001_U01.resx">
+      <DependentUpon>frm_CC_NI001_U01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_UK001_F01.resx">
+      <DependentUpon>frm_CC_UK001_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_UK001_I01.resx">
+      <DependentUpon>frm_CC_UK001_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_UK001_R01.resx">
+      <DependentUpon>frm_CC_UK001_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_UK002_F01.resx">
+      <DependentUpon>frm_CC_UK002_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_UK002_I01.resx">
+      <DependentUpon>frm_CC_UK002_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_UK110_R01.resx">
+      <DependentUpon>frm_CC_UK110_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_UK113_R01.resx">
+      <DependentUpon>frm_CC_UK113_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_UK201_U01.resx">
+      <DependentUpon>frm_CC_UK201_U01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CC_UK202_U01.resx">
+      <DependentUpon>frm_CC_UK202_U01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_KC_UK001_I02.resx">
+      <DependentUpon>frm_KC_UK001_I02.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_KC_UK113_R01.resx">
+      <DependentUpon>frm_KC_UK113_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Urikake\frm_CU_F501_I01.resx">
+      <DependentUpon>frm_CU_F501_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_UK002_R01.resx">
+      <DependentUpon>frm_CC_UK002_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_F101_I01.resx">
+      <DependentUpon>frm_CC_F101_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_KK901_U03.resx">
+      <DependentUpon>frm_CC_KK901_U03.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_SK001_R01.resx">
+      <DependentUpon>frm_CC_SK001_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_SK001_R01.resx">
+      <DependentUpon>frm_CS_SK001_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_SK005_R01.resx">
+      <DependentUpon>frm_CS_SK005_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_TN001_F01.resx">
+      <DependentUpon>frm_CS_TN001_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_KK901_U01.resx">
+      <DependentUpon>frm_CC_KK901_U01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_KK901_U02.resx">
+      <DependentUpon>frm_CC_KK901_U02.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_SK004_F01.resx">
+      <DependentUpon>frm_CC_SK004_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_SK901_U01.resx">
+      <DependentUpon>frm_CC_SK901_U01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_SK901_U02.resx">
+      <DependentUpon>frm_CC_SK901_U02.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_SK004_R01.resx">
+      <DependentUpon>frm_CS_SK004_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_SY001_R01.resx">
+      <DependentUpon>frm_CS_SY001_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_SK001_F03.resx">
+      <DependentUpon>frm_CC_SK001_F03.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_SK001_I03.resx">
+      <DependentUpon>frm_CC_SK001_I03.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_SK001_F01.resx">
+      <DependentUpon>frm_CC_SK001_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_SK001_I01.resx">
+      <DependentUpon>frm_CC_SK001_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_SK002_F01.resx">
+      <DependentUpon>frm_CC_SK002_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_SK002_I01.resx">
+      <DependentUpon>frm_CC_SK002_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_SM003_I01.resx">
+      <DependentUpon>frm_CS_SM003_I01.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_SK001_F02.resx">
+      <DependentUpon>frm_CC_SK001_F02.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_SK001_F02_1.resx">
+      <DependentUpon>frm_CC_SK001_F02_1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_SM001_F01.resx">
+      <DependentUpon>frm_CS_SM001_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_SM001_I01.resx">
+      <DependentUpon>frm_CS_SM001_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_SM002_I01.resx">
+      <DependentUpon>frm_CS_SM002_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_SM004_F01.resx">
+      <DependentUpon>frm_CS_SM004_F01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_SM004_I01.resx">
+      <DependentUpon>frm_CS_SM004_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_TN001_I01.resx">
+      <DependentUpon>frm_CS_TN001_I01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_TN001_R01.resx">
+      <DependentUpon>frm_CS_TN001_R01.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_TN001_R02.resx">
+      <DependentUpon>frm_CS_TN001_R02.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_TN001_U01.resx">
+      <DependentUpon>frm_CS_TN001_U01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_TN001_U02.resx">
+      <DependentUpon>frm_CS_TN001_U02.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Jisseki\frm_CC_KI001_R01.resx">
+      <DependentUpon>frm_CC_KI001_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M104_U01.resx">
+      <DependentUpon>frm_CC_M104_U01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Master\frm_CC_M101_U01.resx">
+      <DependentUpon>frm_CC_M101_U01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CS_SK006_R01.resx">
+      <DependentUpon>frm_CS_SK006_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\Zaiko\frm_CC_KK901_U02_1.resx">
+      <DependentUpon>frm_CC_KK901_U02_1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\licenses.licx" />
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Jisseki\rpt_CC_UJ001_R01.resx">
+      <DependentUpon>rpt_CC_UJ001_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Jisseki\rpt_CC_UJ002_R01.resx">
+      <DependentUpon>rpt_CC_UJ002_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Jisseki\rpt_CC_UJ003_R01.resx">
+      <DependentUpon>rpt_CC_UJ003_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Jisseki\rpt_CC_UJ004_R01.resx">
+      <DependentUpon>rpt_CC_UJ004_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Jisseki\rpt_CC_UJ005_R01.resx">
+      <DependentUpon>rpt_CC_UJ005_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Jisseki\rpt_CC_UJ005_R01_o.resx">
+      <DependentUpon>rpt_CC_UJ005_R01_o.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Jisseki\rpt_CC_UJ006_R01.resx">
+      <DependentUpon>rpt_CC_UJ006_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Jisseki\rpt_CC_UJ007_R01.resx">
+      <DependentUpon>rpt_CC_UJ007_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Jisseki\rpt_CC_UK003_R01.resx">
+      <DependentUpon>rpt_CC_UK003_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Jisseki\rpt_CC_UK004_R01.resx">
+      <DependentUpon>rpt_CC_UK004_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Jisseki\rpt_CC_UJ008_R01.resx">
+      <DependentUpon>rpt_CC_UJ008_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Jisseki\rpt_CC_UK005_R01.resx">
+      <DependentUpon>rpt_CC_UK005_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\PR_DL010.resx">
+      <DependentUpon>PR_DL010.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Urikake\rpt_CC_JU001_R01.resx">
+      <DependentUpon>rpt_CC_JU001_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Urikake\rpt_CC_UK001_R01.resx">
+      <DependentUpon>rpt_CC_UK001_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Urikake\rpt_CC_UK110_R01.resx">
+      <DependentUpon>rpt_CC_UK110_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Urikake\rpt_CC_UK113_R01.resx">
+      <DependentUpon>rpt_CC_UK113_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Jisseki\rpt_CC_UK002_R01.resx">
+      <DependentUpon>rpt_CC_UK002_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Zaiko\rpt_CS_SK001_R01.resx">
+      <DependentUpon>rpt_CS_SK001_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Zaiko\rpt_CS_SK005_R01.resx">
+      <DependentUpon>rpt_CS_SK005_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Zaiko\rpt_CS_TN001_R02.resx">
+      <DependentUpon>rpt_CS_TN001_R02.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt\Zaiko\rpt_CS_SY002_R01.resx">
+      <DependentUpon>rpt_CS_SY002_R01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_POSレジ売上処理.resx">
+      <DependentUpon>tmp_POSレジ売上処理.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_カレンダーマスタ.resx">
+      <DependentUpon>tmp_カレンダーマスタ.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_セット品マスタ.resx">
+      <DependentUpon>tmp_セット品マスタ.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_会計システムデータ作成.resx">
+      <DependentUpon>tmp_会計システムデータ作成.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_倉庫マスタ .resx">
+      <DependentUpon>tmp_倉庫マスタ .vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_入出庫入力照会.resx">
+      <DependentUpon>tmp_入出庫入力照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_入庫入力.resx">
+      <DependentUpon>tmp_入庫入力.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_入庫入力照会.resx">
+      <DependentUpon>tmp_入庫入力照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_入金データ取り込み.resx">
+      <DependentUpon>tmp_入金データ取り込み.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_消費税調整照会.resx">
+      <DependentUpon>tmp_消費税調整照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_入金データ照会.resx">
+      <DependentUpon>tmp_入金データ照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_消費税調整.resx">
+      <DependentUpon>tmp_消費税調整.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_入金入力.resx">
+      <DependentUpon>tmp_入金入力.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_出庫入力.resx">
+      <DependentUpon>tmp_出庫入力.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_出庫入力照会.resx">
+      <DependentUpon>tmp_出庫入力照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_出荷指示入力.resx">
+      <DependentUpon>tmp_出荷指示入力.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_出荷指示入力_倉庫一覧.resx">
+      <DependentUpon>tmp_出荷指示入力_倉庫一覧.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_入庫待ち照会.resx">
+      <DependentUpon>tmp_入庫待ち照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_原価_検索.resx">
+      <DependentUpon>tmp_原価_検索.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_原価_登録.resx">
+      <DependentUpon>tmp_原価_登録.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_入庫待ち入力セット品明細.resx">
+      <DependentUpon>tmp_入庫待ち入力セット品明細.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_受注入力セット品明細.resx">
+      <DependentUpon>tmp_受注入力セット品明細.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_在庫報告入力.resx">
+      <DependentUpon>tmp_在庫報告入力.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_在庫報告入力表作成.resx">
+      <DependentUpon>tmp_在庫報告入力表作成.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_在庫棚卸表作成.resx">
+      <DependentUpon>tmp_在庫棚卸表作成.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_在庫棚卸更新.resx">
+      <DependentUpon>tmp_在庫棚卸更新.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_在庫棚卸照会.resx">
+      <DependentUpon>tmp_在庫棚卸照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_売上伝票発行_倉庫一覧.resx">
+      <DependentUpon>tmp_売上伝票発行_倉庫一覧.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_集会用テント受注照会.resx">
+      <DependentUpon>tmp_集会用テント受注照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_受注照会.resx">
+      <DependentUpon>tmp_受注照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_売上照会.resx">
+      <DependentUpon>tmp_売上照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_移動入力照会.resx">
+      <DependentUpon>tmp_移動入力照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_名称マスタ.resx">
+      <DependentUpon>tmp_名称マスタ.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_商品別入庫照会.resx">
+      <DependentUpon>tmp_商品別入庫照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_商品別販売単価_上代_検索.resx">
+      <DependentUpon>tmp_商品別販売単価_上代_検索.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_商品別販売単価_上代_登録.resx">
+      <DependentUpon>tmp_商品別販売単価_上代_登録.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_商品別販売単価_得意先別_検索.resx">
+      <DependentUpon>tmp_商品別販売単価_得意先別_検索.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_商品区分マスタ.resx">
+      <DependentUpon>tmp_商品区分マスタ.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_在庫CSV.resx">
+      <DependentUpon>tmp_在庫CSV.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_在庫報告データ取込.resx">
+      <DependentUpon>tmp_在庫報告データ取込.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_在庫照会.resx">
+      <DependentUpon>tmp_在庫照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_在庫照会2.resx">
+      <DependentUpon>tmp_在庫照会2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_在庫照会3.resx">
+      <DependentUpon>tmp_在庫照会3.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_在庫照会セット品1.resx">
+      <DependentUpon>tmp_在庫照会セット品1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_在庫照会セット品2.resx">
+      <DependentUpon>tmp_在庫照会セット品2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_報告なし棚卸数報告.resx">
+      <DependentUpon>tmp_報告なし棚卸数報告.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_売上伝票発行.resx">
+      <DependentUpon>tmp_売上伝票発行.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_売上計上画面.resx">
+      <DependentUpon>tmp_売上計上画面.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_売掛金元帳.resx">
+      <DependentUpon>tmp_売掛金元帳.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_売掛金元帳請求先別.resx">
+      <DependentUpon>tmp_売掛金元帳請求先別.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_得意先マスタ.resx">
+      <DependentUpon>tmp_得意先マスタ.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_得意先区分商品分類別掛け率マスタ.resx">
+      <DependentUpon>tmp_得意先区分商品分類別掛け率マスタ.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_手配先マスタ.resx">
+      <DependentUpon>tmp_手配先マスタ.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_手配入力照会.resx">
+      <DependentUpon>tmp_手配入力照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_移動指示入力照会.resx">
+      <DependentUpon>tmp_移動指示入力照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_月次締更新.resx">
+      <DependentUpon>tmp_月次締更新.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_棚卸数変更.resx">
+      <DependentUpon>tmp_棚卸数変更.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_権限別利用設定マスタ.resx">
+      <DependentUpon>tmp_権限別利用設定マスタ.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_社員マスタ.resx">
+      <DependentUpon>tmp_社員マスタ.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_移動指示完了入力.resx">
+      <DependentUpon>tmp_移動指示完了入力.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_組織マスタ.resx">
+      <DependentUpon>tmp_組織マスタ.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_製造入荷入庫照会.resx">
+      <DependentUpon>tmp_製造入荷入庫照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_請求締更新.resx">
+      <DependentUpon>tmp_請求締更新.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_返品照会.resx">
+      <DependentUpon>tmp_返品照会.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_送付先マスタ.resx">
+      <DependentUpon>tmp_送付先マスタ.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_目標額入力.resx">
+      <DependentUpon>tmp_目標額入力.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tmp\tmp_得意先区分商品分類別掛け率マスタ一覧.resx">
+      <DependentUpon>tmp_得意先区分商品分類別掛け率マスタ一覧.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\Common\Common.vbproj">
+      <Project>{a65bad09-5a0e-484d-a90f-398b01e349a4}</Project>
+      <Name>Common</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

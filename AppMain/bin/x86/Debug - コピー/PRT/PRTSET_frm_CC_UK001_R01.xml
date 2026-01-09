@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CLS_PRT_INF xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <PrinterName>HP Officejet Pro 8100 (ネットワーク)</PrinterName>
+  <PaperSourceKind>FormSource</PaperSourceKind>
+  <PaperSourceName />
+  <Paperkind>A4</Paperkind>
+  <PaperName />
+  <Landscape>false</Landscape>
+  <TopMargin>0.25</TopMargin>
+  <BottomMargin>0</BottomMargin>
+  <LeftMargin>1.3</LeftMargin>
+  <RightMargin>0</RightMargin>
+</CLS_PRT_INF>

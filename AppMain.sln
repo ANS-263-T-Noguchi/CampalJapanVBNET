@@ -1,0 +1,66 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "AppMain", "AppMain\AppMain.vbproj", "{7F22A2A0-902F-4B9D-89E8-70C83D9272AD}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Common", "Common\Common.vbproj", "{A65BAD09-5A0E-484D-A90F-398B01E349A4}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "CampalApp", "CanpalApp\CampalApp.vbproj", "{A65F6AF7-6496-416B-9928-A8117F04F88E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".nuget", ".nuget", "{1FBFF517-DF59-4722-A597-093EFB1DFB6C}"
+	ProjectSection(SolutionItems) = preProject
+		.nuget\NuGet.Config = .nuget\NuGet.Config
+		.nuget\NuGet.exe = .nuget\NuGet.exe
+		.nuget\NuGet.targets = .nuget\NuGet.targets
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|Mixed Platforms = Debug|Mixed Platforms
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|Mixed Platforms = Release|Mixed Platforms
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7F22A2A0-902F-4B9D-89E8-70C83D9272AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F22A2A0-902F-4B9D-89E8-70C83D9272AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F22A2A0-902F-4B9D-89E8-70C83D9272AD}.Debug|Mixed Platforms.ActiveCfg = Debug|x86
+		{7F22A2A0-902F-4B9D-89E8-70C83D9272AD}.Debug|Mixed Platforms.Build.0 = Debug|x86
+		{7F22A2A0-902F-4B9D-89E8-70C83D9272AD}.Debug|x86.ActiveCfg = Debug|x86
+		{7F22A2A0-902F-4B9D-89E8-70C83D9272AD}.Debug|x86.Build.0 = Debug|x86
+		{7F22A2A0-902F-4B9D-89E8-70C83D9272AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F22A2A0-902F-4B9D-89E8-70C83D9272AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F22A2A0-902F-4B9D-89E8-70C83D9272AD}.Release|Mixed Platforms.ActiveCfg = Release|x86
+		{7F22A2A0-902F-4B9D-89E8-70C83D9272AD}.Release|Mixed Platforms.Build.0 = Release|x86
+		{7F22A2A0-902F-4B9D-89E8-70C83D9272AD}.Release|x86.ActiveCfg = Release|x86
+		{7F22A2A0-902F-4B9D-89E8-70C83D9272AD}.Release|x86.Build.0 = Release|x86
+		{A65BAD09-5A0E-484D-A90F-398B01E349A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A65BAD09-5A0E-484D-A90F-398B01E349A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A65BAD09-5A0E-484D-A90F-398B01E349A4}.Debug|Mixed Platforms.ActiveCfg = Debug|x86
+		{A65BAD09-5A0E-484D-A90F-398B01E349A4}.Debug|Mixed Platforms.Build.0 = Debug|x86
+		{A65BAD09-5A0E-484D-A90F-398B01E349A4}.Debug|x86.ActiveCfg = Debug|x86
+		{A65BAD09-5A0E-484D-A90F-398B01E349A4}.Debug|x86.Build.0 = Debug|x86
+		{A65BAD09-5A0E-484D-A90F-398B01E349A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A65BAD09-5A0E-484D-A90F-398B01E349A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A65BAD09-5A0E-484D-A90F-398B01E349A4}.Release|Mixed Platforms.ActiveCfg = Release|x86
+		{A65BAD09-5A0E-484D-A90F-398B01E349A4}.Release|Mixed Platforms.Build.0 = Release|x86
+		{A65BAD09-5A0E-484D-A90F-398B01E349A4}.Release|x86.ActiveCfg = Release|x86
+		{A65BAD09-5A0E-484D-A90F-398B01E349A4}.Release|x86.Build.0 = Release|x86
+		{A65F6AF7-6496-416B-9928-A8117F04F88E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A65F6AF7-6496-416B-9928-A8117F04F88E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A65F6AF7-6496-416B-9928-A8117F04F88E}.Debug|Mixed Platforms.ActiveCfg = Debug|x86
+		{A65F6AF7-6496-416B-9928-A8117F04F88E}.Debug|Mixed Platforms.Build.0 = Debug|x86
+		{A65F6AF7-6496-416B-9928-A8117F04F88E}.Debug|x86.ActiveCfg = Debug|x86
+		{A65F6AF7-6496-416B-9928-A8117F04F88E}.Debug|x86.Build.0 = Debug|x86
+		{A65F6AF7-6496-416B-9928-A8117F04F88E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A65F6AF7-6496-416B-9928-A8117F04F88E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A65F6AF7-6496-416B-9928-A8117F04F88E}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{A65F6AF7-6496-416B-9928-A8117F04F88E}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{A65F6AF7-6496-416B-9928-A8117F04F88E}.Release|x86.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,594 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<doc>
+  <assembly>
+    <name>GrapeCity.ActiveReports.Web.v9</name>
+  </assembly>
+  <members>
+    <member name="T:GrapeCity.ActiveReports.Web.OutputFormat">
+      <summary>用可能な各種出力形式。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.OutputFormat.Pdf">
+      <summary>Portable Document Format（PDF）。印刷に適しています。完全なWYSIWYGレイアウトを得られます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.OutputFormat.Html">
+      <summary>ブラウザ互換のHTML形式。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.OutputFormat.Rdf2">
+      <summary>ActiveReports 2.0(COM)ネイティブファイル形式。このメンバは互換性のために残されています。正確な出力が得られ、ActiveReportsのほぼすべての機能（TOCやハイパーリンクなど）を使用できます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.OutputFormat.Rdf3">
+      <summary>ActiveReports for .NETネイティブファイル形式。 ActiveReports for .NET WinFormsビューワコントロールで使用します。正確な出力が得られ、ActiveReportsのほぼすべての機能（TOCやハイパーリンクなど）を使用できます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.OutputFormat.Ddf">
+      <summary>ActiveReports7のRDLXバイナリーファイル形式。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.ViewerType">
+      <summary>ASP.NET用のActiveReports WebForms WebViewerサーバーコントロールの各種表示オプションです。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ViewerType.HtmlViewer">
+      <summary>レポートを単一ページで表示できるスクロール可能なビューワを提供します。HTMLおよびjavascriptのみをクライアントブラウザにダウンロードします。印刷可能な出力には適していません。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ViewerType.RawHtml">
+      <summary>レポートドキュメントのすべてのページを、連続した単一のHTMLページとして表示します。レポートドキュメント全体の静的な表示とある程度品質の印刷可能な出力を提供します。ただし、環境によってはページ割り付けが崩れることがあります。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ViewerType.AcrobatReader">
+      <summary>Acrobat Readerで表示可能なPDFドキュメントとして出力を返します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ViewerType.FlashViewer">
+      <summary>印刷オプション（プレビューなしでレポートを出力）、カスタム概観など様々な機能を提供するインタラクティブなビューワです。ブラウザでレポートを表示するには、ActiveReports.FlashViewer.swfが必要になります。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.WebViewer">
+      <summary>ASP.NET Webフォーム用のActiveReportsビューワです。ASP.NET環境でレポートを配布および表示するための簡便な手段を提供する他、このコントロールは、レポートキャッシュ機能を提供し、ユーザーがレポートドキュメント内をページを移動するときに、ユーザーセッション当たりのレポート実行回数を削減します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.WebViewer.#ctor">
+      <summary>WebViewerクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.WebViewer.Dispose">
+      <summary>メモリからWebViewerのインスタンスを解放します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.WebViewer.RenderBeginTag(System.Web.UI.HtmlTextWriter)">
+      <summary>オーバーライド。コントロールのHTML開始タグを指定したライターに表示します。ViewerTypeプロパティがAcrobatの場合には、外側のdivタグかtableタグからスタイル属性を抽出し、幅か高さの割合として使用します。</summary>
+      <param name="writer">HTMLコンテンツをクライアントに表示する出力ストリームを表すSystem.Web.UI.HtmlTextWriter。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.WebViewer.FlashViewerOptions">
+      <summary>FlashViewerで使用するFlashViewerOptionsオブジェクトを取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.WebViewer.FlashViewerToolBar">
+      <summary>FlashViewerでツールバーとして使用するToolBarObjectを取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.WebViewer.HtmlExportOptions">
+      <summary>HTML ViewerをHTML形式にしたときに使用される、HTMLエクスポートのオプションを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.WebViewer.MaxReportRunTime">
+      <summary>レポートの出力要求がレポートの実行完了を待つ最大時間です。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.WebViewer.PdfExportOptions">
+      <summary>HTML ViewerをAcrobatReaderにしたときに使用される、PDFLエクスポートのオプションを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.WebViewer.Report">
+      <summary>クライアントに表示するレポートを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.WebViewer.ReportName">
+      <summary>ビューワコントロールに自動的に連結するレポートのクラス名。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.WebViewer.SlidingExpirationInterval">
+      <summary>レポートが最後に取得されてから、そのレポートがキューから削除されるまでの時間です。失効したレポートに対して続けてGetQueuedReportを呼び出すと、例外がスローされます。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.WebViewer.ViewerType">
+      <summary>クライアントマシンのブラウザでレポートの表示に使用するビューワの種類を決定します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Web.WebViewer.LocateCredentials">
+      <summary>レポートをプレビューすると資格が必要とされるときに発生します。</summary>
+    </member>
+    <member name="E:GrapeCity.ActiveReports.Web.WebViewer.LocateDataSource">
+      <summary>プレビューレポートのデータプロバイダは、実行時にデータを検索する必要がある場合に発生します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands">
+      <summary>デフォルトのツールバーのコマンドを列挙します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands.TOCButton">
+      <summary>目次ペインを表示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands.PrintButton">
+      <summary>レポートを印刷します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands.PageRangeButton">
+      <summary>レポートを印刷するためにページ範囲を設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands.SearchButton">
+      <summary>検索ダイアログを表示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands.ZoomOutButton">
+      <summary>レポートのズームレベル（最低レベルは10パーセント）を減少します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands.ZoomBox">
+      <summary>
+        <br />
+レポートをズームして表示するレベルを設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands.ZoomInButton">
+      <summary>レポートのズームレベル（最高レベルは800パーセント）を増加します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands.SinglePageViewButton">
+      <summary>レポートを単一のページとして表示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands.MultiPageBox">
+      <summary>複数ページのレポートを表示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands.ContinuousViewButton">
+      <summary>連続モードビューでレポートを表示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands.PreviousPageButton">
+      <summary>レポートの前のページへ移動します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands.NextPageButton">
+      <summary>レポートの次のページへ移動します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands.CurPageTextArea">
+      <summary>ページのインデックスを表示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands.BackwardButton">
+      <summary>前へ移動。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands.ForwardButton">
+      <summary>
+        <br />
+次へ移動。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.Controls.Tool">
+      <summary>FlashViewer内においてカスタマイズ可能なツールバーオブジェクトに追加できるツールを示します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.Controls.ToolBarObject">
+      <summary>FlashViewerで使用するカスタマイズ可能なツールバーオブジェクト。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.Controls.ToolBase">
+      <summary>ツールバーオブジェクトに追加できるツールのベースクラスです。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.Controls.ToolButton">
+      <summary>ボタンに表示するテキストを取得または設定します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.Controls.ToolsCollection">
+      <summary>Web.Controls.Toolオブジェクトのコレクションを表します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.Controls.ToolSeparator">
+      <summary>FlashViewerのツールバー内で、コントロール間を区切るセパレーターを表します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Controls.Tool.Create(GrapeCity.ActiveReports.Web.Controls.ToolsCollection.ToolCommands)">
+      <summary>標準のコマンドを作成します。</summary>
+      <param name="command">標準のコマンドを作成します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Controls.Tool.CreateButton(System.String)">
+      <summary>カスタムボタンを作成します</summary>
+      <param name="name">カスタムボタンの名前</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Controls.Tool.CreateSeparator">
+      <summary>コントロール間を区切るセパレーターを作成します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Controls.Tool.CreateSeparator">
+      <summary>コントロール間を区切るセパレーターを作成します。</summary>
+      <returns>作成済みのセパレーター。</returns>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Controls.Tool.CreateSeparator(System.String)">
+      <summary>コントロール間を区切るセパレーターを作成します。</summary>
+      <returns>作成済みのセパレーター。</returns>
+      <param name="name">セパレーターの名前</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.Controls.Tool.Enabled">
+      <summary>ビューワのツールを有効にするかどうかを決定する値を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.Controls.Tool.ToolTip">
+      <summary>ユーザーがマウスポインタをツールの上に移動したときに、ツールチップを表示するかどうかを示す値を取得または設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Controls.ToolBarObject.#ctor">
+      <summary>ToolBarObjectクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.Controls.ToolBarObject.Tools">
+      <summary>ツールバーに表示するツールのコレクションを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.Controls.ToolBarObject.Visible">
+      <summary>ToolBarObjectが表示されるかどうかを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.Controls.ToolBase.Name">
+      <summary>ツールの名前を取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.Controls.ToolBase.Visible">
+      <summary>ツールが表示されているかどうかを示す値を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.Controls.ToolButton.Caption">
+      <summary>ボタンに表示するテキストを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.Controls.ToolButton.ClickNavigateTo">
+      <summary>ボタンのクリックによって、新しくブラウザウィンドウ上に表示されるURLを示す文字列値を取得または設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.#ctor">
+      <summary>ToolsCollectionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.Add(GrapeCity.ActiveReports.Web.Controls.ToolBase)">
+      <summary>コレクションに指定したツールをツール追加します。</summary>
+      <param name="item">コレクションに追加する ツールオブジェクト。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.Clear">
+      <summary>コレクションから全てのツールをクリアします。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.Remove(GrapeCity.ActiveReports.Web.Controls.ToolBase)">
+      <summary>コレクションから指定されたツールを削除します。</summary>
+      <param name="item">コレクションから削除する ツールオブジェクト。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.RemoveAt(System.Int32)">
+      <summary>コレクションから指定された位置のツールを削除します。</summary>
+      <param name="index">ツールバーから削除するツールの位置。０から始まるインデックス番号。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.Controls.ToolsCollection.Item(System.String)">
+      <summary>
+        <para>コレクション内から、指定したツールバーの ツールオブジェクトを取得します。</para>
+      </summary>
+      <param name="name">項目の名前。</param>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.PaperOrientationOptions">
+      <summary>FlashViewerで用紙の方向を変更できるかどうか、変更方法を示す列挙値です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.PaperOrientationOptions.None">
+      <summary>FlashViewerは用紙の方向を調整しません。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.PaperOrientationOptions.Auto">
+      <summary>FlashViewerは各ページをチェックし、ページの向きとプリンタの印刷の向きが異なる場合に、ページの向きをプリンタの印刷の向きに合わせるように90度回転します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.PaperOrientationOptions.AdjustByFirstPage">
+      <summary>FlashViewerは最初のページのみをチェックし、ページの向きとプリンタの印刷の向きが異なる場合、残りのページを確認せずにレポート全体を調整します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.ScalePagesOptions">
+      <summary>FlashViewerでページをスケールするがどうか、スケール方法を示す列挙値です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.ScalePagesOptions.None">
+      <summary>ページはスケールされません。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.ScalePagesOptions.Auto">
+      <summary>ページは用紙のサイズに収まらない場合に縮小されます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.ScalePagesOptions.AllowScaleUp">
+      <summary>ページは用紙のサイズに合せるように拡大または縮小されます。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.ExportOptions.TocPanelAlignment">
+      <summary>［見出し一覧］ペインの位置を設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ExportOptions.TocPanelAlignment.Left">
+      <summary>［見出し一覧］ペインは、左側に表示されます。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ExportOptions.TocPanelAlignment.Right">
+      <summary>［見出し一覧］ペインは、右側に表示されます。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.ExportOptions.ViewType">
+      <summary>ページの表示方法を設定します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ExportOptions.ViewType.Single">
+      <summary>［単一ページ］で表示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ExportOptions.ViewType.MultiPage">
+      <summary>［複数ページ］で表示します。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ExportOptions.ViewType.Continuous">
+      <summary>［連続ページ］で表示します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.ExportOptions.WindowMode">
+      <summary>ASP.NET用のActiveReports WebForms WebViewerサーバーコントロールのWindowModeオプションの列挙体です。</summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ExportOptions.WindowMode.Window">
+      <summary>
+        <para>FlashViewer自身の長方形のウインドウ内に、FlashViewerを表示します。</para>
+      </summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ExportOptions.WindowMode.Opaque">
+      <summary>
+        <para>FlashViewerを透過させません。ページの背景は、FlashViewerを通して表示されません。</para>
+      </summary>
+    </member>
+    <member name="F:GrapeCity.ActiveReports.Web.ExportOptions.WindowMode.Transparent">
+      <summary>
+        <para>FlashViewerを透過させます。FlashViewer内に表示するHTMLページの背景が透明の場合に、背景のオブジェクトは、FlashViewerを通して表示されます。</para>
+        <para style="hs-build-flags: 163532FF-22E5-4A0F-94F0-AF5C4C13E86B">ただし、ActiveReports for .NET
+v6.0Jでは、FlashViewer内に表示するHTMLページの背景を透明にすることはできません。この列挙値は、将来の拡張用として用意されています。</para>
+        <para style="hs-build-flags: 163532FF-22E5-4A0F-94F0-AF5C4C13E86B">このモードを設定した場合、アニメーションのパフォーマンスが遅くなる可能性があります。</para>
+      </summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions">
+      <summary>WebViewerコントロールのFlashViewerで使用するオプションを設定します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.FlashViewerPrintOptions">
+      <summary>WebViewerコントロールのViewerTypeプロパティがFlashViewerの時の印刷オプションを取得または設定します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.ExportOptions.HtmlExportOptions">
+      <summary>HTMLエクスポートオプションの情報を設定するために使用します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions">
+      <summary>PDFエクスポートオプションの情報を設定するために使用します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.ExportOptions.TocPanelOptions">
+      <summary>WebViewerコントロールのFlashViewerの［見出し一覧］ペインで使用するオプションを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.DisplayTransparency">
+      <summary>透過オブジェクトを、印刷に最適な方法でレンダリングするかどうかを示す値を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.HyperLinkBackColor">
+      <summary>
+        <para>ハイパーリンクを表示するコントロールの背景色を設定または設定します。デフォルトはSystem.Drawing.Color.Transparentです。</para>
+      </summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.HyperLinkForeColor">
+      <summary>
+        <para>ハイパーリンクを表示するコントロールの前景色を設定または設定します。デフォルトはSystem.Drawing.Color.Blueです。</para>
+      </summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.HyperLinkUnderline">
+      <summary>
+        <para>ハイパーリンクを表示するコントロールのテキストに下線を表示するかどうかを設定または参照します。デフォルトは<strong>True</strong>です。</para>
+      </summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.MultiPageViewColumns">
+      <summary>ViewTypeは
+<see cref="F:GrapeCity.ActiveReports.Web.ExportOptions.ViewType.MultiPage">ViewType.MultiPage</see>に設定している場合、列数を設定または参照します。1～6を設定してください。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.MultiPageViewRows">
+      <summary>ViewTypeは
+<see cref="F:GrapeCity.ActiveReports.Web.ExportOptions.ViewType.MultiPage">ViewType.MultiPage</see>に設定している場合、行数を設定または参照します。1～5を設定してください。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.PageNumber">
+      <summary>FlashViewerで最初に表示するページの番号を取得または設定します。デフォルト値は1です。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.PrintOptions">
+      <summary>FlashViewerで使用する印刷オプションを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.ResourceLocale">
+      <summary>FlashViewerに使用するリソースのロケールを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.ResourceUrl">
+      <summary>ローカライズ済みのリソースを含むGrapecity.ActiveReports.Flash.v9.Resources.swfファイルの場所を指定する相対URLを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.SearchResultsBackColor">
+      <summary>
+        <para>検索結果でハイライト表示する際の背景色を設定または参照します。デフォルトはSystem.Drawing.Color.Blueです。</para>
+      </summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.SearchResultsForeColor">
+      <summary>
+        <para>検索結果でハイライト表示する際の前景色を設定または参照します。デフォルトはSystem.Drawing.Color.Whiteです。</para>
+      </summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.ShowSplitter">
+      <summary>スプリッタを表示するかどうかを示す値を取得または設定します。スプリッタを使ってビューワでレポートのページを並べて表示できます。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.ThemeUrl">
+      <summary>FlashViewerに適用するスキンの相対URLを示す値を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.TocPanelOptions">
+      <summary>FlashViewerの［見出し一覧］ペインを設定または参照します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.Url">
+      <summary>FlashViewerオブジェクトを含むGrapecity.ActiveReports.Flash.v9.swfファイルの場所を指定する相対URL値を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.UseClientApi">
+      <summary>FlashViewerでクライアントAPIを使用するかどうかを設定または参照します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.ViewType">
+      <summary>FlashViewerの表示方法を設定または参照します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.WindowMode">
+      <summary>
+        <para>ブラウザ内での、透明性、レイヤリング、および位置決めのために、FlashViewerコントロールのウィンドウモードを設定します。</para>
+        <para></para>
+      </summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.Zoom">
+      <summary>レポートを表示するズーム倍率を示す値を取得または設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.FlashViewerPrintOptions.#ctor">
+      <summary>FlashViewerPrintOptionsクラスのインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.FlashViewerPrintOptions.#ctor(GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.PaperOrientationOptions,GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.ScalePagesOptions,System.Boolean)">
+      <summary>FlashViewerPrintOptionsクラスのインスタンスを初期化します。</summary>
+      <param name="paperOrientation">用紙の方向オプションを取得または設定します。</param>
+      <param name="scalePages">ScalePagesOptions列挙値。</param>
+      <param name="startPrint">レポートをFlashViewerで開いた時に、すぐに［印刷］ダイアログを表示するかどうかを示すブール値。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.FlashViewerPrintOptions.AdjustPaperOrientation">
+      <summary>FlashViewerで用紙の向きを調整するかどうか、調整方法を示すPaperOrientationOptions列挙値を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.FlashViewerPrintOptions.ScalePages">
+      <summary>FlashViewerで用紙をスケールするかどうか、スケール方法を示すScalePagesOptions列挙値を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.FlashViewerOptions.FlashViewerPrintOptions.StartPrint">
+      <summary>レポートをFlashViewerで開いた時に、すぐに［印刷］ダイアログを表示するかどうかを示す値を取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.HtmlExportOptions.BookmarkStyle">
+      <summary>HTML形式へのエクスポート時に使用するBookmarkStyleを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.HtmlExportOptions.CharacterSet">
+      <summary>HTML形式へのエクスポート時に使用するHTML文字セットを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.HtmlExportOptions.CreateFramesetPage">
+      <summary>HTML形式へのエクスポート時にFramesetページを作成するかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.HtmlExportOptions.IncludeHtmlHeader">
+      <summary>HTML形式へのエクスポート時にHTMLヘッダを作成するかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.HtmlExportOptions.IncludePageMargins">
+      <summary>HTML形式へのエクスポート時にレポートの余白を使用するかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.HtmlExportOptions.MultiPage">
+      <summary>HTML形式へのエクスポート時にレポートをエクスポートするかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.HtmlExportOptions.OutputType">
+      <summary>HTMLビューワタイプへのエクスポート時に使用するHTML出力タイプを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.HtmlExportOptions.RemoveVerticalSpace">
+      <summary>HTMLビューワタイプへのエクスポート時に垂直間隔を削除するかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.HtmlExportOptions.Title">
+      <summary>HTMLビューワタイプを使用するときにエクスポートするドキュメントのHTMLタグ内に使用するテキストを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.Application">
+      <summary>PDFビューワタイプを使用するときにPDFの生成に使用するアプリケーションを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.Author">
+      <summary>PDFビューワタイプを使用するときにPDFの作成者を指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.CenterWindow">
+      <summary>PDFビューワタイプを使用するときにエクスポートがPDFドキュメントにCenterWindowフラグを含むかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.ConvertMetaToPng">
+      <summary>PDFビューワタイプのときにPDFエクスポートがWMF/EMF画像をPNGに変換するかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.DisplayMode">
+      <summary>PDFビューワタイプを使用するときにPDF DisplayModeを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.DisplayTitle">
+      <summary>PDFビューワタイプを使用するときにPDF DisplayTitleを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.Encrypt">
+      <summary>PDFビューワタイプを使用するときにエクスポートがPDFを暗号化するかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.ExportBookmarks">
+      <summary>PDFビューワタイプのときにPDFエクスポートがブックマークをエクスポートするかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.FileName">
+      <summary>PDFビューワタイプを使用するとき、ビューワからPDFファイルを保存する際に表示されるデフォルトのファイル名を指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.FitWindow">
+      <summary>PDFビューワタイプを使用するときにエクスポートがFitWindowフラグを使用するかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.FontFallback">
+      <summary>コントロールに指定したフォントにおいて出力対象の字体（グリフ）が見つからない場合、検索するフォント名を示すカンマ区切りの文字列を設定または参照します。（Professionalのみ）</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.HideMenubar">
+      <summary>PDFビューワタイプを使用するときにエクスポートがhideMenubarフラグを使用するかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.HideToolbar">
+      <summary>PDFビューワタイプを使用するときにエクスポートがHideToolbarフラグを使用するかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.HideWindowUI">
+      <summary>PDFビューワタイプを使用するときにエクスポートがHideWindowUIフラグを使用するかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.ImageQuality">
+      <summary>PDFビューワタイプのときにPDFエクスポートが使用するImageQualityを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.ImageResolution">
+      <summary>PDFビューワタイプのときにPDFエクスポートが使用するImageResolutionを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.Keywords">
+      <summary>PDFビューワタイプを使用するときにエクスポートがPDFに埋め込むキーワードを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.NeverEmbedFonts">
+      <summary>PDFドキュメントに埋め込む必要のないフォントを示す、一連の値のセミコロン区切りの文字列を取得または設定します。"*"を指定すると、レポート内で使用している全てのフォントを非埋め込みに設定できます。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.OnlyForPrint">
+      <summary>PDFドキュメントを印刷用にのみ使うかを、設定または参照します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.OwnerPassword">
+      <summary>PDFビューワタイプを使用しかつEncryptプロパティがTrueに設定されているときにPDF所有者のパスワードを設定します。PDF所有者のパスワードを設定しない場合、セキュリティ設定を変更できません。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.Permissions">
+      <summary>PDFビューワタイプを使用しかつEncryptプロパティがTrueに設定されているときにPDFパーミッションを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.Subject">
+      <summary>PDFビューワタイプを使用するときにエクスポートが使用する件名を設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.Title">
+      <summary>PDFビューワタイプを使用するときにエクスポートが使用するタイトルを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.Use128Bit">
+      <summary>PDFビューワタイプを使用しかつEncryptプロパティがTrueに設定されているときにエクスポートが128Bit暗号化を使用するかどうかを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.UserPassword">
+      <summary>PDFビューワタイプを使用しかつEncryptプロパティがTrueに設定されているときにPDFユーザーのパスワードを設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.PdfExportOptions.Version">
+      <summary>PDFビューワタイプを使用するときにPDFバージョンを設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.ExportOptions.TocPanelOptions.#ctor">
+      <summary>TocPanelOptionsクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.TocPanelOptions.Alignment">
+      <summary>［見出し一覧］ペインの位置を設定または参照します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.TocPanelOptions.ShowThumbnails">
+      <summary>［見出し一覧］ペインに［サムネイル］タブを表示可能にするかどうかを設定または参照します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.TocPanelOptions.ShowToc">
+      <summary>［見出し一覧］ペインを表示可能にするかどうかを設定または参照します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.TocPanelOptions.Visible">
+      <summary>［見出し一覧］を表示するかどうかを設定または参照します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.ExportOptions.TocPanelOptions.Width">
+      <summary>［見出し一覧］ペインの幅を設定または参照します。単位はピクセルです。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.Handlers.ArHandlerBase">
+      <summary>このコンポーネントは、ActiveReports.Webのインフラストラクチャのサポートを目的としています。ユーザーがコードから直接使用することはできません。この基本クラスにはいくつかのメソッドが含まれ、レポートを処理するActiveReportsのHttpHandler間で使用されます。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.Handlers.CompiledReportHandler">
+      <summary>デフォルトでは、*.ActiveReport拡張子で登録され、CLRの.NETアセンブリにコンパイルされているActiveReportに対する要求を受け取ります。このハンドラは、指定したアセンブリからActiveReportをロードして実行し、指定した形式にエクスポートします。デフォルトはHTMLです。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.Handlers.RdlxHandler">
+      <summary>*.rdlx拡張子で登録されている必要があります。rdlxファイルへの要求を受け取り、それを処理します。このハンドラは、rdlxファイルからActiveReportをロードして実行し、指定した形式にエクスポートします。デフォルトはHTMLです。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.Handlers.ReportBinariesStreamer">
+      <summary>「*.ar7」に対して要求を傍受します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.Handlers.RpxHandler">
+      <summary>*.rpx拡張子で登録されている必要があります。rpxファイルへの要求を受け取り、それを処理します。このハンドラは、rpxファイルからActiveReportをロードして実行し、指定した形式にエクスポートします。デフォルトはHTMLです。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Web.Handlers.WebCacheAccessHandler">
+      <summary>このコンポーネントは、ActiveReports.Webのインフラストラクチャのサポートを目的としています。ユーザーがコードから直接使用することはできません。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Handlers.ArHandlerBase.ProcessRequest(System.Web.HttpContext)">
+      <summary>ASP.NETが要求の処理をハンドラに許可するために使用するメソッドです。原則的にすべてのハンドラはこのメソッドから開始されます。</summary>
+      <param name="context">HTTP要求に対してサービスを実行する、組み込みサーバーオブジェクト（Request、Response、Session、Serverなど）への参照を提供します。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.Handlers.ArHandlerBase.IsReusable">
+      <summary>IsReuseableは、このクラスをプールできる場合にTrueを返します。デフォルトでは、ArHandlerBaseクラスがTrueを返します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Handlers.CompiledReportHandler.#ctor">
+      <summary>CompiledReportHandlerクラスのインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Handlers.CompiledReportHandler.ProcessRequest(System.Web.HttpContext)">
+      <summary>ASP.NETが要求の処理をハンドラに許可するために使用するメソッドです。原則的にすべてのハンドラはこのメソッドから開始されます。</summary>
+      <param name="context">HTTP要求に対してサービスを実行する、組み込みサーバーオブジェクト（Request、Response、Session、Serverなど）への参照を提供します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Handlers.RdlxHandler.#ctor">
+      <summary>RdlxHandlerクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Handlers.RdlxHandler.ProcessRequest(System.Web.HttpContext)">
+      <summary>ASP.NETが要求の処理をハンドラに許可するために使用するメソッドです。原則的にすべてのハンドラはこのメソッドから開始されます。</summary>
+      <param name="context">HTTP要求に対してサービスを実行する、組み込みサーバーオブジェクト（Request、Response、Session、Serverなど）への参照を提供します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Handlers.ReportBinariesStreamer.#ctor">
+      <summary>ReportBinariesStreamerクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Handlers.ReportBinariesStreamer.ProcessRequest(System.Web.HttpContext)">
+      <summary>ASP.NETが要求の処理をハンドラに許可するために使用するメソッドです。原則的にすべてのハンドラはこのメソッドから開始されます。</summary>
+      <param name="context">HTTP要求に対してサービスを実行する、組み込みサーバーオブジェクト（Request、Response、Session、Serverなど）への参照を提供します。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.Handlers.ReportBinariesStreamer.IsReusable">
+      <summary>IsReuseableは、このクラスをプールできる場合にTrueを返します。デフォルトでは、ReportBinariesStreamerクラスがTrueを返します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Handlers.RpxHandler.#ctor">
+      <summary>RpxHandlerクラスのインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Handlers.RpxHandler.ProcessRequest(System.Web.HttpContext)">
+      <summary>ASP.NETが要求の処理をハンドラに許可するために使用するメソッドです。原則的にすべてのハンドラはこのメソッドから開始されます。</summary>
+      <param name="context">HTTP要求に対してサービスを実行する、組み込みサーバーオブジェクト（Request、Response、Session、Serverなど）への参照を提供します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Handlers.WebCacheAccessHandler.#ctor">
+      <summary>WebCacheAccessHandlerクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Handlers.WebCacheAccessHandler.GenCacheKey">
+      <summary>キャッシュしているアイテムのWebCacheキーを生成します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Web.Handlers.WebCacheAccessHandler.ProcessRequest(System.Web.HttpContext)">
+      <summary>IHttpHandler.ProcessRequestの実装です。</summary>
+      <param name="context">固有のサーバーオブジェクトへの参照を提供するHttpContextオブジェクトです。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Web.Handlers.WebCacheAccessHandler.IsReusable">
+      <summary>IHttpHandler.IsReusableの実装です。</summary>
+    </member>
+  </members>
+</doc>

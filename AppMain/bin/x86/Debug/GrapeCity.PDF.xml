@@ -1,0 +1,3786 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<doc>
+  <assembly>
+    <name>GrapeCity.PDF</name>
+  </assembly>
+  <members>
+    <member name="T:GrapeCity.PDF.Document">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Document" />の値を表します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Document.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Document" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Document.Dispose">
+      <summary>アンマネージリソースの解除、解放、またはリセットに関連付けられているアプリケーション定義のタスクを実行します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Document.Info">
+      <summary>情報を取得します。</summary>
+      <value>情報。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Document.Pages">
+      <summary>ページを取得します。</summary>
+      <value>ページ。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Document.Version">
+      <summary>バージョンを取得または設定します。</summary>
+      <value>バージョン。</value>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Document" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Document.#ctor">
+      <summary>
+        <see cref="T:Document" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Document.Add(GrapeCity.PDF.Drawing.EMF.Records.Record)">
+      <summary>指定したレコードを追加します。</summary>
+      <param name="rec">レコード。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Document.Dispose">
+      <summary>アンマネージリソースの解除、解放、またはリセットに関連付けられているアプリケーション定義のタスクを実行します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.EMF.Document.Item(System.Int32)">
+      <summary>指定したインデックスを持つ<see cref="T:Record" />を取得します。</summary>
+      <value />
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Document.Play(GrapeCity.PDF.Drawing.Graphics)">
+      <summary>指定した画像を再生します。</summary>
+      <param name="g">画像。</param>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Reader" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Reader.Read(System.IO.Stream,System.Type[])">
+      <summary>指定したSTRMを読み取ります。</summary>
+      <param name="strm">STRM。</param>
+      <param name="targetRecords">ターゲットレコード。</param>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.BITMAPINFOHEADER" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.BITMAPINFOHEADER.biBitCount">
+      <summary>
+        <b>UInt16</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.BITMAPINFOHEADER.biClrImportant">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.BITMAPINFOHEADER.biClrUsed">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.BITMAPINFOHEADER.biCompression">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.BITMAPINFOHEADER.biHeight">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.BITMAPINFOHEADER.biPlanes">
+      <summary>
+        <b>UInt16</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.BITMAPINFOHEADER.biSize">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.BITMAPINFOHEADER.biSizeImage">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.BITMAPINFOHEADER.biWidth">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.BITMAPINFOHEADER.biXPelsPerMeter">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.BITMAPINFOHEADER.biYPelsPerMeter">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.BkMode" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.BkMode.OPAQUE">
+      <summary>OPAQUE</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.BkMode.TRANSPARENT">
+      <summary>TRANSPARENT</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT.cbBitsSrc">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT.cbBmiSrc">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT.crBkColorSrc">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT.cxDest">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT.cyDest">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT.dwRop">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT.iUsageSrc">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT.offBitsSrc">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT.offBmiSrc">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT.rclBounds">
+      <summary>
+        <b>RECTL</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT.xDest">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT.xformSrc">
+      <summary>
+        <b>XFORM</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT.xSrc">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT.yDest">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT.ySrc">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_DELETEOBJECT" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_DELETEOBJECT.ihObject">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTCREATEFONTINDIRECTW" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTCREATEFONTINDIRECTW.elfw">
+      <summary>
+        <b>LOGFONT</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTCREATEFONTINDIRECTW.ihFont">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTCREATEFONTINDIRECTW.Play(GrapeCity.PDF.Drawing.Graphics)">
+      <summary>指定した画像を再生します。</summary>
+      <param name="g">画像。</param>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTSELECTCLIPRGN" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTSELECTCLIPRGN.cbRgnData">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTSELECTCLIPRGN.iMode">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTSELECTCLIPRGN.rgnData">
+      <summary>
+        <b>RGNDATA</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTTEXTOUTW" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTTEXTOUTW.emrtext">
+      <summary>
+        <b>EMRTEXT</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTTEXTOUTW.exScale">
+      <summary>
+        <b>Single</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTTEXTOUTW.eyScale">
+      <summary>
+        <b>Single</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTTEXTOUTW.iGraphicsMode">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTTEXTOUTW.rclBounds">
+      <summary>
+        <b>RECTL</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER.dSignature">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER.nBytes">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER.nDescription">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER.nHandles">
+      <summary>
+        <b>UInt16</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER.nPalEntries">
+      <summary>
+        <b>SIZEL</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER.nRecords">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER.nVersion">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER.offDescription">
+      <summary>
+        <b>SIZEL</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER.rclBounds">
+      <summary>
+        <b>RECTL</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER.rclFrame">
+      <summary>
+        <b>RECTL</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER.sReserved">
+      <summary>
+        <b>UInt16</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER.szlDevice">
+      <summary>
+        <b>SIZEL</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER.szlMillimeters">
+      <summary>
+        <b>SIZEL</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_INTERSECTCLIPRECT" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_INTERSECTCLIPRECT.rclClip">
+      <summary>
+        <b>RECTL</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_MODIFYWORLDTRANSFORM" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_MODIFYWORLDTRANSFORM.iMode">
+      <summary>
+        <b>UInt32</b> の値を示します。
+            </summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_MODIFYWORLDTRANSFORM.xform">
+      <summary>
+        <b>XFORM</b> の値を示します。
+            </summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYGON" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYGON.apts">
+      <summary>
+        <b>POINTL[]</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYGON.cpts">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYGON.rclBounds">
+      <summary>
+        <b>RECTL</b>の値を示します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYGON.Read(System.Byte[],System.Int32,System.Int32)">
+      <summary>指定したバッファを読み取ります。</summary>
+      <param name="buf">バッファ。</param>
+      <param name="pos">位置。</param>
+      <param name="len">長さ。</param>
+      <returns />
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYGON16" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYGON16.apts">
+      <summary>
+        <b>POINTS[]</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYGON16.cpts">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYGON16.rclBounds">
+      <summary>
+        <b>RECTL</b>の値を示します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYGON16.Read(System.Byte[],System.Int32,System.Int32)">
+      <summary>指定したバッファを読み取ります。</summary>
+      <param name="buf">バッファ。</param>
+      <param name="pos">位置。</param>
+      <param name="len">長さ。</param>
+      <returns />
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON.aPolyCounts">
+      <summary>
+        <b>UInt32[]</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON.apts">
+      <summary>
+        <b>POINTL[]</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON.cpts">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON.nPolys">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON.rclBounds">
+      <summary>
+        <b>RECTL</b>の値を示します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON.Read(System.Byte[],System.Int32,System.Int32)">
+      <summary>指定したバッファを読み取ります。</summary>
+      <param name="buf">バッファ。</param>
+      <param name="pos">位置。</param>
+      <param name="len">長さ。</param>
+      <returns />
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON16" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON16.aPolyCounts">
+      <summary>
+        <b>UInt32[]</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON16.apts">
+      <summary>
+        <b>POINTS[]</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON16.cpts">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON16.nPolys">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON16.rclBounds">
+      <summary>
+        <b>RECTL</b>の値を示します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON16.Read(System.Byte[],System.Int32,System.Int32)">
+      <summary>指定したバッファを読み取ります。</summary>
+      <param name="buf">バッファ。</param>
+      <param name="pos">位置。</param>
+      <param name="len">長さ。</param>
+      <returns />
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_RESTOREDC" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_RESTOREDC.iRelative">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SELECTOBJECT" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_SELECTOBJECT.ihObject">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SELECTPALETTE" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_SELECTPALETTE.ihPal">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETBKCOLOR" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETBKCOLOR.crColor">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETBKMODE" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETBKMODE.iMode">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETMAPMODE" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETMAPMODE.iMode">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETPOLYFILLMODE" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETPOLYFILLMODE.iMode">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETROP2" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETROP2.iMode">
+      <summary>
+        <b>ROP2</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETSTRETCHBLTMODE" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETSTRETCHBLTMODE.iMode">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETTEXTALIGN" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETTEXTALIGN.iMode">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETTEXTCOLOR" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETTEXTCOLOR.crColor">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETVIEWPORTEXTEX" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETVIEWPORTEXTEX.szlExtent">
+      <summary>
+        <b>SIZEL</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETWINDOWEXTEX" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETWINDOWEXTEX.szlExtent">
+      <summary>
+        <b>SIZEL</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETWINDOWORGEX" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETWINDOWORGEX.ptlOrigin">
+      <summary>
+        <b>POINTL</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.BitsSrc">
+      <summary>
+        <b>byte[]</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.BmiSrc">
+      <summary>
+        <b>BITMAPINFOHEADER</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.cbBitsSrc">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.cbBmiSrc">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.cxDest">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.cxSrc">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.cyDest">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.cySrc">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.dwRop">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.iUsageSrc">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.offBitsSrc">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.offBmiSrc">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.rclBounds">
+      <summary>
+        <b>RECTL</b>の値を示します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.Read(System.Byte[],System.Int32,System.Int32)">
+      <summary>指定したバッファを読み取ります。</summary>
+      <param name="buf">バッファ。</param>
+      <param name="pos">位置。</param>
+      <param name="len">長さ。</param>
+      <returns />
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.xDest">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.xSrc">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.yDest">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.ySrc">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMRTEXT" />
+    <member name="P:GrapeCity.PDF.Drawing.EMF.Records.EMRTEXT.Dxs">
+      <summary>DXSを取得します。</summary>
+      <value>DXS。</value>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMRTEXT.fOptions">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMRTEXT.nChars">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMRTEXT.offDx">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMRTEXT.offString">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMRTEXT.ptlReference">
+      <summary>
+        <b>POINTL</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.EMRTEXT.rcl">
+      <summary>
+        <b>RECTL</b>の値を示します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMRTEXT.Read(System.Byte[],System.Int32,System.Int32)">
+      <summary>指定したバッファを読み取ります。</summary>
+      <param name="buf">バッファ。</param>
+      <param name="pos">位置。</param>
+      <param name="len">長さ。</param>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.EMF.Records.EMRTEXT.strText">
+      <summary>STRテキストを取得します。</summary>
+      <value>STRテキスト。</value>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT.lfCharSet">
+      <summary>
+        <b>byte</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT.lfClipPrecision">
+      <summary>
+        <b>byte</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT.lfEscapement">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT.lfFaceName">
+      <summary>lf faceの名前を取得します。</summary>
+      <value>lf faceの名前。</value>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT.lfHeight">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT.lfItalic">
+      <summary>
+        <b>byte</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT.lfOrientation">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT.lfOutPrecision">
+      <summary>
+        <b>byte</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT.lfPitchAndFamily">
+      <summary>
+        <b>byte</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT.lfQuality">
+      <summary>
+        <b>byte</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT.lfStrikeOut">
+      <summary>
+        <b>byte</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT.lfUnderline">
+      <summary>
+        <b>byte</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT.lfWeight">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT.lfWidth">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT.Read(System.Byte[],System.Int32,System.Int32)">
+      <summary>指定したバッファを読み取ります。</summary>
+      <param name="buf">バッファ。</param>
+      <param name="pos">位置。</param>
+      <param name="len">長さ。</param>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.POINTL" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.POINTL.x">
+      <summary>
+        <b>Int16</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.POINTL.y">
+      <summary>
+        <b>Int16</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.POINTS" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.POINTS.x">
+      <summary>
+        <b>Int16</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.POINTS.y">
+      <summary>
+        <b>Int16</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.Record" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.Record.Dispose">
+      <summary>アンマネージリソースの解除、解放、またはリセットに関連付けられているアプリケーション定義のタスクを実行します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.Record.m_ObjectID">
+      <summary>
+        <b>int</b>値を示します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.EMF.Records.Record.ObjectID">
+      <summary>オブジェクトIDを取得します。</summary>
+      <value>オブジェクトID。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.Record.Play(GrapeCity.PDF.Drawing.Graphics)">
+      <summary>指定した画像を再生します。</summary>
+      <param name="g">画像。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.Record.Read(System.Byte[],System.Int32,System.Int32)">
+      <summary>指定したバッファを読み取ります。</summary>
+      <param name="buf">バッファ。</param>
+      <param name="pos">位置。</param>
+      <param name="len">長さ。</param>
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.Record.ToString">
+      <summary>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />を返します。</summary>
+      <returns>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />。</returns>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.RecordType" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_BEGINPATH">
+      <summary>EMR_BEGINPATHタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_BITBLT">
+      <summary>EMR_BITBLTタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_DELETEOBJECT">
+      <summary>EMR_DELETEOBJECTタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_ENDPATH">
+      <summary>EMR_ENDPATHタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_EOF">
+      <summary>EMR_EOFタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_EXTCREATEFONTINDIRECTW">
+      <summary>EMR_EXTCREATEFONTINDIRECTWタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_EXTSELECTCLIPRGN">
+      <summary>EMR_EXTSELECTCLIPRGNタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_EXTTEXTOUTW">
+      <summary>EMR_EXTTEXTOUTWタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_GDICOMMENT">
+      <summary>EMR_GDICOMMENTタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_HEADER">
+      <summary>headerタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_INTERSECTCLIPRECT">
+      <summary>EMR_INTERSECTCLIPRECTタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_MODIFYWORLDTRANSFORM">
+      <summary>
+EMR_MODIFYWORLDTRANSFORM タイプ。
+            </summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_POLYGON">
+      <summary>Polygonタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_POLYGON16">
+      <summary>EMR_POLYGON16タイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_POLYPOLYGON">
+      <summary>PolyPolygonタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_POLYPOLYGON16">
+      <summary>EMR_POLYPOLYGON16タイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_RESTOREDC">
+      <summary>EMR_RESTOREDCタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_SAVEDC">
+      <summary>EMR_SAVEDCタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_SELECTOBJECT">
+      <summary>EMR_SELECTOBJECTタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_SELECTPALETTE">
+      <summary>EMR_SELECTPALETTEタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_SETBKCOLOR">
+      <summary>EMR_SETBKCOLORタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_SETBKMODE">
+      <summary>EMR_SETBKMODEタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_SETICMMODE">
+      <summary>EMR_SETICMMODEタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_SETMAPMODE">
+      <summary>EMR_SETMAPMODEタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_SETMITERLIMIT">
+      <summary>EMR_SETMITERLIMITタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_SETPOLYFILLMODE">
+      <summary>EMR_SETPOLYFILLMODEタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_SETROP2">
+      <summary>EMR_SETROP2タイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_SETSTRETCHBLTMODE">
+      <summary>EMR_SETSTRETCHBLTMODEタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_SETTEXTALIGN">
+      <summary>EMR_SETTEXTALIGNタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_SETTEXTCOLOR">
+      <summary>EMR_SETTEXTCOLORタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_SETVIEWPORTEXTEX">
+      <summary>SETVIEWPORTEXTEXタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_SETWINDOWEXTEX">
+      <summary>SetWindowExtExタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_SETWINDOWORGEX">
+      <summary>SetWindowOrgExタイプ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RecordType.EMR_STRETCHDIBITS">
+      <summary>EMR_STRETCHDIBITSタイプ。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.RECTL" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RECTL.bottom">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RECTL.left">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RECTL.right">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RECTL.top">
+      <summary>
+        <b>Int32</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.RGNDATA" />
+    <member name="P:GrapeCity.PDF.Drawing.EMF.Records.RGNDATA.Item(System.Int32)">
+      <summary>指定したインデックスを持つ<see cref="T:RECTL" />を取得します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RGNDATA.rdh">
+      <summary>
+        <b>RGNDATAHEADER</b>の値を示します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.RGNDATA.Read(System.Byte[],System.Int32,System.Int32)">
+      <summary>指定したバッファを読み取ります。</summary>
+      <param name="buf">バッファ。</param>
+      <param name="pos">位置。</param>
+      <param name="len">長さ。</param>
+      <returns />
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.RGNDATAHEADER" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RGNDATAHEADER.dwSize">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RGNDATAHEADER.iType">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RGNDATAHEADER.nCount">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RGNDATAHEADER.nRgnSize">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.RGNDATAHEADER.rcBound">
+      <summary>
+        <b>UInt32</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.ROP2" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_BLACK">
+      <summary>R2_BLACK</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_COPYPEN">
+      <summary>R2_COPYPEN</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_LAST">
+      <summary>R2_LAST</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_MASKNOTPEN">
+      <summary>R2_MASKNOTPEN</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_MASKPEN">
+      <summary>R2_MASKPEN</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_MASKPENNOT">
+      <summary>R2_MASKPENNOT</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_MERGENOTPEN">
+      <summary>R2_MERGENOTPEN</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_MERGEPEN">
+      <summary>R2_MERGEPEN</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_MERGEPENNOT">
+      <summary>R2_MERGEPENNOT</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_NOP">
+      <summary>R2_NOP</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_NOT">
+      <summary>R2_NOT</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_NOTCOPYPEN">
+      <summary>R2_NOTCOPYPEN</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_NOTMASKPEN">
+      <summary>R2_NOTMASKPEN</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_NOTMERGEPEN">
+      <summary>R2_NOTMERGEPEN</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_NOTXORPEN">
+      <summary>R2_NOTXORPEN</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_WHITE">
+      <summary>R2_WHITE</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.ROP2.R2_XORPEN">
+      <summary>R2_XORPEN</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.SIZEL" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.SIZEL.cx">
+      <summary>
+        <b>Int16</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.SIZEL.cy">
+      <summary>
+        <b>Int16</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.XFORM" />
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.XFORM.eDx">
+      <summary>
+        <b>Single</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.XFORM.eDy">
+      <summary>
+        <b>Single</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.XFORM.eM11">
+      <summary>
+        <b>Single</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.XFORM.eM12">
+      <summary>
+        <b>Single</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.XFORM.M21">
+      <summary>
+        <b>Single</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Drawing.EMF.Records.XFORM.M22">
+      <summary>
+        <b>Single</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Region" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Region.GetClipPath(System.Drawing.Region,System.Int32,System.Drawing.SizeF)">
+      <summary>クリップのパスを取得します。</summary>
+      <param name="rgn">RGN。</param>
+      <param name="magnification">倍率。</param>
+      <param name="paperSize">用紙のサイズ。</param>
+      <returns />
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.Graphics">
+      <summary>このクラスは、pdfのPageオブジェクトに対してすべての描画関数を実行します。Pdfの画像の状態は、GrpahicStateおよびGraphicsStateStack構造体を使用して保持します。PDFの画像の状態が変化した場合は、画像の状態を保持する構造体を必ず更新してください。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.#ctor(GrapeCity.PDF.Objects.PageObject,System.Drawing.Graphics)">
+      <summary>
+コンストラクター。
+            </summary>
+      <param name="page">Graphics クラスが作成された対象の PDF ページ。</param>
+      <param name="g">Graphics。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.ApplyClipsTransforms">
+      <summary>
+描画が行われる前にすべてのクリッピングおよび変換操作を PDF ストリームに出力します。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.ApplyFontEffects(System.String,System.Drawing.Font,System.Single,System.Drawing.Drawing2D.Matrix,GrapeCity.PDF.Objects.FontObject)">
+      <summary>
+下線、取り消し線、太字などのフォント効果を適用します。
+            </summary>
+      <param name="s">効果を適用する対象の文字列。</param>
+      <param name="font">文字列に対して指定されたフォント。</param>
+      <param name="textWidth">出力 PDF 文字列の幅。</param>
+      <param name="textMatrix">下線および取り消し線の配置に使用される行列。</param>
+      <param name="fo">文字列のフォントの FontObject 表現。</param>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.Graphics.Clip">
+      <summary>クリップを取得または設定します。</summary>
+      <value>
+        <see cref="T:System.Drawing.Region" />クリップを示す値。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DeleteRedundantClips(System.Int32)">
+      <summary>
+重複するクリップを削除します。
+            </summary>
+      <param name="lastClipLoc">最後のクリップの位置。</param>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.Graphics.Dpi">
+      <summary>ピクセル／インチ</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawArc(System.Drawing.Pen,System.Drawing.Rectangle,System.Single,System.Single)">
+      <summary>Rectangle構造体で指定された楕円の一部を表す弧を描画します。</summary>
+      <param name="pen">弧の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="rectangle">弧の境界線を定義するRectangle構造体。</param>
+      <param name="startAngle">x軸から弧の開始ポイントに向かって時計回りに度単位で示した角度。</param>
+      <param name="sweepAngle">startAngleパラメータから弧の終了ポイントに向かって時計回りに度単位で示した角度。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawArc(System.Drawing.Pen,System.Drawing.RectangleF,System.Single,System.Single)">
+      <summary>Rectangle構造体で指定された楕円の一部を表す弧を描画します。</summary>
+      <param name="pen">弧の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="rectangle">弧の境界線を定義するRectangleF構造体。</param>
+      <param name="startAngle">x軸から弧の開始ポイントに向かって時計回りに度単位で示した角度。</param>
+      <param name="sweepAngle">startAngleパラメータから弧の終了ポイントに向かって時計回りに度単位で示した角度。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawArc(System.Drawing.Pen,System.Int32,System.Int32,System.Int32,System.Int32,System.Single,System.Single)">
+      <summary>幅と高さの座標の組み合わせで指定された楕円の一部を表す弧を描画します。</summary>
+      <param name="pen">弧の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="x">弧を定義する矩形の左上端のx座標。</param>
+      <param name="y">弧を定義する矩形の左上端のy座標。</param>
+      <param name="width">弧を定義する矩形の幅。</param>
+      <param name="height">弧を定義する矩形の高さ。</param>
+      <param name="startAngle">x軸から弧の開始ポイントに向かって時計回りに度単位で示した角度。</param>
+      <param name="sweepAngle">startAngleパラメータから弧の終了ポイントに向かって時計回りに度単位で示した角度。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawArc(System.Drawing.Pen,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single)">
+      <summary>幅と高さの座標の組み合わせで指定された楕円の一部を表す弧を描画します。</summary>
+      <param name="pen">弧の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="x">弧を定義する矩形の左上端のx座標。</param>
+      <param name="y">弧を定義する矩形の左上端のy座標。</param>
+      <param name="width">弧を定義する矩形の幅。</param>
+      <param name="height">弧を定義する矩形の高さ。</param>
+      <param name="startAngle">x軸から弧の開始ポイントに向かって時計回りに度単位で示した角度。</param>
+      <param name="sweepAngle">startAngleパラメータから弧の終了ポイントに向かって時計回りに度単位で示した角度。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawBezier(System.Drawing.Pen,System.Drawing.Point,System.Drawing.Point,System.Drawing.Point,System.Drawing.Point)">
+      <summary>４つのPoint構造体で定義されたベジエスプラインを描画します。</summary>
+      <param name="pen">曲線の色、幅、およびスタイルを決定するPen構造体。</param>
+      <param name="pt1">曲線の開始ポイントを表すPoint構造体。</param>
+      <param name="pt2">曲線の最初のコントロールポイントを表すPoint構造体。</param>
+      <param name="pt3">曲線の２番目のコントロールポイントを表すPoint構造体。</param>
+      <param name="pt4">曲線の終了ポイントを表すPoint構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawBezier(System.Drawing.Pen,System.Drawing.PointF,System.Drawing.PointF,System.Drawing.PointF,System.Drawing.PointF)">
+      <summary>４つのPoint構造体で定義されたベジエスプラインを描画します。</summary>
+      <param name="pen">曲線の色、幅、およびスタイルを決定するPen構造体。</param>
+      <param name="pt1">曲線の開始ポイントを表すPointF構造体。</param>
+      <param name="pt2">曲線の最初のコントロールポイントを表すPointF構造体。</param>
+      <param name="pt3">曲線の２番目のコントロールポイントを表すPointF構造体。</param>
+      <param name="pt4">曲線の終了ポイントを表すPointF構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawBezier(System.Drawing.Pen,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single)">
+      <summary>ポイントを表す４つの順序付けられた座標で定義されたベジエスプラインを描画します。</summary>
+      <param name="pen">曲線の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="x1">曲線の開始ポイントのx座標。</param>
+      <param name="y1">曲線の開始ポイントのy座標。</param>
+      <param name="x2">曲線の最初のコントロールポイントのx座標。</param>
+      <param name="y2">曲線の最初のコントロールポイントのy座標。</param>
+      <param name="x3">曲線の２番目のコントロールポイントのx座標。</param>
+      <param name="y3">曲線の２番目のコントロールポイントのy座標。</param>
+      <param name="x4">曲線の終了ポイントのx座標。</param>
+      <param name="y4">曲線の終了ポイントのy座標。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawClosedCurve(System.Drawing.Pen,System.Drawing.Point[])">
+      <summary>Point構造体の配列で定義された閉じたカーディナルスプラインを描画します。</summary>
+      <param name="pen">曲線の色、幅、および高さを決定するPenオブジェクト。</param>
+      <param name="points">スプラインを定義するPoint構造体の配列。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawClosedCurve(System.Drawing.Pen,System.Drawing.Point[],System.Single,System.Drawing.Drawing2D.FillMode)">
+      <summary>指定した伸張を使用して、Point構造体の配列で定義された閉じたカーディナルスプラインを描画します。</summary>
+      <param name="pen">曲線の色、幅、および高さを決定するPenオブジェクト。</param>
+      <param name="points">スプラインを定義するPoint構造体の配列。</param>
+      <param name="tension">曲線の伸張を指定する0.0F以上の値。</param>
+      <param name="fillmode">曲線の塗りつぶし方法を決定するFillMode列挙体のメンバ。このパラメータは必須ですが無視されます。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawClosedCurve(System.Drawing.Pen,System.Drawing.PointF[])">
+      <summary>PointF構造体の配列で定義された閉じたカーディナルスプラインを描画します。</summary>
+      <param name="pen">曲線の色、幅、および高さを決定するPenオブジェクト。</param>
+      <param name="points">スプラインを定義するPointF構造体の配列。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawClosedCurve(System.Drawing.Pen,System.Drawing.PointF[],System.Single,System.Drawing.Drawing2D.FillMode)">
+      <summary>指定した伸張を使用して、PointF構造体の配列で定義された閉じたカーディナルスプラインを描画します。</summary>
+      <param name="pen">曲線の色、幅、および高さを決定するPenオブジェクト。</param>
+      <param name="points">スプラインを定義するPointF構造体の配列。</param>
+      <param name="tension">曲線の伸張を指定する0.0F以上の値。</param>
+      <param name="fillmode">曲線の塗りつぶし方法を決定するFillMode列挙体のメンバ。このパラメータは必須ですが無視されます。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawCurve(System.Drawing.Pen,System.Drawing.Drawing2D.GraphicsPath)">
+      <summary>
+DrawCurve のオーバーロードされたプライベートメソッド。
+            </summary>
+      <param name="pen">線の色、幅、およびスタイルを決定する Pen オブジェクト。</param>
+      <param name="path">描画するパス。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawCurve(System.Drawing.Pen,System.Drawing.Point[])">
+      <summary>Point構造体の指定された配列で定義されたカーディナルスプラインを描画します。</summary>
+      <param name="pen">曲線の色、幅、および高さを決定するPenオブジェクト。</param>
+      <param name="points">スプラインを定義するPoint構造体の配列。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawCurve(System.Drawing.Pen,System.Drawing.Point[],System.Int32,System.Int32,System.Single)">
+      <summary>指定した伸張を使用して、Point構造体の指定された配列で定義されたカーディナルスプラインを描画します。描画は、配列の最初からオフセットされた位置で開始します。</summary>
+      <param name="pen">曲線の色、幅、および高さを決定するPenオブジェクト。</param>
+      <param name="points">スプラインを定義するPoint構造体の配列。</param>
+      <param name="offset">ポイントパラメータの配列の最初の要素から曲線の開始ポイントまでのオフセット。</param>
+      <param name="numberOfSegments">曲線に含める開始ポイントの後のセグメント数。</param>
+      <param name="tension">曲線の伸張を指定する0.0F以上の値。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawCurve(System.Drawing.Pen,System.Drawing.Point[],System.Single)">
+      <summary>指定した伸張を使用して、Point構造体の指定された配列で定義されたカーディナルスプラインを描画します。</summary>
+      <param name="pen">曲線の色、幅、および高さを決定するPenオブジェクト。</param>
+      <param name="points">スプラインを定義するPoint構造体の配列。</param>
+      <param name="tension">曲線の伸張を指定する0.0F以上の値。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawCurve(System.Drawing.Pen,System.Drawing.PointF[])">
+      <summary>PointF構造体の指定された配列で定義されたカーディナルスプラインを描画します。</summary>
+      <param name="pen">曲線の色、幅、および高さを決定するPenオブジェクト。</param>
+      <param name="points">スプラインを定義するPointF構造体の配列。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawCurve(System.Drawing.Pen,System.Drawing.PointF[],System.Int32,System.Int32)">
+      <summary>PointF構造体の指定された配列で定義されたカーディナルスプラインを描画します。描画は、配列の最初からオフセットされた位置で開始します。</summary>
+      <param name="pen">曲線の色、幅、および高さを決定するPenオブジェクト。</param>
+      <param name="points">スプラインを定義するPointF構造体の配列。</param>
+      <param name="offset">ポイントパラメータの配列の最初の要素から曲線の開始ポイントまでのオフセット。</param>
+      <param name="numberOfSegments">曲線に含める開始ポイントの後のセグメント数。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawCurve(System.Drawing.Pen,System.Drawing.PointF[],System.Int32,System.Int32,System.Single)">
+      <summary>指定した伸張を使用して、PointF構造体の指定された配列で定義されたカーディナルスプラインを描画します。描画は、配列の最初からオフセットされた位置で開始します。</summary>
+      <param name="pen">曲線の色、幅、および高さを決定するPenオブジェクト。</param>
+      <param name="points">スプラインを定義するPointF構造体の配列。</param>
+      <param name="offset">ポイントパラメータの配列の最初の要素から曲線の開始ポイントまでのオフセット。</param>
+      <param name="numberOfSegments">曲線に含める開始ポイントの後のセグメント数。</param>
+      <param name="tension">曲線の伸張を指定する0.0F以上の値。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawCurve(System.Drawing.Pen,System.Drawing.PointF[],System.Single)">
+      <summary>指定した伸張を使用して、PointF構造体の指定された配列で定義されたカーディナルスプラインを描画します。</summary>
+      <param name="pen">曲線の色、幅、および高さを決定するPenオブジェクト。</param>
+      <param name="points">スプラインを定義するPointF構造体の配列。</param>
+      <param name="tension">曲線の伸張を指定する0.0F以上の値。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawEllipse(System.Drawing.Pen,System.Drawing.Rectangle)">
+      <summary>高さと幅の座標の組み合わせで指定された境界矩形で定義された楕円を描画します。</summary>
+      <param name="pen">楕円の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="rectangle">楕円の境界線を定義するRectangle構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawEllipse(System.Drawing.Pen,System.Drawing.RectangleF)">
+      <summary>高さと幅の座標の組み合わせで指定された境界矩形で定義された楕円を描画します。</summary>
+      <param name="pen">楕円の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="rectangle">楕円の境界線を定義するRectangleF構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawEllipse(System.Drawing.Pen,System.Int32,System.Int32,System.Int32,System.Int32)">
+      <summary>高さと幅の座標の組み合わせで指定された境界矩形で定義された楕円を描画します。</summary>
+      <param name="pen">楕円の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="x">楕円を定義する境界矩形の左上端のx座標。</param>
+      <param name="y">楕円を定義する境界矩形の左上端のy座標。</param>
+      <param name="width">楕円を定義する境界矩形の幅。</param>
+      <param name="height">楕円を定義する境界矩形の高さ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawEllipse(System.Drawing.Pen,System.Single,System.Single,System.Single,System.Single)">
+      <summary>高さと幅の座標の組み合わせで指定された境界矩形で定義された楕円を描画します。</summary>
+      <param name="pen">楕円の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="x">楕円を定義する境界矩形の左上端のx座標。</param>
+      <param name="y">楕円を定義する境界矩形の左上端のy座標。</param>
+      <param name="width">楕円を定義する境界矩形の幅。</param>
+      <param name="height">楕円を定義する境界矩形の高さ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawImage(System.Drawing.Image,System.Drawing.Point)">
+      <summary>元の物理サイズを使用して、指定された場所に指定されたImageオブジェクトを描画します。</summary>
+      <param name="image">描画するImageオブジェクト。</param>
+      <param name="point">描画するイメージの左上端の位置を表すPoint構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawImage(System.Drawing.Image,System.Drawing.Rectangle)">
+      <summary>指定された位置に指定されたサイズで指定されたImageオブジェクトを描画します。</summary>
+      <param name="image">描画するImageオブジェクト。</param>
+      <param name="rectangle">描画するイメージの位置とサイズを指定するRectangle構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawImage(System.Drawing.Image,System.Int32,System.Int32)">
+      <summary>元の物理サイズを使用して、指定された場所に指定されたImageオブジェクトを描画します。</summary>
+      <param name="image">描画するImageオブジェクト。</param>
+      <param name="x">描画するイメージの左上端のx座標。</param>
+      <param name="y">描画するイメージの左上端のy座標。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawLine(System.Drawing.Pen,System.Drawing.Point,System.Drawing.Point)">
+      <summary>座標の組み合わせで指定された２つのポイントを接続する線を描画します。</summary>
+      <param name="pen">線の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="pt1">接続する最初のポイントを表すPoint構造体。</param>
+      <param name="pt2">接続する２番目のポイントを表すPoint構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawLine(System.Drawing.Pen,System.Drawing.PointF,System.Drawing.PointF)">
+      <summary>座標の組み合わせで指定された２つのポイントを接続する線を描画します。</summary>
+      <param name="pen">線の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="pt1">接続する最初のポイントを表すPointF構造体。</param>
+      <param name="pt2">接続する２番目のポイントを表すPointF構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawLine(System.Drawing.Pen,System.Int32,System.Int32,System.Int32,System.Int32)">
+      <summary>座標の組み合わせで指定された２つのポイントを接続する線を描画します。</summary>
+      <param name="pen">線の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="x1">最初のポイントのx座標。</param>
+      <param name="y1">最初のポイントのy座標。</param>
+      <param name="x2">２番目のポイントのx座標。</param>
+      <param name="y2">２番目のポイントのy座標。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawLine(System.Drawing.Pen,System.Single,System.Single,System.Single,System.Single)">
+      <summary>座標の組み合わせで指定された２つのポイントを接続する線を描画します。</summary>
+      <param name="pen">線の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="x1">最初のポイントのx座標。</param>
+      <param name="y1">最初のポイントのy座標。</param>
+      <param name="x2">２番目のポイントのx座標。</param>
+      <param name="y2">２番目のポイントのy座標。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawPath(System.Drawing.Pen,System.Drawing.Drawing2D.GraphicsPath)">
+      <summary>GraphicsPathオブジェクトを描画します。</summary>
+      <param name="pen">パスの色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="path">描画するGraphicsPathオブジェクト。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawPie(System.Drawing.Pen,System.Drawing.Rectangle,System.Single,System.Single)">
+      <summary>Rectangle構造体と２本の放射状の直線で指定された楕円によって定義される分円を描画します。</summary>
+      <param name="pen">分円の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="rectangle">分円の原型になる楕円を定義する境界矩形を表すRectangle構造体。</param>
+      <param name="startAngle">x軸から分円の最初の辺に向かって時計回りに度単位で示した角度。</param>
+      <param name="sweepAngle">startAngleパラメータから分円の２番目の辺に向かって時計回りに度単位で示した角度。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawPie(System.Drawing.Pen,System.Drawing.RectangleF,System.Single,System.Single)">
+      <summary>RectangleF構造体と２本の放射状の直線で指定された楕円によって定義される分円を描画します。</summary>
+      <param name="pen">分円の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="rectangle">分円の原型になる楕円を定義する境界矩形を表すRectangleF構造体。</param>
+      <param name="startAngle">x軸から分円の最初の辺に向かって時計回りに度単位で示した角度。</param>
+      <param name="sweepAngle">startAngleパラメータから分円の２番目の辺に向かって時計回りに度単位で示した角度。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawPie(System.Drawing.Pen,System.Int32,System.Int32,System.Int32,System.Int32,System.Single,System.Single)">
+      <summary>幅と高さの座標の組み合わせ、および２本の放射状の直線で指定された楕円によって定義される分円を描画します。</summary>
+      <param name="pen">分円の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="x">分円の原型になる楕円を定義する境界矩形の左上端のx座標。</param>
+      <param name="y">分円の原型になる楕円を定義する境界矩形の左上端のy座標。</param>
+      <param name="width">分円の原型になる楕円を定義する境界矩形の幅。</param>
+      <param name="height">分円の原型になる楕円を定義する境界矩形の高さ。</param>
+      <param name="startAngle">x軸から分円の最初の辺に向かって時計回りに度単位で示した角度。</param>
+      <param name="sweepAngle">startAngleパラメータから分円の２番目の辺に向かって時計回りに度単位で示した角度。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawPie(System.Drawing.Pen,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single)">
+      <summary>幅と高さの座標の組み合わせ、および２本の放射状の直線で指定された楕円によって定義される分円を描画します。</summary>
+      <param name="pen">分円の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="x">分円の原型になる楕円を定義する境界矩形の左上端のx座標。</param>
+      <param name="y">分円の原型になる楕円を定義する境界矩形の左上端のy座標。</param>
+      <param name="width">分円の原型になる楕円を定義する境界矩形の幅。</param>
+      <param name="height">分円の原型になる楕円を定義する境界矩形の高さ。</param>
+      <param name="startAngle">x軸から分円の最初の辺に向かって時計回りに度単位で示した角度。</param>
+      <param name="sweepAngle">startAngleパラメータから分円の２番目の辺に向かって時計回りに度単位で示した角度。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawPolygon(System.Drawing.Pen,System.Drawing.Point[])">
+      <summary>Point構造体の配列で定義された多角形を描画します。</summary>
+      <param name="pen">多角形の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="points">多角形の角数を表すPoint構造体の配列。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawPolygon(System.Drawing.Pen,System.Drawing.PointF[])">
+      <summary>Point構造体の配列で定義された多角形を描画します。</summary>
+      <param name="pen">多角形の色、幅、およびスタイルを決定するPenオブジェクト。</param>
+      <param name="points">多角形の角数を表すPointF構造体の配列。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawRectangle(System.Drawing.Pen,System.Drawing.Rectangle)">
+      <summary>幅と高さの座標の組み合わせで指定された矩形を描画します。</summary>
+      <param name="pen">幅と高さの座標の組み合わせで指定された矩形を描画します。</param>
+      <param name="rectangle">描画する矩形を表すRectangle構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawRectangle(System.Drawing.Pen,System.Int32,System.Int32,System.Int32,System.Int32)">
+      <summary>幅と高さの座標の組み合わせで指定された矩形を描画します。</summary>
+      <param name="pen">幅と高さの座標の組み合わせで指定された矩形を描画します。</param>
+      <param name="x">描画する矩形の左上端のx座標。</param>
+      <param name="y">描画する矩形の左上端のy座標。</param>
+      <param name="width">描画する矩形の幅。</param>
+      <param name="height">描画する矩形の高さ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawRectangle(System.Drawing.Pen,System.Single,System.Single,System.Single,System.Single)">
+      <summary>幅と高さの座標の組み合わせで指定された矩形を描画します。</summary>
+      <param name="pen">幅と高さの座標の組み合わせで指定された矩形を描画します。</param>
+      <param name="x">描画する矩形の左上端のx座標。</param>
+      <param name="y">描画する矩形の左上端のy座標。</param>
+      <param name="width">描画する矩形の幅。</param>
+      <param name="height">描画する矩形の高さ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawString(System.String,System.Drawing.Font,System.Drawing.Brush,System.Drawing.PointF)">
+      <summary>指定したBrushオブジェクトとFontオブジェクトを使用して、指定した位置に指定したテキストの文字列を描画します。</summary>
+      <param name="s">描画する文字列。</param>
+      <param name="font">文字列のテキスト書式を定義するFontオブジェクト。</param>
+      <param name="brush">描画するテキストの色と外見を決定するBrushオブジェクト。</param>
+      <param name="point">描画するテキストの左上端を指定するPointF構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawString(System.String,System.Drawing.Font,System.Drawing.Brush,System.Drawing.PointF,System.Drawing.StringFormat)">
+      <summary>指定したStringFormatオブジェクトの書式属性を使用し、指定したBrushオブジェクトとFontオブジェクトを使用して、指定した位置に指定したテキストの文字列を描画します。</summary>
+      <param name="s">描画する文字列。</param>
+      <param name="font">文字列のテキスト書式を定義するFontオブジェクト。</param>
+      <param name="brush">描画するテキストの色と外見を決定するBrushオブジェクト。</param>
+      <param name="point">描画するテキストの左上端を指定するPointF構造体。</param>
+      <param name="format">描画するテキストに適用する書式属性（線の間隔や配置など）を指定するStringFormatオブジェクト。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawString(System.String,System.Drawing.Font,System.Drawing.Brush,System.Drawing.RectangleF)">
+      <summary>指定したBrushオブジェクトとFontオブジェクトを使用して、指定した矩形に指定したテキストの文字列を描画します。</summary>
+      <param name="s">描画する文字列。</param>
+      <param name="font">文字列のテキスト書式を定義するFontオブジェクト。</param>
+      <param name="brush">描画するテキストの色と外見を決定するBrushオブジェクト。</param>
+      <param name="rectangle">描画するテキストの位置を指定するRectangleF構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawString(System.String,System.Drawing.Font,System.Drawing.Brush,System.Drawing.RectangleF,System.Drawing.StringFormat)">
+      <summary>指定したStringFormatオブジェクトの書式属性を使用し、指定したBrushオブジェクトとFontオブジェクトを使用して、指定した矩形に指定したテキストの文字列を描画します。</summary>
+      <param name="s">描画する文字列。</param>
+      <param name="font">文字列のテキスト書式を定義するFontオブジェクト。</param>
+      <param name="brush">描画するテキストの色と外見を決定するBrushオブジェクト。</param>
+      <param name="rectangle">描画するテキストの位置を指定するRectangleF構造体。</param>
+      <param name="format">描画するテキストに適用する書式属性（線の間隔や配置など）を指定するStringFormatオブジェクト。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawString(System.String,System.Drawing.Font,System.Drawing.Brush,System.Single,System.Single)">
+      <summary>指定したBrushオブジェクトとFontオブジェクトを使用して、指定した位置に指定したテキストの文字列を描画します。</summary>
+      <param name="s">描画する文字列。</param>
+      <param name="font">文字列のテキスト書式を定義するFontオブジェクト。</param>
+      <param name="brush">描画するテキストの色と外見を決定するBrushオブジェクト。</param>
+      <param name="x">描画するテキストの左上端のx座標。</param>
+      <param name="y">描画するテキストの左上端のy座標。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.DrawString(System.String,System.Drawing.Font,System.Drawing.Brush,System.Single,System.Single,System.Drawing.StringFormat)">
+      <summary>指定したStringFormatオブジェクトの書式属性を使用し、指定したBrushオブジェクトとFontオブジェクトを使用して、指定した位置に指定したテキストの文字列を描画します。</summary>
+      <param name="s">描画する文字列。</param>
+      <param name="font">文字列のテキスト書式を定義するFontオブジェクト。</param>
+      <param name="brush">描画するテキストの色と外見を決定するBrushオブジェクト。</param>
+      <param name="x">描画するテキストの左上端のx座標。</param>
+      <param name="y">描画するテキストの左上端のy座標。</param>
+      <param name="format">描画するテキストに適用する書式属性（線の間隔や配置など）を指定するStringFormatオブジェクト。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillClosedCurve(System.Drawing.Brush,System.Drawing.Point[])">
+      <summary>Point構造体の配列で定義された閉じたカーディナルスプライン曲線の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="points">スプラインを定義するPoint構造体の配列。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillClosedCurve(System.Drawing.Brush,System.Drawing.Point[],System.Drawing.Drawing2D.FillMode)">
+      <summary>指定した塗りつぶしモードを使用して、Point構造体の配列で定義された閉じたカーディナルスプライン曲線の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="points">スプラインを定義するPoint構造体の配列。</param>
+      <param name="fillmode">曲線の塗りつぶし方法を決定するFillMode列挙体のメンバ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillClosedCurve(System.Drawing.Brush,System.Drawing.Point[],System.Drawing.Drawing2D.FillMode,System.Single)">
+      <summary>指定した塗りつぶしモードと伸張を使用して、Point構造体の配列で定義された閉じたカーディナルスプライン曲線の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="points">スプラインを定義するPoint構造体の配列。</param>
+      <param name="fillmode">曲線の塗りつぶし方法を決定するFillMode列挙体のメンバ。</param>
+      <param name="tension">曲線の伸張を指定する0.0F以上の値。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillClosedCurve(System.Drawing.Brush,System.Drawing.PointF[])">
+      <summary>PointF構造体の配列で定義された閉じたカーディナルスプライン曲線の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="points">スプラインを定義するPointF構造体の配列。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillClosedCurve(System.Drawing.Brush,System.Drawing.PointF[],System.Drawing.Drawing2D.FillMode)">
+      <summary>指定した塗りつぶしモードを使用して、PointF構造体の配列で定義された閉じたカーディナルスプライン曲線の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="points">スプラインを定義するPointF構造体の配列。</param>
+      <param name="fillmode">曲線の塗りつぶし方法を決定するFillMode列挙体のメンバ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillClosedCurve(System.Drawing.Brush,System.Drawing.PointF[],System.Drawing.Drawing2D.FillMode,System.Single)">
+      <summary>指定した塗りつぶしモードと伸張を使用して、PointF構造体の配列で定義された閉じたカーディナルスプライン曲線の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="points">スプラインを定義するPointF構造体の配列。</param>
+      <param name="fillmode">曲線の塗りつぶし方法を決定するFillMode列挙体のメンバ。</param>
+      <param name="tension">曲線の伸張を指定する0.0F以上の値。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillEllipse(System.Drawing.Brush,System.Drawing.Rectangle)">
+      <summary>幅と高さの座標の組み合わせで指定された境界矩形で定義された楕円の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="rectangle">楕円を定義する境界矩形を表すRectangle構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillEllipse(System.Drawing.Brush,System.Drawing.RectangleF)">
+      <summary>幅と高さの座標の組み合わせで指定された境界矩形で定義された楕円の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="rectangle">楕円を定義する境界矩形を表すRectangleF構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillEllipse(System.Drawing.Brush,System.Int32,System.Int32,System.Int32,System.Int32)">
+      <summary>幅と高さの座標の組み合わせで指定された境界矩形で定義された楕円の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="x">楕円を定義する境界矩形の左上端のx座標。</param>
+      <param name="y">楕円を定義する境界矩形の左上端のy座標。</param>
+      <param name="width">楕円を定義する境界矩形の幅。</param>
+      <param name="height">楕円を定義する境界矩形の高さ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillEllipse(System.Drawing.Brush,System.Single,System.Single,System.Single,System.Single)">
+      <summary>幅と高さの座標の組み合わせで指定された境界矩形で定義された楕円の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="x">楕円を定義する境界矩形の左上端のx座標。</param>
+      <param name="y">楕円を定義する境界矩形の左上端のy座標。</param>
+      <param name="width">楕円を定義する境界矩形の幅。</param>
+      <param name="height">楕円を定義する境界矩形の高さ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillPie(System.Drawing.Brush,System.Drawing.Rectangle,System.Single,System.Single)">
+      <summary>Rectangle構造体と２本の放射状の直線で指定された楕円によって定義される分円部分の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="rectangle">分円部分の原型になる楕円を定義する境界矩形を表すRectangle構造体。</param>
+      <param name="startAngle">x軸から分円部分の最初の辺に向かって時計回りに度単位で示した角度。</param>
+      <param name="sweepAngle">startAngleパラメータから分円部分の２番目の辺に向かって時計回りに度単位で示した角度。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillPie(System.Drawing.Brush,System.Int32,System.Int32,System.Int32,System.Int32,System.Single,System.Single)">
+      <summary>幅と高さの座標の組み合わせ、および２本の放射状の直線で指定された楕円によって定義される分円部分の内側を塗りつぶします。</summary>
+      <param name="brush">分円の色、幅、およびスタイルを決定するBrushオブジェクト。</param>
+      <param name="x">分円の原型になる楕円を定義する境界矩形の左上端のx座標。</param>
+      <param name="y">分円の原型になる楕円を定義する境界矩形の左上端のy座標。</param>
+      <param name="width">分円の原型になる楕円を定義する境界矩形の幅。</param>
+      <param name="height">分円の原型になる楕円を定義する境界矩形の高さ。</param>
+      <param name="startAngle">x軸から分円の最初の辺に向かって時計回りに度単位で示した角度。</param>
+      <param name="sweepAngle">startAngleパラメータから分円の２番目の辺に向かって時計回りに度単位で示した角度。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillPie(System.Drawing.Brush,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single)">
+      <summary>幅と高さの座標の組み合わせ、および２本の放射状の直線で指定された楕円によって定義される分円部分の内側を塗りつぶします。</summary>
+      <param name="brush">分円の色、幅、およびスタイルを決定するBrushオブジェクト。</param>
+      <param name="x">分円の原型になる楕円を定義する境界矩形の左上端のx座標。</param>
+      <param name="y">分円の原型になる楕円を定義する境界矩形の左上端のy座標。</param>
+      <param name="width">分円の原型になる楕円を定義する境界矩形の幅。</param>
+      <param name="height">分円の原型になる楕円を定義する境界矩形の高さ。</param>
+      <param name="startAngle">x軸から分円の最初の辺に向かって時計回りに度単位で示した角度。</param>
+      <param name="sweepAngle">startAngleパラメータから分円の２番目の辺に向かって時計回りに度単位で示した角度。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillPolygon(System.Drawing.Brush,System.Drawing.Point[])">
+      <summary>Point構造体で指定されたポイントの配列で定義された多角形の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="points">塗りつぶす多角形の角数を表すPoint構造体の配列。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillPolygon(System.Drawing.Brush,System.Drawing.Point[],System.Drawing.Drawing2D.FillMode)">
+      <summary>指定した塗りつぶしモードを使用して、Point構造体で指定されたポイントの配列で定義された多角形の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="points">塗りつぶす多角形の角数を表すPoint構造体の配列。</param>
+      <param name="fillmode">塗りつぶしのスタイルを決定するFillMode列挙体のメンバ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillPolygon(System.Drawing.Brush,System.Drawing.PointF[])">
+      <summary>Point構造体で指定されたポイントの配列で定義された多角形の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="points">塗りつぶす多角形の角数を表すPointF構造体の配列。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillPolygon(System.Drawing.Brush,System.Drawing.PointF[],System.Drawing.Drawing2D.FillMode)">
+      <summary>指定した塗りつぶしモードを使用して、Point構造体で指定されたポイントの配列で定義された多角形の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="points">塗りつぶす多角形の角数を表すPoint構造体の配列。</param>
+      <param name="fillmode">塗りつぶしのスタイルを決定するFillMode列挙体のメンバ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillRectangle(System.Drawing.Brush,System.Drawing.Rectangle)">
+      <summary>Rectangle構造体で指定された矩形の内側を塗りつぶします。FillMode.Alternateで決定された塗りつぶす領域。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="rectangle">塗りつぶす矩形を表すRectangle構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillRectangle(System.Drawing.Brush,System.Drawing.RectangleF)">
+      <summary>Rectangle構造体で指定された矩形の内側を塗りつぶします。FillMode.Alternateで決定された塗りつぶす領域。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="rectangle">塗りつぶす矩形を表すRectangleF構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillRectangle(System.Drawing.Brush,System.Int32,System.Int32,System.Int32,System.Int32)">
+      <summary>幅と高さの座標の組み合わせで指定された矩形の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="x">塗りつぶす矩形の左上端のx座標。</param>
+      <param name="y">塗りつぶす矩形の左上端のy座標。</param>
+      <param name="width">塗りつぶす矩形の幅。</param>
+      <param name="height">塗りつぶす矩形の高さ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.FillRectangle(System.Drawing.Brush,System.Single,System.Single,System.Single,System.Single)">
+      <summary>幅と高さの座標の組み合わせで指定された矩形の内側を塗りつぶします。</summary>
+      <param name="brush">塗りつぶしの特性を決定するBrushオブジェクト。</param>
+      <param name="x">塗りつぶす矩形の左上端のx座標。</param>
+      <param name="y">塗りつぶす矩形の左上端のy座標。</param>
+      <param name="width">塗りつぶす矩形の幅。</param>
+      <param name="height">塗りつぶす矩形の高さ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.GetAngle(System.Drawing.PointF,System.Drawing.PointF)">
+      <summary>
+pt1 と pt2 を結ぶ線が原点と成す角度を返します。
+            </summary>
+      <param name="pt1">点 1。</param>
+      <param name="pt2">点 2。</param>
+      <returns>角度（度単位）。</returns>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.InitializeCM">
+      <summary>
+Windows と PDF の座標系が同じになるように初期 CM を設定します。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.Matrix_Transformed(System.Object,GrapeCity.PDF.Drawing.Matrix.TranformedEventArgs)">
+      <summary>
+AdvancedSoftware.PDF.Drawing.Matrix クラスの Transformed イベントのイベントハンドラ。
+            </summary>
+      <param name="sender" />
+      <param name="e">実行された変換と変換のパラメーターを含む TranformedEventArgs。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.MatrixOperation(System.Drawing.Drawing2D.Matrix,GrapeCity.PDF.Drawing.Graphics.Operation)">
+      <summary>
+op 構造体によって指定された行列演算を実行します。
+            </summary>
+      <param name="matrix" />
+      <param name="op" />
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.MultiplyTransform(System.Drawing.Drawing2D.Matrix)">
+      <summary>このGraphicsオブジェクトのワールド変換に、指定したMatrixオブジェクトをかけます。</summary>
+      <param name="matrix">ワールド変換にかける3x3のMatrixオブジェクト。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.MultiplyTransform(System.Drawing.Drawing2D.Matrix,System.Drawing.Drawing2D.MatrixOrder)">
+      <summary>このGraphicsオブジェクトのワールド変換に、指定された順序で指定されたMatrixオブジェクトをかけます。</summary>
+      <param name="matrix">ワールド変換にかける3x3のMatrixオブジェクト。</param>
+      <param name="order">乗算の順序を決定するMatrixOrder列挙体のメンバ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.OptimizeRegionPoints(System.Drawing.Region)">
+      <summary>
+PointF 配列要素の ArrayList を取得します。これは Region 値を表す最適化された点の配列です。
+            </summary>
+      <param name="region">PointF 配列に変換する Region。</param>
+      <returns>PointF[] 要素の ArrayList。</returns>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.Graphics.PageUnit">
+      <summary>このGraphicsオブジェクトのページ座標で使用する単位を取得または設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.PDFCloseStroke">
+      <summary>
+パスを閉じて試行します。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.PDFFill(System.Drawing.Drawing2D.FillMode)">
+      <summary>
+PDF のパスを塗りつぶす代替メソッド。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.PDFLine(System.Single,System.Single,System.Single,System.Single)">
+      <summary>
+Line に対応する PDF コンテンツを生成します。
+            </summary>
+      <param name="x1">x1。</param>
+      <param name="y1">y1。</param>
+      <param name="x2">x2。</param>
+      <param name="y2">y2。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.PDFPathString(System.Drawing.Drawing2D.GraphicsPath)">
+      <summary>
+指定した GraphicsPath に対応する PDF パスを作成します。
+            </summary>
+      <param name="path">GraphicsPath 型のパス。</param>
+      <returns>GP の PDF 表現。</returns>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.PDFPatternFill(System.Drawing.TextureBrush,System.Drawing.Drawing2D.GraphicsPath)">
+      <summary>
+PDF パターンを作成します。
+            </summary>
+      <param name="brush">イメージブラシ。</param>
+      <param name="path">塗りつぶすパス。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.PDFPolygon(System.Drawing.PointF[])">
+      <summary>
+Polygon に対応する PDF コンテンツを生成します。
+            </summary>
+      <param name="points">点。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.PDFRectangle(System.Single,System.Single,System.Single,System.Single)">
+      <summary>
+Rectangle に対応する PDF コンテンツを生成します。
+            </summary>
+      <param name="x">x 座標。</param>
+      <param name="y">y 座標。</param>
+      <param name="width">幅。</param>
+      <param name="height">高さ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.PDFStroke">
+      <summary>
+PDF のパスを試行するメソッド。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.PDFWidthLine(System.Single)">
+      <summary>
+PDF の線幅を設定します。
+            </summary>
+      <param name="w">幅。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.PointFactor(System.Drawing.GraphicsUnit)">
+      <summary>
+指定した GraphicsUnit に相当する点を返します。
+            </summary>
+      <param name="unit">換算する単位。</param>
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.PopState">
+      <summary>
+GraphicsStateStack から GraphicsState オブジェクトをポップします。演算子 q または Q が適用される前後に Graphics 状態を維持するために使用されます。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.PushState(GrapeCity.PDF.Drawing.GraphicState)">
+      <summary>
+GraphicsStateStack に GraphicsState オブジェクトをプッシュします。演算子 q または Q が適用される前後に Graphics 状態を維持するために使用されます。
+            </summary>
+      <param name="state">プッシュする GraphicsState オブジェクト。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.RegionPoints(System.Drawing.Region)">
+      <summary>
+PointF 配列要素の ArrayList を取得します。これは Region 値を表す点の配列です。
+            </summary>
+      <param name="region">PointF 配列に変換する Region。</param>
+      <returns>PointF[] 要素の ArrayList。</returns>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.ResetClip">
+      <summary>クリップをリセットします。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.ResetTransform">
+      <summary>このGraphicsオブジェクトのワールド変換行列を、恒等行列に戻します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.RotateTransform(System.Single)">
+      <summary>このGraphicsオブジェクトの変換行列に、指定した回転を適用します。</summary>
+      <param name="angle">度単位の回転角度。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.RotateTransform(System.Single,System.Drawing.Drawing2D.MatrixOrder)">
+      <summary>このGraphicsオブジェクトの変換行列に、指定した順序で指定した回転を適用します。</summary>
+      <param name="angle">度単位の回転角度。</param>
+      <param name="order">乗算の順序を決定するMatrixOrder列挙体のメンバ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.ScaleTransform(System.Single,System.Single)">
+      <summary>オブジェクトの変換行列の前に付加することで、このGraphicsオブジェクトの変換行列に、指定したスケール演算を適用します。</summary>
+      <param name="sx">x方向のスケール係数。</param>
+      <param name="sy">y方向のスケール係数。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.ScaleTransform(System.Single,System.Single,System.Drawing.Drawing2D.MatrixOrder)">
+      <summary>このGraphicsオブジェクトの変換行列に、指定した順序で指定したスケール演算を適用します。</summary>
+      <param name="sx">x方向のスケール係数。</param>
+      <param name="sy">y方向のスケール係数。</param>
+      <param name="order">乗算の順序を決定するMatrixOrder列挙体のメンバ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.SetClip(System.Drawing.Drawing2D.GraphicsPath)">
+      <summary>このGraphicsオブジェクトのクリップ領域を、指定したGraphicsPathオブジェクトに設定します。</summary>
+      <param name="path">新しいクリップ領域を表すGraphicsPathオブジェクト。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.SetClip(System.Drawing.Drawing2D.GraphicsPath,System.Drawing.Drawing2D.CombineMode)">
+      <summary>このGraphicsオブジェクトのクリップ領域を、現在のクリップ領域と指定されたGraphicsPathオブジェクトを組み合わせた、指定した演算結果に対して設定します。</summary>
+      <param name="path">新しいクリップ領域を表すGraphicsPathオブジェクト。</param>
+      <param name="mode">使用する演算の組み合わせを指定するCombineMode列挙体のメンバ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.SetClip(System.Drawing.Rectangle)">
+      <summary>このGraphicsオブジェクトのクリップ領域を、Rectangle構造体で指定された矩形に設定します。</summary>
+      <param name="rectangle">新しいクリップ領域を表すRectangle構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.SetClip(System.Drawing.Rectangle,System.Drawing.Drawing2D.CombineMode)">
+      <summary>このGraphicsオブジェクトのクリップ領域を、現在のクリップ領域とRectangle構造体で指定された矩形を組み合わせた、指定した演算結果に対して設定します。</summary>
+      <param name="rectangle">組み合わせるRectangle構造体。</param>
+      <param name="mode">使用する演算の組み合わせを指定するCombineMode列挙体のメンバ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.SetClip(System.Drawing.RectangleF)">
+      <summary>このGraphicsオブジェクトのクリップ領域を、RectangleFSS構造体で指定された矩形に設定します。</summary>
+      <param name="rectangle">新しいクリップ領域を表すRectangleF構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.SetClip(System.Drawing.RectangleF,System.Drawing.Drawing2D.CombineMode)">
+      <summary>このGraphicsオブジェクトのクリップ領域を、現在のクリップ領域とRectangleF構造体で指定された矩形を組み合わせた、指定した演算結果に対して設定します。</summary>
+      <param name="rectangle">組み合わせるRectangleF構造体。</param>
+      <param name="mode">使用する演算の組み合わせを指定するCombineMode列挙体のメンバ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.SetClip(System.Drawing.Region,System.Drawing.Drawing2D.CombineMode)">
+      <summary>このGraphicsオブジェクトのクリップ領域を、現在のクリップ領域と指定されたRegionオブジェクトを組み合わせた、指定した演算結果に対して設定します。</summary>
+      <param name="region">組み合わせるRegionオブジェクト。</param>
+      <param name="mode">使用する演算の組み合わせを指定するCombineMode列挙体のメンバ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.SetDashStyle(System.Drawing.Drawing2D.DashStyle,System.Single,System.Single[],System.Single)">
+      <summary>
+線の破線スタイルの設定に使用されます。
+            </summary>
+      <param name="dashStyle">破線スタイル。</param>
+      <param name="dashOffset">破線のオフセット。</param>
+      <param name="dashArray">破線の配列。</param>
+      <param name="lineWidth">線の幅。</param>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.Graphics.Transform">
+      <summary>このGraphicsオブジェクトのワールド変換を取得または設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.TranslateTransform(System.Single,System.Single)">
+      <summary>このGraphicsオブジェクトの変換行列の前に、指定した変換を付加します。</summary>
+      <param name="dx">変換のx構成要素。</param>
+      <param name="dy">変換のy構成要素。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.TranslateTransform(System.Single,System.Single,System.Drawing.Drawing2D.MatrixOrder)">
+      <summary>このGraphicsオブジェクトの変換行列に、指定した順序で指定した変換を適用します。</summary>
+      <param name="dx">変換のx構成要素。</param>
+      <param name="dy">変換のy構成要素。</param>
+      <param name="order">乗算の順序を決定するMatrixOrder列挙体のメンバ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.UpdateGraphicState(System.Drawing.Brush)">
+      <summary>
+指定した Brush に従ってグラフィック状態を更新し、Brush のプロパティに従って PDF コンテンツを出力します。
+            </summary>
+      <param name="brush">SolidBrush の場合にのみ更新します。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.UpdateGraphicState(System.Drawing.Pen)">
+      <summary>
+指定した Pen に従ってグラフィック状態を更新し、Pen のプロパティに従って PDF コンテンツを出力します。
+            </summary>
+      <param name="pen">ペン。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.UpdateTextState(System.Drawing.Font,System.Drawing.Brush)">
+      <summary>
+Font と Brush に従ってグラフィック状態を更新します。
+            </summary>
+      <param name="font" />
+      <param name="brush" />
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Graphics.WriteGraphicState(GrapeCity.PDF.Drawing.GraphicState)">
+      <summary>
+ForeColor、FillColor、LineWidth、MilterLimit などの PDF 状態要素を書き込みます。
+            </summary>
+      <param name="state">ストリームに書き込む状態。</param>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.Graphics.Operation">
+      <summary>
+このクラスのオブジェクトは Arraylist _operationList に格納されます。
+変換およびクリッピング操作とそのパラメーターを指定します。
+            </summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.GraphicState">
+      <summary>
+このクラスには、PDF ドキュメントの現在のグラフィック状態（ForeColor、PaintColor、LineWidth など）が格納されます。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.GraphicState.#ctor">
+      <summary>
+デフォルトコンストラクター。
+            </summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.GraphicStateStack">
+      <summary>
+Graphics 状態を保持するスタックの実装。
+            </summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.Matrix">
+      <summary>Matrixクラスは、System.Drawing.Drawing2D.Matrixに対してラッパを提供します。これにより、Matrix変換の実行時は常にイベントが発生します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.Matrix" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.#ctor(System.Drawing.Drawing2D.Matrix)">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.Matrix" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+      <param name="matrix">値を含む GDI+ <see cref="T:System.Drawing.Drawing2D.Matrix" />。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.#ctor(System.Single,System.Single,System.Single,System.Single,System.Single,System.Single)">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.Matrix" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+      <param name="m11">新しい Matrix の 1 行 1 列目の値。</param>
+      <param name="m12">新しい Matrix の 1 行 2 列目の値。</param>
+      <param name="m21">新しい Matrix の 2 行 1 列目の値。</param>
+      <param name="m22">新しい Matrix の 2 行 2 列目の値。</param>
+      <param name="dx">新しい Matrix の 3 行 1 列目の値。</param>
+      <param name="dy">新しい Matrix の 3 行 2 列目の値。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.Clone">
+      <summary>現在のインスタンスをコピーして新しいオブジェクトを作成します。</summary>
+      <returns>現在のインスタンスをコピーした新しいオブジェクト。</returns>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.Dispose">
+      <summary>アンマネージリソースの解除、解放、またはリセットに関連付けられているアプリケーション定義のタスクを実行します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.Matrix.Elements">
+      <summary>このMatrixの要素を表す浮動小数点値の配列を取得します。</summary>
+      <value>このMatrixの要素を表す浮動小数点値の配列。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.Finalize">
+      <summary>このデストラクタは、Disposeメソッドが呼び出されていない場合のみ実行されます。これにより、基底クラスがファイナライズする機会が与えられます。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.Matrix.IsIdentity">
+      <summary>このインスタンスが恒等行列かどうかを示す値を取得します。</summary>
+      <value>
+このインスタンスが恒等行列の場合は<c>true</c>、そうでない場合は<c>false</c>。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.Matrix.IsInvertible">
+      <summary>このインスタンスが反転可能かどうかを示す値を取得します。</summary>
+      <value>
+このインスタンスが反転可能の場合は<c>true</c>、そうでない場合は<c>false</c>。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.Multiply(GrapeCity.PDF.Drawing.Matrix)">
+      <summary>現在の行列を指定した行列で乗算します。</summary>
+      <param name="matrix">現在のインスタンスで乗算するソースのMatrix構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.Multiply(GrapeCity.PDF.Drawing.Matrix,System.Drawing.Drawing2D.MatrixOrder)">
+      <summary>行列変換演算で特定の順序を使用して、現在の行列を指定した行列で乗算します。</summary>
+      <param name="matrix">現在のインスタンスで乗算するソースのMatrix構造体。</param>
+      <param name="order">行列変換演算での順序を指定します。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.Multiply(System.Drawing.Drawing2D.Matrix)">
+      <summary>現在の行列を指定した行列で乗算します。</summary>
+      <param name="matrix">現在のインスタンスで乗算するソースのMatrix構造体。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.Multiply(System.Drawing.Drawing2D.Matrix,System.Drawing.Drawing2D.MatrixOrder)">
+      <summary>行列変換演算で特定の順序を使用して、現在の行列を指定した行列で乗算します。</summary>
+      <param name="matrix">現在のインスタンスで乗算するソースのMatrix構造体。</param>
+      <param name="order">行列変換演算での順序を指定します。</param>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.Matrix.OffsetX">
+      <summary>このMatrixのx変換値（dx値、または３行目の１列目の要素）を取得します。</summary>
+      <value>このMatrixのx変換値。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.Matrix.OffsetY">
+      <summary>このMatrixのy変換値（dy値、または３行目の２列目の要素）を取得します。</summary>
+      <value>このMatrixのy変換値。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.PageUnitScale(System.Single,System.Single)">
+      <summary>
+前にスケールベクタを付加することで、指定したスケールベクタをこの Matrix に適用します。 
+            </summary>
+      <param name="scaleX">この Matrix を x 軸方向にスケールする値。</param>
+      <param name="scaleY">この Matrix を y 軸方向にスケールする値。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.Reset">
+      <summary>恒等行列の要素を持つように、このMatrixを戻します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.Rotate(System.Single)">
+      <summary>このMatrixの前に処理を付加し、元のMatrixから指定した角度だけ時計回りに回転します。</summary>
+      <param name="angle">度単位の回転角度。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.Rotate(System.Single,System.Drawing.Drawing2D.MatrixOrder)">
+      <summary>このMatrixに対して、角度パラメータで指定した量だけ、元のMatrixから（０のxおよびy座標）時計回りの回転を適用します。</summary>
+      <param name="angle">度単位の回転角度（範囲）。</param>
+      <param name="order">このMatrixに回転を適用する順序（前または後に付加）を指定するMatrixOrder。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.Scale(System.Single,System.Single)">
+      <summary>前にスケールベクタを付加することで、指定したスケールベクタをこのMatrixに適用します。</summary>
+      <param name="scaleX">このMatrixをx軸方向にスケールする値。</param>
+      <param name="scaleY">このMatrixをy軸方向にスケールする値。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.Scale(System.Single,System.Single,System.Drawing.Drawing2D.MatrixOrder)">
+      <summary>指定した順序で、指定したスケールベクタ（scaleXおよびscaleY）をこのMatrixに適用します。</summary>
+      <param name="scaleX">このMatrixをx軸方向にスケールする値。</param>
+      <param name="scaleY">このMatrixをy軸方向にスケールする値。</param>
+      <param name="order">このMatrixにスケールベクタを適用する順序（前または後に付加）を指定するMatrixOrder。</param>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.Matrix.TransformMatrix">
+      <summary>変換行列を取得します。</summary>
+      <value>変換行列。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.Translate(System.Single,System.Single)">
+      <summary>前に変換ベクタを付加することで、指定した変換ベクタ（offsetXおよびoffsetY）をこのMatrixに適用します。</summary>
+      <param name="offsetX">このMatrixを変換するx値。</param>
+      <param name="offsetY">このMatrixを変換するy値。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.Translate(System.Single,System.Single,System.Drawing.Drawing2D.MatrixOrder)">
+      <summary>指定した順序で、指定した変換ベクタをこのMatrixに適用します。</summary>
+      <param name="offsetX">このMatrixを変換するx値。</param>
+      <param name="offsetY">このMatrixを変換するy値。</param>
+      <param name="order">このMatrixに変換を適用する順序（前または後に付加）を指定するMatrixOrder。</param>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.Matrix.TranformedEventArgs" />
+    <member name="M:GrapeCity.PDF.Drawing.Matrix.TranformedEventArgs.#ctor(System.String,System.Object[],System.Drawing.Drawing2D.MatrixOrder)">
+      <summary>
+        <see cref="T:TranformedEventArgs" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+      <param name="tranform">変換。</param>
+      <param name="parameters">パラメーター。</param>
+      <param name="order">順序。</param>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.Matrix.TranformedEventArgs.Order">
+      <summary>順序を取得します。</summary>
+      <value>順序。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.Matrix.TranformedEventArgs.Parameters">
+      <summary>パラメータを取得します。</summary>
+      <value>パラメータ。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Drawing.Matrix.TranformedEventArgs.TransformType">
+      <summary>変換のタイプを取得します。</summary>
+      <value>変換のタイプ。</value>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.TextState">
+      <summary>
+このクラスには、Text 状態に固有の設定が格納されます。
+            </summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Font.AdobeCmap" />
+    <member name="M:GrapeCity.PDF.Font.AdobeCmap.CheckOrderingType(System.UInt32,System.Boolean)">
+      <summary>
+順序のタイプをチェックします。
+            </summary>
+      <param name="c">The c.</param>
+      <param name="chkCJK">
+        <c>true</c> に設定した場合、CJK をチェックします。</param>
+      <returns />
+    </member>
+    <member name="P:GrapeCity.PDF.Font.AdobeCmap.CNS1">
+      <summary>CNS1を取得します。</summary>
+      <value>CN s1。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Font.AdobeCmap.GB1">
+      <summary>GB1を取得します。</summary>
+      <value>G b1。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Font.AdobeCmap.GetCode(System.UInt16,GrapeCity.PDF.Font.AdobeCmap.OrderingType)">
+      <summary>コードを取得します。</summary>
+      <param name="c">文字。</param>
+      <param name="type">タイプ。</param>
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Font.AdobeCmap.GetFontName(GrapeCity.PDF.Font.AdobeCmap.OrderingType)">
+      <summary>フォントの名前を取得します。</summary>
+      <param name="type">タイプ。</param>
+      <returns />
+    </member>
+    <member name="P:GrapeCity.PDF.Font.AdobeCmap.Japan1">
+      <summary>Japan1を取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Font.AdobeCmap.Korea1">
+      <summary>Korea1を取得します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Font.AdobeCmap.MakeCMap(System.String,System.String)">
+      <summary>CMapを作成します。</summary>
+      <param name="flnm">FLNM。</param>
+      <param name="outFlnm">outFLNM。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Font.AdobeCmap.TestCode(System.Char)">
+      <summary>コードをテストします。</summary>
+      <param name="c">文字。</param>
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Font.AdobeCmap.TestCodePage(System.Int32)">
+      <summary>コードページをテストします。</summary>
+      <param name="codePage">コードページ。</param>
+      <returns />
+    </member>
+    <member name="T:GrapeCity.PDF.Font.AdobeCmap.AdobeCmapBase" />
+    <member name="M:GrapeCity.PDF.Font.AdobeCmap.AdobeCmapBase.GetCode(System.UInt32)">
+      <summary>
+コードを取得します。
+            </summary>
+      <param name="c">The c.</param>
+      <returns />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.AdobeCmapBase.m_Address">
+      <summary>
+        <b>ushort[]</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.AdobeCmapBase.m_MapData">
+      <summary>
+        <b>String</b>値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Font.AdobeCmap.OrderingType" />
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Arabic">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Arabic_Urdu">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Armenian">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Ascii">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Bengali">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.CNS1">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Devanagari">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Ethiopic">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.GB1">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Georgian">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Gujarati">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Gurmukhi">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Hebrew">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Japan1">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Kannada">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Khmer">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Korea1">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Lao">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Malayalam">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Mask_Charset">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Mask_CJK">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Mask_Substitute">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Mongolian">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Myanmar">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Oriya">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Sinhala">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Tamil">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Telugu">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Thai">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.Tibetan">
+      <summary />
+    </member>
+    <member name="F:GrapeCity.PDF.Font.AdobeCmap.OrderingType.WinAnsi">
+      <summary />
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.BinaryStreamObject" />
+    <member name="M:GrapeCity.PDF.Objects.BinaryStreamObject.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.BinaryStreamObject" /> クラスを表します。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.BinaryStreamObject.#ctor(System.Byte[])">
+      <summary>
+        <see cref="T:BinaryStreamObject" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+      <param name="bytes">バイト。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.BinaryStreamObject.Commit">
+      <summary>このインスタンスをコミットします。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.ContentObject" />
+    <member name="M:GrapeCity.PDF.Objects.ContentObject.Dispose">
+      <summary>このインスタンスを解放します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ContentObject.ToString">
+      <summary>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />を返します。</summary>
+      <returns>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />。</returns>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.FontObject" />
+    <member name="P:GrapeCity.PDF.Objects.FontObject.BaseLine">
+      <summary>基線を取得します。</summary>
+      <value>基線。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.Commit">
+      <summary>このインスタンスをコミットします。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.CurrebtOrdering">
+      <summary>現在の<see cref="T:GrapeCity.Font.AdobeCmap.OrderingType" />を示します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.FontObject.Descent">
+      <summary>ディセントを取得します。</summary>
+      <value>ディセント。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.Dispose">
+      <summary>アンマネージリソースの解除、解放、またはリセットに関連付けられているアプリケーション定義のタスクを実行します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.FontObject.Embed">
+      <summary>この<see cref="T:GrapeCity.PDF.Objects.FontObject" />が埋め込まれているかどうかを示す値を取得します。</summary>
+      <value>
+埋め込まれている場合は<c>true</c>、そうでない場合は<c>false</c>。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.FontObject.FontName">
+      <summary>フォントの名前を取得します。</summary>
+      <value>フォントの名前。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.GetGlyphIndex(System.UInt32,System.Int32@)">
+      <summary>
+グリフのインデックスを取得します。
+            </summary>
+      <param name="c">The c.</param>
+      <param name="gidx">グリフのインデックス。</param>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.FontObject.IsStandardFont">
+      <summary>このインスタンスが標準フォントかどうかを示す値を取得します。</summary>
+      <value>
+このインスタンスが標準フォントの場合は<c>true</c>、そうでない場合は<c>false</c>。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.LoadFontData(System.Boolean)">
+      <summary>フォントデータをロードします。</summary>
+      <param name="embed">
+        <c>true</c>に設定した場合は[embed]。</param>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.m_BaseLine">
+      <summary>
+        <b>int</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.m_CIDFontType2">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.FontObject.CIDFontType2Object" />の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.m_Descent">
+      <summary>
+        <b>int</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.m_Embed">
+      <summary>
+        <b>bool</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.m_FontName">
+      <summary>
+        <b>string</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.m_Name">
+      <summary>
+        <b>string</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.m_StandardFont">
+      <summary>
+        <b>bool</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.m_ToUnicode">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.FontObject.ToUnicodeObject" />の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.m_UseChars">
+      <summary>
+        <see cref="T:System.Collections.Hashtable" />の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.m_UseFonts">
+      <summary>
+        <see cref="T:System.Collections.Hashtable" />の値を示します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.FontObject.Name">
+      <summary>名前を取得します。</summary>
+      <value>名前。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.SetFontData">
+      <summary>フォントデータを設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.ToString">
+      <summary>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />を返します。</summary>
+      <returns>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />。</returns>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.FontObject.CIDFontType2Object">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.FontObject.CIDFontType2Object" />クラスを表します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.CIDFontType2Object.Commit(System.UInt32[],System.Int32[],GrapeCity.PDF.Font.AdobeCmap.OrderingType)">
+      <summary>
+指定した使用文字をコミットします。
+            </summary>
+      <param name="useChars">使用文字。</param>
+      <param name="glyphIdxs">グリフのインデックス。</param>
+      <param name="type">タイプ。</param>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.FontObject.CIDFontType2Object.FontDescriptor">
+      <summary>フォントの記述子を取得します。</summary>
+      <value>フォントの記述子。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.CIDFontType2Object.GetGlyphIndex(System.UInt32,System.Int32@)">
+      <summary>
+グリフのインデックスを取得します。
+            </summary>
+      <param name="c">The c.</param>
+      <param name="gidx">グリフのインデックス。</param>
+      <returns />
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.CIDFontType2Object.m_FontDescriptor">
+      <summary>
+        <b>FontDescriptorObject</b>の値を示します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.CIDFontType2Object.SetOrdering(System.String)">
+      <summary>順序を設定します。</summary>
+      <param name="ordering">順序。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.CIDFontType2Object.ToString">
+      <summary>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />を返します。</summary>
+      <returns>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />。</returns>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.FontObject.FontDescriptorObject">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.FontObject.FontDescriptorObject" />クラスを表します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.FontDescriptorObject.Commit(System.UInt32[],System.Int32[])">
+      <summary>
+指定した使用文字をコミットします。
+            </summary>
+      <param name="useChars">使用文字。</param>
+      <param name="glyphIdxs">グリフのインデックス。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.FontDescriptorObject.GetGlyphIndex(System.UInt32,System.Boolean,System.Int32@)">
+      <summary>
+グリフのインデックスを取得します。
+            </summary>
+      <param name="c">The c.</param>
+      <param name="chkEudc">
+        <c>true</c> に設定した場合、外字をチェックします。</param>
+      <param name="gidx">グリフのインデックス。</param>
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.FontDescriptorObject.GetGlyphIndex(System.UInt32,System.Int32@)">
+      <summary>
+グリフのインデックスを取得します。
+            </summary>
+      <param name="c">The c.</param>
+      <param name="gidx">グリフのインデックス。</param>
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.FontDescriptorObject.ToString">
+      <summary>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />を返します。</summary>
+      <returns>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />。</returns>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.FontObject.FontEmbedDescriptorObject">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.FontObject.FontEmbedDescriptorObject" />クラスを表します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.FontEmbedDescriptorObject.Commit(System.UInt32[],System.Int32[])">
+      <summary>
+指定した使用文字をコミットします。
+            </summary>
+      <param name="useChars">使用文字。</param>
+      <param name="glyphIdxs">グリフのインデックス。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.FontEmbedDescriptorObject.GetGlyphIndex(System.UInt32,System.Int32@)">
+      <summary>
+グリフのインデックスを取得します。
+            </summary>
+      <param name="c">The c.</param>
+      <param name="gidx">グリフのインデックス。</param>
+      <returns />
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.FontEmbedDescriptorObject.m_DontOptimize">
+      <summary>
+        <b>bool</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.FontEmbedDescriptorObject.m_FontFile">
+      <summary>
+        <b>FontFileObject</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.FontEmbedDescriptorObject.m_UseChars">
+      <summary>
+        <b>Hashtable</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.FontObject.FontFileObject">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.FontObject.FontFileObject" />クラスを表します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.FontFileObject.Commit(System.UInt32[],System.Int32[])">
+      <summary>
+指定した使用文字をコミットします。
+            </summary>
+      <param name="useChars">使用文字。</param>
+      <param name="glyphIdxs">グリフのインデックス。</param>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.FontFileObject.m_DontOptimize">
+      <summary>
+        <b>bool</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.FontFileObject.m_glyphIdxs">
+      <summary>
+        <b>int[]</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.FontFileObject.m_useChars">
+      <summary>
+        <b>char[]</b>値を示します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.FontFileObject.ToString">
+      <summary>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />を返します。</summary>
+      <returns>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />。</returns>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.FontObject.ToUnicodeObject">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.FontObject.ToUnicodeObject" />クラスを表します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.ToUnicodeObject.Commit(System.UInt32[],System.Int32[])">
+      <summary>
+指定した使用文字をコミットします。
+            </summary>
+      <param name="useChars">使用文字。</param>
+      <param name="glyphIdxs">グリフのインデックス。</param>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.ToUnicodeObject.m_FontName">
+      <summary>
+        <b>string</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.ToUnicodeObject.m_glyphIdxs">
+      <summary>
+        <b>int[]</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.FontObject.ToUnicodeObject.m_useChars">
+      <summary>
+        <b>char[]</b>値を示します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.FontObject.ToUnicodeObject.ToString">
+      <summary>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />を返します。</summary>
+      <returns>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />。</returns>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.ImageObject" />
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.#ctor(System.Drawing.Image,GrapeCity.PDF.Objects.PDFObjectCollection)">
+      <summary>
+ImageObject を初期化します。
+            </summary>
+      <param name="image">使用するイメージ。</param>
+      <param name="objs">ページに含まれる PDF オブジェクトのコレクション。</param>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.ImageObject.BaseImage">
+      <summary>基本イメージ</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.ImageObject.BPC">
+      <summary>ビット／コンポーネント</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.ImageObject.ColorSpace">
+      <summary>イメージのカラースペース</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.ImageObject.EmbedFormat">
+      <summary>イメージの埋め込み形式。元のイメージのタイプと異なる場合があります。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.Equals(System.Object)">
+      <summary>指定した<see cref="T:System.Object" />が現在の<see cref="T:System.Object" nolink="true" />と等しいかどうかを判定します。</summary>
+      <param name="obj">現在の<see cref="T:System.Object" nolink="true" />と比較する<see cref="T:System.Object" />。</param>
+      <returns>指定した<see cref="T:System.Object" />が現在の<see cref="T:System.Object" nolink="true" />と等しい場合はtrue、そうでない場合はfalse。</returns>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.GetEncoderInfo(System.String)">
+      <summary>
+イメージタイプに基づいて ImageEncoder 情報を取得します。
+            </summary>
+      <param name="mimeType">イメージの MIME タイプ。</param>
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.GetFormat(System.Drawing.Image)">
+      <summary>BMPおよびGIF以外が使用されているImageのImageFormatを返します。イメージは、デフォルトではすべてJPEG形式で埋め込まれます。</summary>
+      <param name="image">使用されるイメージ</param>
+      <returns>イメージのタイプ</returns>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.GetHashCode">
+      <summary>特定の型のハッシュ関数として機能します。<see cref="M:System.Object.GetHashCode" />は、ハッシュアルゴリズムや、ハッシュテーブルのようなデータ構造での使用に適しています。</summary>
+      <returns>現在の<see cref="T:System.Object" />のハッシュコード。</returns>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.ImageObject.Height">
+      <summary>元のイメージの高さ</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.ImageObject.Name">
+      <summary>ImageObjectの名前</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.ResaveImageMemory(System.Drawing.Image,System.IO.Stream,GrapeCity.PDF.Objects.ImageObject.ImageType)">
+      <summary>指定した形式でイメージオブジェクトをメモリに保存します。</summary>
+      <param name="image">保存するイメージ</param>
+      <param name="ostr">出力ストリーム</param>
+      <param name="format">保存する形式</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.skip(System.IO.Stream,System.Int32)">
+      <summary>
+メモリストリームから特定のバイトをスキップします。
+このメソッドは Image Decoder クラスによって使用されます。
+            </summary>
+      <param name="istr">入力ストリーム。</param>
+      <param name="size">スキップするバイト数。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.UpdateImageData(System.IO.Stream)">
+      <summary />
+      <param name="istr" />
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.ImageObject.Width">
+      <summary>元のイメージの幅</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.ImageObject.BMPHelper">
+      <summary>
+BMP イメージタイプをデコードします。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.BMPHelper.GetColorData(System.IO.Stream,System.Int32,System.Int32)">
+      <summary>
+イメージの RGB 色成分を取得します。イメージは 24 ビットのビットマップです。
+ファイル内のビットマップデータ（赤 8 ビット、緑 8 ビット、青 8 ビット）は逆向きに格納されています（最初のピクセルデータがファイルの最後に位置します）。このメソッドは、PDF に格納する前にデータを反転させます。
+            </summary>
+      <param name="istr" />
+      <param name="w" />
+      <param name="h" />
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.BMPHelper.LoadImageParameters(System.IO.Stream)">
+      <summary>
+BMP イメージのイメージパラメーターをロードします。
+すべての BMP イメージは、PDF に埋め込まれる前に Format24bppRgb に変換されます。
+            </summary>
+      <param name="istr" />
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.BMPHelper.ReadUSInt(System.IO.Stream)">
+      <summary>
+入力ストリームから符号なし整数を読み取ります。
+            </summary>
+      <param name="istr" />
+      <returns />
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.ImageObject.GifHelper">
+      <summary>
+GIF イメージタイプのデコーダークラス。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.GifHelper.DecodeGifData(System.IO.Stream)">
+      <summary>
+入力 GIF ストリームを解析して、m_out に割り当てられる実際の GIF データを生成します。
+            </summary>
+      <param name="istr" />
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.GifHelper.newBpc(System.Int32)">
+      <summary>
+許可される BPC 値（1、2、4、8）を設定します。
+            </summary>
+      <param name="bpc" />
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.GifHelper.ReadBlock(System.IO.Stream)">
+      <summary>
+一度に 1 ブロックの GIF データを読み取ります。
+ストリームから読み取られた最初のバイトはブロックサイズを示します。
+            </summary>
+      <param name="istr" />
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.GifHelper.ReadColorTable(System.IO.Stream,System.Int32)">
+      <summary>
+入力ストリームからカラーテーブルを読み取ります。
+            </summary>
+      <param name="istr">入力ストリーム。</param>
+      <param name="bpc">色成分あたりのビット数。</param>
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.GifHelper.ReadGraphicControlExt(System.IO.Stream)">
+      <summary>
+グラフィックコントロールの範囲を読み取ります。使用されません（単にスキップされます）。
+            </summary>
+      <param name="istr" />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.GifHelper.ReadHeader(System.IO.Stream)">
+      <summary>
+GIF ファイルヘッダ情報を読み取ります。
+            </summary>
+      <param name="istr" />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.GifHelper.ReadLSD(System.IO.Stream)">
+      <summary>
+論理ファイル記述子を読み取ります。
+            </summary>
+      <param name="istr" />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.GifHelper.SetPixel(System.Int32,System.Int32,System.Int32,System.Int32)">
+      <summary>
+出力 GIF データ（m_out）にピクセル値を設定します。
+            </summary>
+      <param name="m_line_stride" />
+      <param name="x" />
+      <param name="y" />
+      <param name="v" />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.GifHelper.Skip(System.IO.Stream)">
+      <summary>
+すべてのブロックをスキップします。
+            </summary>
+      <param name="istr" />
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.ImageObject.IImageHelper" />
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.IImageHelper.LoadImageParameters(System.IO.Stream)">
+      <summary>イメージのパラメータをロードします。</summary>
+      <param name="istr">イメージのストリーム。</param>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.ImageObject.ImageParameters" />
+    <member name="F:GrapeCity.PDF.Objects.ImageObject.ImageParameters.bpc">
+      <summary>
+        <b>int</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ImageObject.ImageParameters.colorspace">
+      <summary>
+        <b>byte[]</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ImageObject.ImageParameters.data">
+      <summary>
+        <b>byte[]</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ImageObject.ImageParameters.height">
+      <summary>
+        <b>float</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ImageObject.ImageParameters.streamLength">
+      <summary>
+        <b>int</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ImageObject.ImageParameters.TransparentIndex">
+      <summary>
+        <b>int</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ImageObject.ImageParameters.type">
+      <summary>
+        <b>ImageObject.ImageType</b>の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ImageObject.ImageParameters.width">
+      <summary>
+        <b>float</b>値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.ImageObject.ImageType" />
+    <member name="F:GrapeCity.PDF.Objects.ImageObject.ImageType.BMP">
+      <summary>BMPタイプのイメージ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ImageObject.ImageType.GIF">
+      <summary>GIFタイプのイメージ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ImageObject.ImageType.JPEG">
+      <summary>JPEGタイプのイメージ。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.ImageObject.JpegHelper" />
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.JpegHelper.getShort(System.IO.Stream)">
+      <summary>
+ストリームから short 値を読み取ります。
+            </summary>
+      <param name="istr" />
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.JpegHelper.LoadImageParameters(System.IO.Stream)">
+      <summary>
+幅、高さ、色空間などのイメージパラメーターを取得します。
+            </summary>
+      <param name="istr">入力イメージストリーム。</param>
+      <returns>イメージの詳細を含む ImageParameters 構造体。</returns>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.InfoObject">
+      <summary>一部のオブジェクトの情報を取得するためのクラスを表します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.InfoObject.Author">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Document" />の作者を取得または設定します。</summary>
+      <value>
+        <see cref="T:GrapeCity.PDF.Document" />の作者を示す<see cref="T:System.String" />値。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.InfoObject.CreationDate">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Document" />の作成日時を取得または設定します。</summary>
+      <value>
+        <see cref="T:GrapeCity.PDF.Document" />の作成日時を示す<see cref="T:System.DateTime" /> 値。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.InfoObject.Creator">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Document" />の作成者を取得または設定します。</summary>
+      <value>
+        <see cref="T:GrapeCity.PDF.Document" />の作成者を示す<see cref="T:System.String" />値。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.InfoObject.Producer">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Document" />のPDF変換を取得または設定します。</summary>
+      <value>
+        <see cref="T:GrapeCity.PDF.Document" />のPDF変換を示す<see cref="T:System.String" />値。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.InfoObject.Subject">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Document" />のサブタイトルを取得または設定します。</summary>
+      <value>
+        <see cref="T:GrapeCity.PDF.Document" />のサブタイトルを示す<see cref="T:System.String" />値。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.InfoObject.Title">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Document" />のタイトルを取得または設定します。</summary>
+      <value>
+        <see cref="T:GrapeCity.PDF.Document" />のタイトルを示す<see cref="T:System.String" />値。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.InfoObject.ToString">
+      <summary>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />を返します。</summary>
+      <returns>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />。</returns>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.PageObject">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.PageObject" />クラスを表します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PageObject.Dispose">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.PageObject" /> によって使用されているすべてのリソースを解放します。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PageObject.GetGraphics">
+      <summary>画像を取得します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.PageObject.PaperSize">
+      <summary>用紙のサイズを取得または設定します。</summary>
+      <value>用紙のサイズ。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PageObject.ToString">
+      <summary>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />を返します。</summary>
+      <returns>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />。</returns>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.PagesObject">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.PagesObject" />クラスを表します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.PagesObject.Count">
+      <summary>要素の数を取得します。</summary>
+      <value>要素の数。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PagesObject.CreatePage">
+      <summary>ページを作成します。</summary>
+      <returns>
+作成されたページを示す <see cref="T:GrapeCity.PDF.Objects.PageObject" />。
+            </returns>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.PagesObject.Item(System.Int32)">
+      <summary>指定したインデックスを持つ<see cref="T:PageObject" />を取得します。</summary>
+      <value>指定したインデックスを持つ <see cref="T:GrapeCity.PDF.Objects.PageObject" />。
+            </value>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.PagesObject.PaperSize">
+      <summary>用紙のサイズを取得または設定します。</summary>
+      <value>用紙のサイズ。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PagesObject.ToString">
+      <summary>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />を返します。</summary>
+      <returns>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />。</returns>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.PatternObject" />
+    <member name="M:GrapeCity.PDF.Objects.PatternObject.#ctor">
+      <summary>デフォルトコンストラクター。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PatternObject.#ctor(System.Drawing.TextureBrush,GrapeCity.PDF.Objects.ImageObject)">
+      <summary>TextureBrush とブラシの imageObject を使用して PatternObject を作成します。
+            </summary>
+      <param name="brush" />
+      <param name="brushImage" />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PatternObject.Equals(System.Object)">
+      <summary>指定した<see cref="T:System.Object" />が現在の<see cref="T:System.Object" nolink="true" />と等しいかどうかを判定します。</summary>
+      <param name="obj">現在の<see cref="T:System.Object" nolink="true" />と比較する<see cref="T:System.Object" />。</param>
+      <returns>指定した<see cref="T:System.Object" />が現在の<see cref="T:System.Object" nolink="true" />と等しい場合はtrue、そうでない場合はfalse。</returns>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PatternObject.GetHashCode">
+      <summary>特定の型のハッシュ関数として機能します。<see cref="M:System.Object.GetHashCode" />は、ハッシュアルゴリズムや、ハッシュテーブルのようなデータ構造での使用に適しています。</summary>
+      <returns>現在の<see cref="T:System.Object" />のハッシュコード。</returns>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.PatternObject.Name">
+      <summary>名前を取得または設定します。</summary>
+      <value>名前。</value>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.PDFObject" />
+    <member name="M:GrapeCity.PDF.Objects.PDFObject.Dispose">
+      <summary>アンマネージリソースの解除、解放、またはリセットに関連付けられているアプリケーション定義のタスクを実行します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PDFObject.ToString">
+      <summary>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />を返します。</summary>
+      <returns>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />。</returns>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.PDFObject.Value">
+      <summary>値を取得または設定します。</summary>
+      <value>値。</value>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.PDFObject.ArrayObject" />
+    <member name="M:GrapeCity.PDF.Objects.PDFObject.ArrayObject.#ctor">
+      <summary>
+        <see cref="T:ArrayObject" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PDFObject.ArrayObject.#ctor(System.Object[])">
+      <summary>
+        <see cref="T:ArrayObject" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+      <param name="vals">値。</param>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.PDFObject.ArrayObject.m_Values">
+      <summary>Valuesプロパティの<see cref="T:System.Collections.ArrayList" />オブジェクトを示します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.PDFObject.ArrayObject.Values">
+      <summary>値を取得します。</summary>
+      <value>値。</value>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.PDFObject.DictionaryObject" />
+    <member name="M:GrapeCity.PDF.Objects.PDFObject.DictionaryObject.#ctor">
+      <summary>
+        <see cref="T:DictionaryObject" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PDFObject.DictionaryObject.Clear">
+      <summary>このインスタンスをクリアします。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PDFObject.DictionaryObject.ContainsKey(System.String)">
+      <summary>指定したKeyにキーが含まれるかどうかを判定します。</summary>
+      <param name="key">キー。</param>
+      <returns>
+指定したKeyにキーが含まれる場合は<c>true</c>、そうでない場合は<c>false</c>。</returns>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.PDFObject.DictionaryObject.Item(System.String)">
+      <summary>指定したキーを持つ<see cref="T:Object" />を取得または設定します。</summary>
+      <value />
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.PDFObject.DictionaryObject.Keys">
+      <summary>Keysのプロパティを取得します。</summary>
+      <value>Keysのプロパティを示す<see cref="T:System.Collections.ICollection" />の値。</value>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.PDFObject.DictionaryObject.m_String">
+      <summary>
+        <b>string</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.PDFObject.DictionaryObject.m_Values">
+      <summary>
+        <see cref="T:System.Collections.Hashtable" />オブジェクトを示します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PDFObject.DictionaryObject.Remove(System.String)">
+      <summary>指定したキーを削除します。</summary>
+      <param name="key">キー。</param>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.PDFObject.ReferenceObject" />
+    <member name="M:GrapeCity.PDF.Objects.PDFObject.ReferenceObject.#ctor">
+      <summary>
+        <see cref="T:ReferenceObject" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PDFObject.ReferenceObject.#ctor(GrapeCity.PDF.Objects.PDFObject)">
+      <summary>
+        <see cref="T:ReferenceObject" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+      <param name="obj">オブジェクト。</param>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.PDFObject.ReferenceObject.m_Object">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.PDFObject" />オブジェクトを示します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.PDFObject.ReferenceObject.Object">
+      <summary>オブジェクトを取得します。</summary>
+      <value>オブジェクト。</value>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.PDFObject.StringObject" />
+    <member name="M:GrapeCity.PDF.Objects.PDFObject.StringObject.#ctor">
+      <summary>
+        <see cref="T:StringObject" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PDFObject.StringObject.#ctor(System.String)">
+      <summary>
+        <see cref="T:StringObject" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+      <param name="str">文字列。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PDFObject.StringObject.#ctor(System.String,System.Text.Encoding)">
+      <summary>
+        <see cref="T:StringObject" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+      <param name="str">文字列。</param>
+      <param name="enc">エンコーディング。</param>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.PDFObject.StringObject.Encoding">
+      <summary>
+        <see cref="F:GrapeCity.PDF.Objects.PDFObject.StringObject.Encoding" /> の値を示します。
+            </summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.PDFObject.StringObject.m_Value">
+      <summary>Valueプロパティの<b>string</b>値を示します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.PDFObject.StringObject.Value">
+      <summary>値を取得または設定します。</summary>
+      <value>値。</value>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.PDFObjectCollection" />
+    <member name="M:GrapeCity.PDF.Objects.PDFObjectCollection.Add(GrapeCity.PDF.Objects.PDFObject)">
+      <summary>指定したオブジェクトを追加します。</summary>
+      <param name="obj">オブジェクト。</param>
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PDFObjectCollection.FindObject(System.Type)">
+      <summary>オブジェクトを検索します。</summary>
+      <param name="type">タイプ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PDFObjectCollection.FindObjects(System.Type)">
+      <summary>オブジェクトを検索します。</summary>
+      <param name="type">タイプ。</param>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.PDFObjectCollection.Item(System.Int32)">
+      <summary>指定したインデックスを持つ<see cref="T:PDFObject" />を取得します。</summary>
+      <value />
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PDFObjectCollection.Numbering">
+      <summary>このインスタンスに番号を付けます。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.PDFObjectCollection.Remove(GrapeCity.PDF.Objects.PDFObject)">
+      <summary>指定したオブジェクトを追加します。</summary>
+      <param name="obj">The obj.</param>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.PDFObjectCollection.Version">
+      <summary>バージョンを取得または設定します。</summary>
+      <value>バージョン。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.PDFObjectCollection.VersionNumber">
+      <summary>
+バージョン番号を取得します。
+            </summary>
+      <value>バージョン番号。</value>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.ResourceManager" />
+    <member name="M:GrapeCity.PDF.Objects.ResourceManager.Dispose">
+      <summary>アンマネージリソースの解除、解放、またはリセットに関連付けられているアプリケーション定義のタスクを実行します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.ResourceManager.EmbedFonts">
+      <summary>埋め込みフォントを取得または設定します。</summary>
+      <value>埋め込みフォント。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ResourceManager.GetImageObject(System.Drawing.Image)">
+      <summary>イメージオブジェクトを取得します。</summary>
+      <param name="image">イメージ。</param>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ResourceManager.m_EmbedFonts">
+      <summary>
+        <see cref="T:System.Collections.Hashtable" />オブジェクトを示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ResourceManager.m_Fonts">
+      <summary>
+        <see cref="T:System.Collections.Hashtable" />オブジェクトを示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ResourceManager.m_FontsUnuse">
+      <summary>
+        <see cref="T:System.Collections.Hashtable" />オブジェクトを示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ResourceManager.m_Images">
+      <summary>
+        <see cref="T:System.Collections.Hashtable" />オブジェクトを示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ResourceManager.m_Objects">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.PDFObjectCollection" />オブジェクトを示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ResourceManager.m_PatternBrushes">
+      <summary>
+        <see cref="T:System.Collections.Hashtable" />オブジェクトを示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.ResourcesObject" />
+    <member name="F:GrapeCity.PDF.Objects.ResourcesObject.m_FontDic">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.PDFObject.DictionaryObject" />の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ResourcesObject.m_ImageDic">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.PDFObject.DictionaryObject" />の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ResourcesObject.m_PatternDic">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.PDFObject.DictionaryObject" />の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ResourcesObject.m_UseFont">
+      <summary>
+        <see cref="T:System.Collections.Hashtable" />の値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.ResourcesObject.ResourceManager">
+      <summary>
+        <see cref="F:GrapeCity.PDF.Objects.ResourcesObject.ResourceManager" />の値を示します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.ResourcesObject.ToString">
+      <summary>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />を返します。</summary>
+      <returns>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />。</returns>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.RootObject" />
+    <member name="M:GrapeCity.PDF.Objects.RootObject.#ctor">
+      <summary>
+        <see cref="T:RootObject" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.RootObject.#ctor(GrapeCity.PDF.Objects.PagesObject)">
+      <summary>
+        <see cref="T:RootObject" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+      <param name="pages">ページ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.RootObject.ToString">
+      <summary>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />を返します。</summary>
+      <returns>現在の<see cref="T:System.Object" />を表す<see cref="T:System.String" />。</returns>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.SecurityObject" />
+    <member name="P:GrapeCity.PDF.Objects.SecurityObject.OwnerPassword">
+      <summary>
+所有者パスワードを取得または設定します。
+            </summary>
+      <value>所有者パスワード。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.SecurityObject.PermissionAnnotationsEdit">
+      <summary>
+注釈の編集が許可されるかどうかを示す値を取得または設定します。
+            </summary>
+      <value>
+注釈の編集が許可される場合は <c>true</c>。それ以外の場合は <c>false</c>。
+            </value>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.SecurityObject.PermissionContentCopy">
+      <summary>
+内容のコピーが許可されるかどうかを示す値を取得または設定します。
+            </summary>
+      <value>
+内容のコピーが許可される場合は <c>true</c>。それ以外の場合は <c>false</c>。
+            </value>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.SecurityObject.PermissionContentEdit">
+      <summary>
+内容の編集が許可されるかどうかを示す値を取得または設定します。
+            </summary>
+      <value>
+内容の編集が許可される場合は <c>true</c>。それ以外の場合は <c>false</c>。
+            </value>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.SecurityObject.PermissionPrint">
+      <summary>
+印刷が許可されるかどうかを示す値を取得または設定します。
+            </summary>
+      <value>
+印刷が許可される場合は <c>true</c>。それ以外の場合は <c>false</c>。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.SecurityObject.ToString">
+      <summary>
+現在の <see cref="T:System.Object"></see> を表す <see cref="T:System.String"></see> を返します。
+            </summary>
+      <returns>
+現在の <see cref="T:System.Object"></see> を表す <see cref="T:System.String"></see>。
+            </returns>
+    </member>
+    <member name="P:GrapeCity.PDF.Objects.SecurityObject.UserPassword">
+      <summary>
+ユーザーパスワードを取得または設定します。
+            </summary>
+      <value>ユーザーパスワード。</value>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.StreamObject" />
+    <member name="M:GrapeCity.PDF.Objects.StreamObject.#ctor">
+      <summary>
+        <see cref="T:StreamObject" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Objects.StreamObject.Dispose">
+      <summary>アンマネージリソースの解除、解放、またはリセットに関連付けられているアプリケーション定義のタスクを実行します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.StreamObject.enum_FilterType" />
+    <member name="F:GrapeCity.PDF.Objects.StreamObject.enum_FilterType.DCTDecode">
+      <summary>DCTDecodeタイプのフィルタ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.StreamObject.enum_FilterType.Flate">
+      <summary>Flateタイプのフィルタ。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Objects.StreamObject.enum_FilterType.Raw">
+      <summary>Rawタイプのフィルタ。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.PDFException">
+      <summary>
+        <see cref="T:GrapeCity.PDF.PDFException" />の値を表し、PDFライブラリの使用中に発生するエラーを示します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.PDFException.ErrorCode">
+      <summary>エラーコードを取得します。</summary>
+      <value>エラーコード。</value>
+    </member>
+    <member name="F:GrapeCity.PDF.PDFException.m_ErrorCode">
+      <summary>
+        <b>enum_Code</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.PDFException.m_Message">
+      <summary>
+        <b>string</b>値を示します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.PDFException.Message">
+      <summary>現在の例外を説明するメッセージを取得します。</summary>
+      <value>例外の理由を説明するエラーメッセージ、または空の文字列（""）。</value>
+      <returns>例外の理由を説明するエラーメッセージ、または空の文字列（""）。</returns>
+    </member>
+    <member name="T:GrapeCity.PDF.PDFException.Error_Code">
+      <summary>
+            PDF ファイルを出力するときの例外情報を表します。
+            </summary>
+    </member>
+    <member name="F:GrapeCity.PDF.PDFException.Error_Code.ErrAlreadyProcess">
+      <summary>
+            文字を描画する TextWriter が null です。
+            </summary>
+    </member>
+    <member name="F:GrapeCity.PDF.PDFException.Error_Code.ErrIncorrectFlateStream">
+      <summary>
+            ストリームを圧縮するとき PDF ファイルの出力が失敗しました。
+            </summary>
+    </member>
+    <member name="F:GrapeCity.PDF.PDFException.Error_Code.ErrIncorrectFontData">
+      <summary>
+            PDF ファイルを出力するときフォント情報が不正です。
+            </summary>
+    </member>
+    <member name="F:GrapeCity.PDF.PDFException.Error_Code.ErrNotTrueTypeFont">
+      <summary>
+            フォントが TrueType フォントではありません。
+            </summary>
+    </member>
+    <member name="F:GrapeCity.PDF.PDFException.Error_Code.ErrUnrecognizedImageFormat">
+      <summary>
+            画像のフォーマットはサポートしていません。
+            </summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Streams.Flate.JZlib" />
+    <member name="M:GrapeCity.PDF.Streams.Flate.JZlib.Version">
+      <summary>このインスタンスにバージョン番号を付けます。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_BEST_COMPRESSION">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_BEST_SPEED">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_BUF_ERROR">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_DATA_ERROR">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_DEFAULT_COMPRESSION">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_DEFAULT_STRATEGY">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_ERRNO">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_FILTERED">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_FINISH">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_FULL_FLUSH">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_HUFFMAN_ONLY">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_MEM_ERROR">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_NEED_DICT">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_NO_COMPRESSION">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_NO_FLUSH">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_OK">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_PARTIAL_FLUSH">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_STREAM_END">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_STREAM_ERROR">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_SYNC_FLUSH">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.JZlib.Z_VERSION_ERROR">
+      <summary>定数値を示します。このフィールドは定数で、読み取り専用です。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Streams.Flate.ZInputStream" />
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZInputStream.#ctor(System.IO.Stream)">
+      <summary>
+        <see cref="T:ZInputStream" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+      <param name="in_Renamed">in_ renamed。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZInputStream.#ctor(System.IO.Stream,System.Int32)">
+      <summary>
+        <see cref="T:ZInputStream" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+      <param name="in_Renamed">in_ renamed。</param>
+      <param name="level">レベル。</param>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZInputStream.buf">
+      <summary>
+        <b>sbyte[]</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZInputStream.buf1">
+      <summary>
+        <b>sbyte[]</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZInputStream.bufsize">
+      <summary>
+        <b>int</b>値を示します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZInputStream.Close">
+      <summary>現在のリーダーと基本となるストリームを閉じます。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZInputStream.compress">
+      <summary>
+        <b>bool</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZInputStream.flush">
+      <summary>
+        <b>int</b>値を示します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Streams.Flate.ZInputStream.FlushMode">
+      <summary>フラッシュモードを取得または設定します。</summary>
+      <value>フラッシュのモードを示す値。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZInputStream.Read">
+      <summary>基本となるストリームから文字を読み取り、使用されているEncodingとストリームから読み取られている特定の文字に従って、現在のストリームの位置を進めます。</summary>
+      <returns>入力ストリームから読み取られた次の文字。現在使用できる文字がない場合は-1。</returns>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZInputStream.Read(System.SByte[],System.Int32,System.Int32)">
+      <summary>指定したバイトを読み取ります。</summary>
+      <param name="b">バイト。</param>
+      <param name="off">オフセット。</param>
+      <param name="len">長さ。</param>
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZInputStream.Skip(System.Int64)">
+      <summary>指定したnだけスキップします。</summary>
+      <param name="n">n。</param>
+      <returns />
+    </member>
+    <member name="P:GrapeCity.PDF.Streams.Flate.ZInputStream.TotalIn">
+      <summary>これまでに入力された合計バイト数を返します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Streams.Flate.ZInputStream.TotalOut">
+      <summary>これまでに出力された合計バイト数を返します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZInputStream.z">
+      <summary>
+        <b>ZStream</b>の値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Streams.Flate.ZOutputStream" />
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZOutputStream.#ctor(System.IO.Stream)">
+      <summary>
+        <see cref="T:ZOutputStream" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+      <param name="out_Renamed">out_ renamed。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZOutputStream.#ctor(System.IO.Stream,System.Int32)">
+      <summary>
+        <see cref="T:ZOutputStream" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+      <param name="out_Renamed">out_ renamed。</param>
+      <param name="level">レベル。</param>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZOutputStream.buf">
+      <summary>
+        <b>sbyte[]</b>値。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZOutputStream.buf1">
+      <summary>
+        <b>sbyte[]</b>値。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZOutputStream.bufsize">
+      <summary>
+        <b>int</b>値。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Streams.Flate.ZOutputStream.CanRead">
+      <summary>派生クラスでオーバーライドされた場合に、現在のストリームが読み取りをサポートしているかどうかを示す値を取得します。</summary>
+      <value>ストリームが読み取りをサポートしている場合はtrue、そうでない場合はfalse。</value>
+      <returns>ストリームが読み取りをサポートしている場合は場合は true。それ以外の場合は false。</returns>
+    </member>
+    <member name="P:GrapeCity.PDF.Streams.Flate.ZOutputStream.CanSeek">
+      <summary>派生クラスでオーバーライドされた場合に、現在のストリームが検索をサポートしているかどうかを示す値を取得します。</summary>
+      <value>ストリームが検索をサポートしている場合はtrue、そうでない場合はfalse。</value>
+      <returns>ストリームが検索をサポートしている場合は true。それ以外の場合は false。</returns>
+    </member>
+    <member name="P:GrapeCity.PDF.Streams.Flate.ZOutputStream.CanWrite">
+      <summary>派生クラスでオーバーライドされた場合に、現在のストリームが書き込みをサポートしているかどうかを示す値を取得します。</summary>
+      <value>ストリームが書き込みをサポートしている場合はtrue、そうでない場合はfalse。</value>
+      <returns>ストリームが書き込みをサポートしている場合は true。それ以外の場合は false。</returns>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZOutputStream.Close">
+      <summary>現在のストリームを閉じ、現在のストリームに関連付けられているリソース（ソケットおよびファイルハンドラなど）をすべて解放します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZOutputStream.compress">
+      <summary>
+        <b>bool</b>値。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZOutputStream.ConvertSignByte(System.Byte[])">
+      <summary>signバイトを変換します。</summary>
+      <param name="b">バイト。</param>
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZOutputStream.End">
+      <summary>このインスタンスを終了します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZOutputStream.Finish">
+      <summary>このインスタンスを完了します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZOutputStream.Flush">
+      <summary>派生クラスでオーバーライドされた場合に、このストリームのバッファをすべてクリアし、バッファされているデータを基本となるデバイスに書き込みます。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZOutputStream.flush_Renamed_Field">
+      <summary>
+        <b>int</b>値。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Streams.Flate.ZOutputStream.FlushMode">
+      <summary>フラッシュモードを取得または設定します。</summary>
+      <value>フラッシュモード。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Streams.Flate.ZOutputStream.Length">
+      <summary>派生クラスでオーバーライドされた場合に、ストリームの長さをバイト単位で取得します。</summary>
+      <returns>ストリームの長さをバイト単位で表した long 値。</returns>
+    </member>
+    <member name="P:GrapeCity.PDF.Streams.Flate.ZOutputStream.Position">
+      <summary>派生クラスでオーバーライドされた場合に、現在のストリームでの位置を取得または設定します。</summary>
+      <returns>ストリーム内の現在の位置。</returns>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZOutputStream.Read(System.Byte[],System.Int32,System.Int32)">
+      <summary>派生クラスでオーバーライドされた場合に、現在のストリームからバイトのシーケンスを読み取り、読み取ったバイト数だけストリームでの位置を進めます。</summary>
+      <param name="buffer">バイトの配列。このメソッドが返されると、現在のソースから読み取られたバイトで置き換えられたオフセットから（オフセット+カウント- 1）までの値を持つ指定したバイト配列がバッファに格納されます。</param>
+      <param name="offset">現在のストリームから読み取ったデータの格納を開始する、０から始まるバイトのオフセット。</param>
+      <param name="count">現在のストリームから読み取られる最大バイト数。</param>
+      <returns>バッファに読み込む合計バイト数。このバイト数は、現在使用できるバイト数によっては、要求したバイト数よりも小さくなる場合があります。また、ストリームの末尾に到達している場合は０になります。</returns>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZOutputStream.Seek(System.Int64,System.IO.SeekOrigin)">
+      <summary>派生クラスでオーバーライドされた場合に、現在のストリームでの位置を設定します。</summary>
+      <param name="offset">元のパラメータに対するバイトのオフセット。</param>
+      <param name="origin">新しい位置の取得に使用する参照ポイントを示す<see cref="T:System.IO.SeekOrigin" />タイプの値。</param>
+      <returns>現在のストリームでの新しい位置。</returns>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZOutputStream.SetLength(System.Int64)">
+      <summary>派生クラスでオーバーライドされた場合に、現在のストリームの長さを設定します。</summary>
+      <param name="value">現在のストリームの適切な長さ（バイト単位）。</param>
+    </member>
+    <member name="P:GrapeCity.PDF.Streams.Flate.ZOutputStream.TotalIn">
+      <summary>これまでに入力された合計バイト数を返します。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Streams.Flate.ZOutputStream.TotalOut">
+      <summary>これまでに出力された合計バイト数を返します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZOutputStream.Write(System.Byte[],System.Int32,System.Int32)">
+      <summary>指定したバイトを書き込みます。</summary>
+      <param name="b">バイト。</param>
+      <param name="off">オフセット。</param>
+      <param name="len">長さ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZOutputStream.WriteByte(System.Byte)">
+      <summary>バイトを書き込みます。</summary>
+      <param name="b">バイト。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZOutputStream.WriteByte(System.Int32)">
+      <summary>バイトを書き込みます。</summary>
+      <param name="b">バイト。</param>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZOutputStream.z">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Streams.Flate.ZStream" />の値。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Streams.Flate.ZStream" />
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZStream.#ctor">
+      <summary>
+        <see cref="T:ZStream" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZStream.adler">
+      <summary>
+        <b>long</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZStream.avail_in">
+      <summary>
+        <b>int</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZStream.avail_out">
+      <summary>
+        <b>int</b>値を示します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZStream.Deflate(System.Int32)">
+      <summary>指定したフラッシュをデフレートします。</summary>
+      <param name="flush">フラッシュ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZStream.DeflateEnd">
+      <summary>末尾をデフレートします。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZStream.DeflateInit(System.Int32)">
+      <summary>初期値ををデフレートします。</summary>
+      <param name="level">レベル。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZStream.DeflateInit(System.Int32,System.Int32)">
+      <summary>初期値ををデフレートします。</summary>
+      <param name="level">レベル。</param>
+      <param name="bits">ビット。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZStream.DeflateParams(System.Int32,System.Int32)">
+      <summary>パラメータをデフレートします。</summary>
+      <param name="level">レベル。</param>
+      <param name="strategy">ストラテジ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZStream.DeflateSetDictionary(System.SByte[],System.Int32)">
+      <summary>設定されたディクショナリをデフレートします。</summary>
+      <param name="dictionary">ディクショナリ。</param>
+      <param name="dictLength">ディクショナリの長さ。</param>
+      <returns />
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZStream.Free">
+      <summary>このインスタンスを解放します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZStream.Inflate(System.Int32)">
+      <summary>指定したフラッシュをインフレートします。</summary>
+      <param name="f">フラッシュ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZStream.InflateEnd">
+      <summary>末尾をインフレートします。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZStream.InflateInit">
+      <summary>初期値をインフレートします。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZStream.InflateInit(System.Int32)">
+      <summary>初期値をインフレートします。</summary>
+      <param name="w">w。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZStream.InflateSetDictionary(System.SByte[],System.Int32)">
+      <summary>設定されたディクショナリをインフレートします。</summary>
+      <param name="dictionary">ディクショナリ。</param>
+      <param name="dictLength">ディクショナリの長さ。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZStream.InflateSync">
+      <summary>同期をインフレートします。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZStream.msg">
+      <summary>
+        <b>String</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZStream.next_in">
+      <summary>
+        <b>sbyte[]</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZStream.next_in_index">
+      <summary>
+        <b>int</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZStream.next_out">
+      <summary>
+        <b>sbyte[]</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZStream.next_out_index">
+      <summary>
+        <b>int</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZStream.total_in">
+      <summary>
+        <b>long</b>値を示します。</summary>
+    </member>
+    <member name="F:GrapeCity.PDF.Streams.Flate.ZStream.total_out">
+      <summary>
+        <b>long</b>値を示します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Streams.Flate.ZStreamException" />
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZStreamException.#ctor">
+      <summary>
+        <see cref="T:ZStreamException" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Streams.Flate.ZStreamException.#ctor(System.String)">
+      <summary>
+        <see cref="T:ZStreamException" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+      <param name="s">文字列。</param>
+    </member>
+    <member name="T:GrapeCity.PDF.Writer">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Writer" />の値を表します。</summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Writer.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Writer" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+    </member>
+    <member name="M:GrapeCity.PDF.Writer.#ctor(GrapeCity.PDF.Document,System.IO.Stream)">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Writer" /> クラスの新しいインスタンスを初期化します。
+            </summary>
+      <param name="doc">書き込むドキュメント。</param>
+      <param name="strm">書き込み先のストリーム。</param>
+    </member>
+    <member name="M:GrapeCity.PDF.Writer.Close">
+      <summary>このインスタンスを閉じます。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Writer.Document">
+      <summary>ドキュメントを取得または設定します。</summary>
+      <value>ドキュメント。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Writer.Flush">
+      <summary>このインスタンスをフラッシュします。</summary>
+    </member>
+    <member name="P:GrapeCity.PDF.Writer.Stream">
+      <summary>ストリームを取得または設定します。</summary>
+      <value>ストリーム。</value>
+    </member>
+    <member name="M:GrapeCity.PDF.Writer.Write(GrapeCity.PDF.Document,System.IO.Stream)">
+      <summary>指定したドキュメントを書き込みます。</summary>
+      <param name="doc">ドキュメント。</param>
+      <param name="strm">STRM。</param>
+    </member>
+    <member name="T:GrapeCity.PDF.Writer.WriterImageObject">
+      <summary>
+ImageObject クラスのために定義されたライター。
+            </summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Writer.WriterStreamObject" />
+    <member name="M:GrapeCity.PDF.Writer.WriterStreamObject.ConvertToByte(System.SByte[],System.Int32,System.Int32)">
+      <summary>
+sbyte 配列をバイト配列に変換するヘルパー関数。
+            </summary>
+      <param name="b" />
+      <param name="startIndex" />
+      <param name="count" />
+      <returns>新しく作成されたバイト配列。</returns>
+    </member>
+    <member name="M:GrapeCity.PDF.Writer.WriterStreamObject.ConvertToSByte(System.Byte[],System.Int32,System.Int32)">
+      <summary>
+バイト配列を sbyte 配列に変換するヘルパー関数。
+            </summary>
+      <param name="b" />
+      <param name="startIndex" />
+      <param name="count" />
+      <returns>新しく作成された sbyte 配列。</returns>
+    </member>
+    <member name="T:PDFAssembly">
+      <summary>
+PDFAssembly クラスを表します。 
+            </summary>
+    </member>
+    <member name="T:SupportClass">
+      <summary>
+クラス、インタフェース、静的メソッドなどの変換サポート要素が含まれます。
+            </summary>
+    </member>
+    <member name="M:SupportClass.Identity(System.Double)">
+      <summary>
+このメソッドは、受け取ったリテラル値を返します。
+            </summary>
+      <param name="literal">返すリテラル。</param>
+      <returns>受け取った値。</returns>
+    </member>
+    <member name="M:SupportClass.Identity(System.Int64)">
+      <summary>
+このメソッドは、受け取ったリテラル値を返します。
+            </summary>
+      <param name="literal">返すリテラル。</param>
+      <returns>受け取った値。</returns>
+    </member>
+    <member name="M:SupportClass.Identity(System.Single)">
+      <summary>
+このメソッドは、受け取ったリテラル値を返します。
+            </summary>
+      <param name="literal">返すリテラル。</param>
+      <returns>受け取った値。</returns>
+    </member>
+    <member name="M:SupportClass.Identity(System.UInt64)">
+      <summary>
+このメソッドは、受け取ったリテラル値を返します。
+            </summary>
+      <param name="literal">返すリテラル。</param>
+      <returns>受け取った値。</returns>
+    </member>
+    <member name="M:SupportClass.ReadInput(System.IO.Stream,System.SByte[]@,System.Int32,System.Int32)">
+      <summary>現在のソース Stream から一連の文字を読み取り、そのデータをターゲット配列の指定したインデックス以降に書き込みます。</summary>
+      <param name="sourceStream">読み取り元のソース Stream。</param>
+      <param name="target">ソース Stream から読み取られた文字を格納する配列。</param>
+      <param name="start">ターゲット配列の開始インデックス。</param>
+      <param name="count">ソース Stream から読み取る最大文字数。</param>
+      <returns>読み取られた文字数。この数は、ソース Stream で使用可能なデータに応じて、count 未満になるか count と同じになります。ストリームの終わりに達した場合は -1 を返します。</returns>
+    </member>
+    <member name="M:SupportClass.ReadInput(System.IO.TextReader,System.SByte[]@,System.Int32,System.Int32)">
+      <summary>現在のソース TextReader から一連の文字を読み取り、そのデータをターゲット配列の指定したインデックス以降に書き込みます。</summary>
+      <param name="sourceTextReader">読み取り元のソース TextReader。</param>
+      <param name="target">ソース TextReader から読み取られた文字を格納する配列。</param>
+      <param name="start">ターゲット配列の開始インデックス。</param>
+      <param name="count">ソース TextReader から読み取る最大文字数。</param>
+      <returns>読み取られた文字数。この数は、ソース TextReader で使用可能なデータに応じて、count 未満になるか count と同じになります。ストリームの終わりに達した場合は -1 を返します。</returns>
+    </member>
+    <member name="M:SupportClass.ToByteArray(System.Object[])">
+      <summary>
+オブジェクト型インスタンスの配列をバイト型配列に変換します。
+            </summary>
+      <param name="tempObjectArray">変換する配列。</param>
+      <returns>バイト型要素の配列。</returns>
+    </member>
+    <member name="M:SupportClass.ToByteArray(System.SByte[])">
+      <summary>
+sbyte の配列をバイトの配列に変換します。
+            </summary>
+      <param name="sbyteArray">変換する sbyte の配列。</param>
+      <returns>新しいバイトの配列。</returns>
+    </member>
+    <member name="M:SupportClass.ToByteArray(System.String)">
+      <summary>
+文字列をバイトの配列に変換します。
+            </summary>
+      <param name="sourceString">変換する文字列。</param>
+      <returns>新しいバイトの配列。</returns>
+    </member>
+    <member name="M:SupportClass.URShift(System.Int32,System.Int32)">
+      <summary>
+指定した数値に対して符号なしビット単位右シフトを実行します。
+            </summary>
+      <param name="number">演算する数値。</param>
+      <param name="bits">シフトするビット量。</param>
+      <returns>シフト演算の結果得られた数値。</returns>
+    </member>
+    <member name="M:SupportClass.URShift(System.Int32,System.Int64)">
+      <summary>
+指定した数値に対して符号なしビット単位右シフトを実行します。
+            </summary>
+      <param name="number">演算する数値。</param>
+      <param name="bits">シフトするビット量。</param>
+      <returns>シフト演算の結果得られた数値。</returns>
+    </member>
+    <member name="M:SupportClass.URShift(System.Int64,System.Int32)">
+      <summary>
+指定した数値に対して符号なしビット単位右シフトを実行します。
+            </summary>
+      <param name="number">演算する数値。</param>
+      <param name="bits">シフトするビット量。</param>
+      <returns>シフト演算の結果得られた数値。</returns>
+    </member>
+    <member name="M:SupportClass.URShift(System.Int64,System.Int64)">
+      <summary>
+指定した数値に対して符号なしビット単位右シフトを実行します。
+            </summary>
+      <param name="number">演算する数値。</param>
+      <param name="bits">シフトするビット量。</param>
+      <returns>シフト演算の結果得られた数値。</returns>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Document" />
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Reader" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Reader.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Reader" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.BITMAPINFOHEADER" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.BITMAPINFOHEADER.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.BITMAPINFOHEADER" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.BkMode" />
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_BEGINPATH" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_BEGINPATH.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_BEGINPATH" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_BITBLT" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_DELETEOBJECT" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_DELETEOBJECT.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_DELETEOBJECT" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_ENDPATH" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_ENDPATH.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_ENDPATH" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_EOF" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_EOF.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_EOF" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTCREATEFONTINDIRECTW" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTCREATEFONTINDIRECTW.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTCREATEFONTINDIRECTW" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTSELECTCLIPRGN" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTSELECTCLIPRGN.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTSELECTCLIPRGN" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTTEXTOUTW" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTTEXTOUTW.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_EXTTEXTOUTW" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_GDICOMMENT" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_GDICOMMENT.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_GDICOMMENT" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_HEADER" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_INTERSECTCLIPRECT" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_INTERSECTCLIPRECT.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_INTERSECTCLIPRECT" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_MODIFYWORLDTRANSFORM" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_MODIFYWORLDTRANSFORM.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_MODIFYWORLDTRANSFORM" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYGON" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYGON.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYGON" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYGON16" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYGON16.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYGON16" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON16" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON16.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_POLYPOLYGON16" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_RESTOREDC" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_RESTOREDC.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_RESTOREDC" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SAVEDC" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_SAVEDC.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SAVEDC" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SELECTOBJECT" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_SELECTOBJECT.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SELECTOBJECT" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SELECTPALETTE" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_SELECTPALETTE.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SELECTPALETTE" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETBKCOLOR" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETBKCOLOR.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETBKCOLOR" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETBKMODE" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETBKMODE.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETBKMODE" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETICMMODE" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETICMMODE.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETICMMODE" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETMAPMODE" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETMAPMODE.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETMAPMODE" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETMITERLIMIT" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETMITERLIMIT.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETMITERLIMIT" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETPOLYFILLMODE" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETPOLYFILLMODE.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETPOLYFILLMODE" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETROP2" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETROP2.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETROP2" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETSTRETCHBLTMODE" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETSTRETCHBLTMODE.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETSTRETCHBLTMODE" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETTEXTALIGN" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETTEXTALIGN.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETTEXTALIGN" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETTEXTCOLOR" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETTEXTCOLOR.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETTEXTCOLOR" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETVIEWPORTEXTEX" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETVIEWPORTEXTEX.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETVIEWPORTEXTEX" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETWINDOWEXTEX" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETWINDOWEXTEX.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETWINDOWEXTEX" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETWINDOWORGEX" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETWINDOWORGEX.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_SETWINDOWORGEX" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMR_STRETCHDIBITS" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.EMRTEXT" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.EMRTEXT.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.EMRTEXT" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.LOGFONT" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.POINTL" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.POINTL.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.POINTL" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.POINTS" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.POINTS.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.POINTS" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.Record" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.Record.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.Record" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.RecordType" />
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.RECTL" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.RECTL.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.RECTL" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.RGNDATA" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.RGNDATA.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.RGNDATA" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.RGNDATAHEADER" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.RGNDATAHEADER.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.RGNDATAHEADER" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.ROP2" />
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.SIZEL" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.SIZEL.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.SIZEL" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Records.XFORM" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Records.XFORM.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Records.XFORM" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.EMF.Region" />
+    <member name="M:GrapeCity.PDF.Drawing.EMF.Region.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Drawing.EMF.Region" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Drawing.Matrix.TranformedEventArgs" />
+    <member name="T:GrapeCity.PDF.Font.AdobeCmap" />
+    <member name="M:GrapeCity.PDF.Font.AdobeCmap.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Font.AdobeCmap" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Font.AdobeCmap.AdobeCmapBase" />
+    <member name="T:GrapeCity.PDF.Objects.BinaryStreamObject" />
+    <member name="T:GrapeCity.PDF.Objects.ContentObject" />
+    <member name="T:GrapeCity.PDF.Objects.FontObject" />
+    <member name="T:GrapeCity.PDF.Objects.ImageObject" />
+    <member name="T:GrapeCity.PDF.Objects.ImageObject.IImageHelper" />
+    <member name="T:GrapeCity.PDF.Objects.ImageObject.ImageParameters" />
+    <member name="M:GrapeCity.PDF.Objects.ImageObject.ImageParameters.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.ImageObject.ImageParameters" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.ImageObject.ImageType" />
+    <member name="T:GrapeCity.PDF.Objects.ObjectBase" />
+    <member name="M:GrapeCity.PDF.Objects.ObjectBase.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.ObjectBase" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.PatternObject" />
+    <member name="T:GrapeCity.PDF.Objects.PDFObject" />
+    <member name="M:GrapeCity.PDF.Objects.PDFObject.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Objects.PDFObject" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Objects.PDFObject.ArrayObject" />
+    <member name="T:GrapeCity.PDF.Objects.PDFObject.DictionaryObject" />
+    <member name="T:GrapeCity.PDF.Objects.PDFObject.ReferenceObject" />
+    <member name="T:GrapeCity.PDF.Objects.PDFObject.StringObject" />
+    <member name="T:GrapeCity.PDF.Objects.PDFObjectCollection" />
+    <member name="T:GrapeCity.PDF.Objects.ResourceManager" />
+    <member name="T:GrapeCity.PDF.Objects.ResourcesObject" />
+    <member name="T:GrapeCity.PDF.Objects.RootObject" />
+    <member name="T:GrapeCity.PDF.Objects.SecurityObject" />
+    <member name="T:GrapeCity.PDF.Objects.StreamObject" />
+    <member name="T:GrapeCity.PDF.Objects.StreamObject.enum_FilterType" />
+    <member name="T:GrapeCity.PDF.Streams.Flate.JZlib" />
+    <member name="M:GrapeCity.PDF.Streams.Flate.JZlib.#ctor">
+      <summary>
+        <see cref="T:GrapeCity.PDF.Streams.Flate.JZlib" /> クラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="T:GrapeCity.PDF.Streams.Flate.ZInputStream" />
+    <member name="T:GrapeCity.PDF.Streams.Flate.ZOutputStream" />
+    <member name="P:GrapeCity.PDF.Streams.Flate.ZOutputStream.Length">
+      <value>ストリームの長さをバイト単位で表した long 値。</value>
+    </member>
+    <member name="P:GrapeCity.PDF.Streams.Flate.ZOutputStream.Position">
+      <value>ストリーム内の現在の位置。</value>
+    </member>
+    <member name="T:GrapeCity.PDF.Streams.Flate.ZStream" />
+    <member name="T:GrapeCity.PDF.Streams.Flate.ZStreamException" />
+  </members>
+</doc>

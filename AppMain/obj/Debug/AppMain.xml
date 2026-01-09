@@ -1,0 +1,120 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+AppMain
+</name>
+</assembly>
+<members>
+<member name="P:AppMain.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:AppMain.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="T:AppMain.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="M:AppMain.frm_Login.#ctor">
+	<summary>
+ constructor
+ </summary>
+	<remarks></remarks>
+</member><member name="M:AppMain.frm_Login.FNC_PRG_INT">
+	<summary>
+ Program Initialize
+ </summary>
+	<remarks></remarks>
+</member><member name="M:AppMain.frm_Login.FNC_SCR_INT">
+	<summary>
+ Screen Initialize
+ </summary>
+	<remarks></remarks>
+</member><member name="M:AppMain.frm_Login.FNC_LOG_CHK">
+	<summary>
+ login check
+ </summary>
+	<remarks></remarks>
+</member><member name="T:AppMain.frm_Login">
+	<summary>
+ login
+ </summary>
+	<remarks></remarks>
+</member><member name="M:AppMain.frm_MENU.#ctor">
+	<summary>
+ constructor
+ </summary>
+	<remarks></remarks>
+</member><member name="M:AppMain.frm_MENU.FNC_KEY_FunctionKeyPress(System.Object,System.Windows.Forms.KeyEventArgs)">
+	<summary>
+ FunctionKeyDown
+ </summary>
+	<remarks></remarks>
+</member><member name="M:AppMain.frm_MENU.FNC_TAB_MENU_SelectedIndexChanged(System.Object,System.EventArgs)">
+	<summary>
+ TabControl SelectedIndexChanged
+ </summary>
+	<remarks></remarks>
+</member><member name="M:AppMain.frm_MENU.Button_Click(System.Object,System.EventArgs)">
+	<summary>
+ Button_Click　ボタンクリック
+ </summary>
+	<remarks></remarks>
+</member><member name="M:AppMain.frm_MENU.TXT_CHOICE_KeyPress(System.Object,System.Windows.Forms.KeyPressEventArgs)">
+	<summary>
+ TXT_CHOICE入力
+ </summary>
+	<remarks></remarks>
+</member><member name="M:AppMain.frm_MENU.FNC_LGN_CHK">
+	<summary>
+ ログイン認証画面表示
+ </summary>
+	<remarks></remarks>
+</member><member name="M:AppMain.frm_MENU.FNC_PRG_INT">
+	<summary>
+ プログラム初期化
+ </summary>
+	<remarks></remarks>
+</member><member name="M:AppMain.frm_MENU.FNC_SCR_INT">
+	<summary>
+ 画面初期化
+ </summary>
+	<remarks></remarks>
+</member><member name="M:AppMain.frm_MENU.FNC_PRG_END">
+	<summary>
+ プログラム終了
+ </summary>
+	<remarks></remarks>
+</member><member name="M:AppMain.frm_MENU.FNC_SET_PRG(System.Int32,System.Int32)">
+	<summary>
+ 起動フォーム設定(TXT_CHOICE)
+ </summary>
+	<param name="P1">TABPageindex</param>
+	<param name="P2">TXT_CHOICE Value</param>
+	<remarks></remarks>
+</member><member name="M:AppMain.frm_MENU.FNC_PRG_SET(System.Int32)">
+	<summary>
+ 起動TabPage設定
+ </summary>
+	<param name="P1">起動 ID→FunctionKey</param>
+	<remarks></remarks>
+</member><member name="M:AppMain.frm_MENU.FNC_CHECK(System.Int32,System.Int32)">
+	<summary>
+ 選択コードの確認
+ </summary>
+	<param name="P1">選択タブ番号（インデックス）</param>
+	<param name="P2">選択番号</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="T:AppMain.frm_MENU">
+	<summary>
+ menu
+ </summary>
+	<remarks></remarks>
+</member>
+</members>
+</doc>

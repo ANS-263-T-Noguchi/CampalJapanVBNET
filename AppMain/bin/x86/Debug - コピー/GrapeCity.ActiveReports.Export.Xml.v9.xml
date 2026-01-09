@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<doc>
+  <assembly>
+    <name>GrapeCity.ActiveReports.Export.Xml.v9</name>
+  </assembly>
+  <members>
+    <member name="T:GrapeCity.ActiveReports.Export.Xml.Page.Settings">
+      <summary>で設定可能な名前を指定します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Xml.Page.XmlRenderingExtension">
+      <summary>IRenderingExtensionを実装します。
+<see cref="T:GrapeCity.ActiveReports.Extensibility.Rendering.Components.IReport">IReport</see>をXMLファイルにレンダすることを許可します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Page.Settings.#ctor">
+      <summary>内部の呼び出し元がこのクラスのインスタンスを作成することができます。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Page.Settings.ApplySettings(System.Collections.Specialized.NameValueCollection)">
+      <summary>NameValueCollectionの設定パラメータに渡された任意の設定が適用されます。</summary>
+      <param name="settings">A  containing new settings.</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Page.Settings.GetSettings">
+      <summary>XmlRenderingExtensionの設定を返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Xml.Page.Settings.Encoding">
+      <summary>現在のEncoding設定の値を返します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Xml.Page.Settings.XslStylesheet">
+      <summary>レンダリング処理中に使用するXslStylesheetのパスを取得または設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Page.XmlRenderingExtension.#ctor">
+      <summary>XmlRenderingExtensionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Page.XmlRenderingExtension.GetSupportedSettings">
+      <summary>のサポートされている設定を取得します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Xml.Section.TextExport">
+      <summary>ActiveReportsドキュメントからTextファイルを作成するための機能を提供します。</summary>
+    </member>
+    <member name="T:GrapeCity.ActiveReports.Export.Xml.Section.TextExportException">
+      <summary>Textエクスポートでエラーが発生したときにスローされる例外です。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Section.TextExport.#ctor">
+      <summary>TextExportクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Section.TextExport.Export">
+      <summary>指定したドキュメントをテキスト形式にエクスポートします。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Section.TextExport.Export(GrapeCity.ActiveReports.Document.PageDocument,System.String)">
+      <summary>テキスト形式のファイルに指定されたドキュメントをエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのPageDocumentオブジェクト。</param>
+      <param name="filePath">メインHTMLファイルを保存するファイル名とパス。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Section.TextExport.Export(GrapeCity.ActiveReports.Document.PageDocument,System.String,System.String)">
+      <summary>テキスト形式のファイルに指定されたドキュメントをエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのPageDocumentオブジェクト。</param>
+      <param name="filePath">メインHTMLファイルを保存するファイル名とパス。</param>
+      <param name="pageRange">カンマで区切られたエクスポートするページ番号の範囲。各カンマの間には1つのページ番号、または範囲の開始ページ番号と終了ページ番号の間にハイフンがあるページの範囲を持つことができます。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Section.TextExport.Export(GrapeCity.ActiveReports.Document.PageDocument,System.IO.Stream)">
+      <summary>リッチテキスト形式で指定したドキュメントを指定したストリームにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのPageDocumentオブジェクト。</param>
+      <param name="stream">テキストを書き込むストリーム。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Section.TextExport.Export(GrapeCity.ActiveReports.Document.PageDocument,System.IO.Stream,System.String)">
+      <summary>テキスト形式で指定したドキュメントを指定したストリームにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのPageDocumentオブジェクト。</param>
+      <param name="stream">テキストを書き込むストリーム。</param>
+      <param name="pageRange">カンマで区切られたエクスポートするページ番号の範囲。各カンマの間には1つのページ番号、または範囲の開始ページ番号と終了ページ番号の間にハイフンがあるページの範囲を持つことができます。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Section.TextExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,System.String,System.String)">
+      <summary>指定したドキュメントをTextファイルにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="filePath">テキストファイルを保存するファイル名とパス。</param>
+      <param name="pageRange">エクスポートするページを、カンマで区切って指定するか、2-8のように開始ページと終了ページを指定します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Section.TextExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,System.String)">
+      <summary>指定したドキュメントをTextファイルにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="filePath">テキストファイルを保存するファイル名とパス。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Section.TextExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,System.IO.Stream)">
+      <summary>指定したドキュメントをTextストリームにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="outputStream">テキストドキュメントを保存するSystem.IO.Stream。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Section.TextExport.Export(GrapeCity.ActiveReports.Document.SectionDocument,System.IO.Stream,System.String)">
+      <summary>指定したドキュメントをTextストリームにエクスポートします。</summary>
+      <param name="document">エクスポートするActiveReportsのDocumentオブジェクト。</param>
+      <param name="outputStream">テキストドキュメントを保存するSystem.IO.Stream。</param>
+      <param name="pageRange">エクスポートするページを、カンマで区切って指定するか、2-8のように開始ページと終了ページを指定します。</param>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Xml.Section.TextExport.Encoding">
+      <summary>出力するテキストに使用する文字エンコーディングを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Xml.Section.TextExport.PageDelimiter">
+      <summary>ページ区切りとして挿入する文字を設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Xml.Section.TextExport.Pagination">
+      <summary>エクスポートされたテキスト文書でページネーションを使用するかどうかを取得または設定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Xml.Section.TextExport.SuppressEmptyLines">
+      <summary>レイアウトを整えるために、空白行を挿入するかどうかを指定します。</summary>
+    </member>
+    <member name="P:GrapeCity.ActiveReports.Export.Xml.Section.TextExport.TextDelimiter">
+      <summary>テキストフィールド要素の区切り文字を取得または設定します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Section.TextExportException.#ctor">
+      <summary>TextExportExceptionクラスの新しいインスタンスを初期化します。</summary>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Section.TextExportException.#ctor(System.String)">
+      <summary>エラー メッセージを指定して、TextExportExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="message">例外の原因を説明するエラーメッセージ。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Section.TextExportException.#ctor(System.String,System.Exception)">
+      <summary>エラーメッセージ、およびこの例外の原因である内部例外への参照を指定して、TextExportExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="message">例外の原因を説明するエラーメッセージ。</param>
+      <param name="innerException">現在の例外の原因であるExceptionインスタンス。innerExceptionパラメーターがnull参照(Visual Basicの場合はNothing)でない場合、現在の例外は、内部の例外を処理するcatchブロックで発生します。</param>
+    </member>
+    <member name="M:GrapeCity.ActiveReports.Export.Xml.Section.TextExportException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+      <summary>シリアル化したデータを指定して、TextExportExceptionクラスの新しいインスタンスを初期化します。</summary>
+      <param name="info">
+        <para>スローされている例外に関するシリアル化済みオブジェクト データを保持しているSerializationInfo。</para>
+      </param>
+      <param name="context">転送元または転送先に関するコンテキスト情報を含んでいるStreamingContext。</param>
+    </member>
+  </members>
+</doc>

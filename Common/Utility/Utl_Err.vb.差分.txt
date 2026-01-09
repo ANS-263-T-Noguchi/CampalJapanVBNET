@@ -1,0 +1,54 @@
+
+    ''' <summary>
+    ''' show error
+    ''' </summary>
+    ''' <param name="Parent">parent form</param>
+    ''' <remarks></remarks>
+    Public Shared Sub FNC_SHW_ERR(ByVal Parent As Form)
+        Dim D_Focus As Object = Nothing
+        Dim I As Integer = 0
+        '
+        Try
+            If Not IsNothing(P_Form) Then
+                P_Form.Hide()
+                P_Form.Dispose()
+                P_Form = Nothing
+            End If
+            '
+            If IsNothing(P_ErrorControl) OrElse P_ErrorControl.Count.Equals(0) Then
+                GoTo EXIT_SUB
+            End If
+            '
+            For I = 0 To P_ErrorControl.GetUpperBound(0) Step 1
+                Call _ErrorColorSet(P_ErrorControl(I))
+            Next I
+            '
+            For I = 0 To P_ErrorControl.GetUpperBound(0) Step 1
+                Select Case TypeName(P_ErrorControl(I))
+                    Case "CheckBoxCell", "SummaryCell", "GcComboBoxCell", "GcDateTimeCell", "GcMaskCell", "GcNumberCell", "GcProgressBarCell", "GcTextBoxCell", "GcBarCodeCell"
+						'
+						If IsNothing(D_Focus) AndAlso Not IsNothing(P_ErrorControl(I)) Then
+							With DirectCast(P_ErrorControl(I), GrapeCity.Win.MultiRow.Cell)
+								.GcMultiRow.CurrentCellPosition = New GrapeCity.Win.MultiRow.CellPosition(.RowIndex, .CellIndex)
+								.GcMultiRow.Focus()
+							End With
+							Exit For
+						End If
+                    Case Else
+                        If IsNothing(D_Focus) AndAlso Not IsNothing(P_ErrorControl(I)) Then
+                            P_ErrorControl(I).Focus()
+                            Exit For
+                        End If
+                End Select
+            Next I
+            '
+            P_Form = New Frm_Error(P_ErrorContent, P_ErrorMessage, Parent.Location, Parent.Size)
+            P_Form.ShowDialog()
+            '
+        Catch ex As Exception
+            Call Utl_COM.FNC_ERR_RTN(ex)
+        End Try
+        '
+EXIT_SUB:
+        Exit Sub
+    End Sub

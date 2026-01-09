@@ -1,0 +1,1454 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="TXT_page_title.Height" type="System.Single, mscorlib">
+    <value>0.3019685</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="TXT_page_title.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="TXT_page_title.Left" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TXT_page_title.Style" xml:space="preserve">
+    <value>font-family: ＭＳ ゴシック; font-size: 14.25pt; font-weight: bold; text-align: center; vertical-align: middle</value>
+  </data>
+  <data name="TXT_page_title.Text" xml:space="preserve">
+    <value>年齢表</value>
+  </data>
+  <data name="TXT_page_title.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TXT_page_title.Width" type="System.Single, mscorlib">
+    <value>10.629921</value>
+  </data>
+  <data name="LBL_sign11.Height" type="System.Single, mscorlib">
+    <value>0.1574803</value>
+  </data>
+  <data name="LBL_sign11.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="LBL_sign11.Left" type="System.Single, mscorlib">
+    <value>8.5933075</value>
+  </data>
+  <data name="LBL_sign11.Style" xml:space="preserve">
+    <value>font-family: ＭＳ ゴシック; font-size: 9pt; text-align: left; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="LBL_sign11.Text" xml:space="preserve">
+    <value>ページ</value>
+  </data>
+  <data name="LBL_sign11.Top" type="System.Single, mscorlib">
+    <value>0.0787401646</value>
+  </data>
+  <data name="LBL_sign11.Width" type="System.Single, mscorlib">
+    <value>0.5881891</value>
+  </data>
+  <data name="LBL_sign14.Height" type="System.Single, mscorlib">
+    <value>0.1574803</value>
+  </data>
+  <data name="LBL_sign14.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="LBL_sign14.Left" type="System.Single, mscorlib">
+    <value>9.682256</value>
+  </data>
+  <data name="LBL_sign14.Style" xml:space="preserve">
+    <value>font-family: ＭＳ ゴシック; font-size: 9pt; text-align: center; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="LBL_sign14.Text" xml:space="preserve">
+    <value>/</value>
+  </data>
+  <data name="LBL_sign14.Top" type="System.Single, mscorlib">
+    <value>0.0787401646</value>
+  </data>
+  <data name="LBL_sign14.Width" type="System.Single, mscorlib">
+    <value>0.1770833</value>
+  </data>
+  <data name="TXT_total_page.Height" type="System.Single, mscorlib">
+    <value>0.1574803</value>
+  </data>
+  <data name="TXT_total_page.Left" type="System.Single, mscorlib">
+    <value>9.859416</value>
+  </data>
+  <data name="TXT_total_page.Style" xml:space="preserve">
+    <value>font-family: ＭＳ ゴシック; font-size: 9pt; text-align: left; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TXT_total_page.Text" xml:space="preserve">
+    <value>999</value>
+  </data>
+  <data name="TXT_total_page.Top" type="System.Single, mscorlib">
+    <value>0.0787401646</value>
+  </data>
+  <data name="TXT_total_page.Width" type="System.Single, mscorlib">
+    <value>0.3133821</value>
+  </data>
+  <data name="LBL_sign13.Height" type="System.Single, mscorlib">
+    <value>0.1574803</value>
+  </data>
+  <data name="LBL_sign13.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="LBL_sign13.Left" type="System.Single, mscorlib">
+    <value>8.5933075</value>
+  </data>
+  <data name="LBL_sign13.Style" xml:space="preserve">
+    <value>font-family: ＭＳ ゴシック; font-size: 9pt; text-align: left; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="LBL_sign13.Text" xml:space="preserve">
+    <value>印刷者</value>
+  </data>
+  <data name="LBL_sign13.Top" type="System.Single, mscorlib">
+    <value>0.236220509</value>
+  </data>
+  <data name="LBL_sign13.Width" type="System.Single, mscorlib">
+    <value>0.5881891</value>
+  </data>
+  <data name="TXT_output_date.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TXT_output_date.Height" type="System.Single, mscorlib">
+    <value>0.1574803</value>
+  </data>
+  <data name="TXT_output_date.Left" type="System.Single, mscorlib">
+    <value>9.368867</value>
+  </data>
+  <data name="TXT_output_date.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: left; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TXT_output_date.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TXT_output_date.Text" xml:space="preserve">
+    <value>2015/08/12 11:25:36</value>
+  </data>
+  <data name="TXT_output_date.Top" type="System.Single, mscorlib">
+    <value>0.3937008</value>
+  </data>
+  <data name="TXT_output_date.Width" type="System.Single, mscorlib">
+    <value>1.261024</value>
+  </data>
+  <data name="TXT_page_number.Height" type="System.Single, mscorlib">
+    <value>0.1574803</value>
+  </data>
+  <data name="TXT_page_number.Left" type="System.Single, mscorlib">
+    <value>9.368867</value>
+  </data>
+  <data name="TXT_page_number.Style" xml:space="preserve">
+    <value>font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TXT_page_number.Text" xml:space="preserve">
+    <value>999</value>
+  </data>
+  <data name="TXT_page_number.Top" type="System.Single, mscorlib">
+    <value>0.0787401646</value>
+  </data>
+  <data name="TXT_page_number.Width" type="System.Single, mscorlib">
+    <value>0.3133821</value>
+  </data>
+  <data name="TXT_prg.Height" type="System.Single, mscorlib">
+    <value>0.1574803</value>
+  </data>
+  <data name="TXT_prg.Left" type="System.Single, mscorlib">
+    <value>0.01889753</value>
+  </data>
+  <data name="TXT_prg.Style" xml:space="preserve">
+    <value>font-family: ＭＳ ゴシック; font-size: 9pt; text-align: left; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TXT_prg.Text" xml:space="preserve">
+    <value>rpt_CC_UJ008_R01</value>
+  </data>
+  <data name="TXT_prg.Top" type="System.Single, mscorlib">
+    <value>0.07755906</value>
+  </data>
+  <data name="TXT_prg.Width" type="System.Single, mscorlib">
+    <value>1.198425</value>
+  </data>
+  <data name="Label5.Height" type="System.Single, mscorlib">
+    <value>0.1574803</value>
+  </data>
+  <data name="Label5.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label5.Left" type="System.Single, mscorlib">
+    <value>8.5933075</value>
+  </data>
+  <data name="Label5.Style" xml:space="preserve">
+    <value>font-family: ＭＳ ゴシック; font-size: 9pt; text-align: left; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="Label5.Text" xml:space="preserve">
+    <value>印刷日時</value>
+  </data>
+  <data name="Label5.Top" type="System.Single, mscorlib">
+    <value>0.3937008</value>
+  </data>
+  <data name="Label5.Width" type="System.Single, mscorlib">
+    <value>0.5881891</value>
+  </data>
+  <data name="TXT_outputUser.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TXT_outputUser.Height" type="System.Single, mscorlib">
+    <value>0.1574803</value>
+  </data>
+  <data name="TXT_outputUser.Left" type="System.Single, mscorlib">
+    <value>9.368867</value>
+  </data>
+  <data name="TXT_outputUser.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: left; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TXT_outputUser.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TXT_outputUser.Text" xml:space="preserve">
+    <value>XXXXXXXX</value>
+  </data>
+  <data name="TXT_outputUser.Top" type="System.Single, mscorlib">
+    <value>0.236220509</value>
+  </data>
+  <data name="TXT_outputUser.Width" type="System.Single, mscorlib">
+    <value>1.261024</value>
+  </data>
+  <data name="Label63.Height" type="System.Single, mscorlib">
+    <value>0.266141772</value>
+  </data>
+  <data name="Label63.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label63.Left" type="System.Single, mscorlib">
+    <value>0.01968504</value>
+  </data>
+  <data name="Label63.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: center; vertical-align: top; ddo-char-set: 1; ddo-shrink-to-fit: none</value>
+  </data>
+  <data name="Label63.Text" xml:space="preserve">
+    <value>部門</value>
+  </data>
+  <data name="Label63.Top" type="System.Single, mscorlib">
+    <value>0.6889764</value>
+  </data>
+  <data name="Label63.Width" type="System.Single, mscorlib">
+    <value>0.3149606</value>
+  </data>
+  <data name="Label65.Height" type="System.Single, mscorlib">
+    <value>0.266141772</value>
+  </data>
+  <data name="Label65.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label65.Left" type="System.Single, mscorlib">
+    <value>2.23818922</value>
+  </data>
+  <data name="Label65.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: center; vertical-align: top; ddo-char-set: 1; ddo-shrink-to-fit: none</value>
+  </data>
+  <data name="Label65.Text" xml:space="preserve">
+    <value>現在残高</value>
+  </data>
+  <data name="Label65.Top" type="System.Single, mscorlib">
+    <value>0.6889764</value>
+  </data>
+  <data name="Label65.Width" type="System.Single, mscorlib">
+    <value>0.73307085</value>
+  </data>
+  <data name="Label66.Height" type="System.Single, mscorlib">
+    <value>0.266141772</value>
+  </data>
+  <data name="Label66.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label66.Left" type="System.Single, mscorlib">
+    <value>4.661024</value>
+  </data>
+  <data name="Label66.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: center; vertical-align: top; ddo-char-set: 1; ddo-shrink-to-fit: none</value>
+  </data>
+  <data name="Label66.Text" xml:space="preserve">
+    <value>今回請求</value>
+  </data>
+  <data name="Label66.Top" type="System.Single, mscorlib">
+    <value>0.6889764</value>
+  </data>
+  <data name="Label66.Width" type="System.Single, mscorlib">
+    <value>0.753543854</value>
+  </data>
+  <data name="Label67.Height" type="System.Single, mscorlib">
+    <value>0.266141772</value>
+  </data>
+  <data name="Label67.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label67.Left" type="System.Single, mscorlib">
+    <value>5.3996067</value>
+  </data>
+  <data name="Label67.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: center; text-justify: auto; vertical-align: top; ddo-char-set: 1; ddo-shrink-to-fit: none</value>
+  </data>
+  <data name="Label67.Text" xml:space="preserve">
+    <value>前回請求</value>
+  </data>
+  <data name="Label67.Top" type="System.Single, mscorlib">
+    <value>0.6889764</value>
+  </data>
+  <data name="Label67.Width" type="System.Single, mscorlib">
+    <value>0.753543854</value>
+  </data>
+  <data name="Label68.Height" type="System.Single, mscorlib">
+    <value>0.266141772</value>
+  </data>
+  <data name="Label68.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label68.Left" type="System.Single, mscorlib">
+    <value>7.544883</value>
+  </data>
+  <data name="Label68.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: center; text-justify: auto; vertical-align: top; white-space: inherit; ddo-char-set: 128; ddo-shrink-to-fit: none; ddo-wrap-mode: char-wrap</value>
+  </data>
+  <data name="Label68.Text" xml:space="preserve">
+    <value>最終　　入金日</value>
+  </data>
+  <data name="Label68.Top" type="System.Single, mscorlib">
+    <value>0.6889764</value>
+  </data>
+  <data name="Label68.Width" type="System.Single, mscorlib">
+    <value>0.5362209</value>
+  </data>
+  <data name="Label69.Height" type="System.Single, mscorlib">
+    <value>0.266141772</value>
+  </data>
+  <data name="Label69.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label69.Left" type="System.Single, mscorlib">
+    <value>6.78189</value>
+  </data>
+  <data name="Label69.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: center; vertical-align: top; ddo-char-set: 1; ddo-shrink-to-fit: none</value>
+  </data>
+  <data name="Label69.Text" xml:space="preserve">
+    <value>過去分</value>
+  </data>
+  <data name="Label69.Top" type="System.Single, mscorlib">
+    <value>0.6889764</value>
+  </data>
+  <data name="Label69.Width" type="System.Single, mscorlib">
+    <value>0.753543854</value>
+  </data>
+  <data name="Label73.Height" type="System.Single, mscorlib">
+    <value>0.266141772</value>
+  </data>
+  <data name="Label73.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label73.Left" type="System.Single, mscorlib">
+    <value>8.088189</value>
+  </data>
+  <data name="Label73.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: center; vertical-align: top; white-space: inherit; ddo-char-set: 128; ddo-shrink-to-fit: none; ddo-wrap-mode: char-wrap</value>
+  </data>
+  <data name="Label73.Text" xml:space="preserve">
+    <value>最終　　販売日</value>
+  </data>
+  <data name="Label73.Top" type="System.Single, mscorlib">
+    <value>0.6889764</value>
+  </data>
+  <data name="Label73.Width" type="System.Single, mscorlib">
+    <value>0.5362209</value>
+  </data>
+  <data name="TextBox1.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox1.Height" type="System.Single, mscorlib">
+    <value>0.1968504</value>
+  </data>
+  <data name="TextBox1.Left" type="System.Single, mscorlib">
+    <value>0.7740158</value>
+  </data>
+  <data name="TextBox1.OutputFormat" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox1.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TextBox1.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox1.Text" xml:space="preserve">
+    <value>9999</value>
+  </data>
+  <data name="TextBox1.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox1.Width" type="System.Single, mscorlib">
+    <value>0.291732252</value>
+  </data>
+  <data name="TextBox34.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox34.Height" type="System.Single, mscorlib">
+    <value>0.1968504</value>
+  </data>
+  <data name="TextBox34.Left" type="System.Single, mscorlib">
+    <value>1.06141734</value>
+  </data>
+  <data name="TextBox34.OutputFormat" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox34.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: left; vertical-align: middle; white-space: nowrap; ddo-char-set: 128; ddo-shrink-to-fit: true; ddo-wrap-mode: nowrap</value>
+  </data>
+  <data name="TextBox34.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox34.Text" xml:space="preserve">
+    <value>XXXXXXXXX1XXXXXXXXX2XXXXXXXXX3XXXXXXXXX4XXXXXXXXX5XXXXXXXXX6</value>
+  </data>
+  <data name="TextBox34.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox34.Width" type="System.Single, mscorlib">
+    <value>1.20196879</value>
+  </data>
+  <data name="Line5.Height" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line5.Left" type="System.Single, mscorlib">
+    <value>1.28522515E-07</value>
+  </data>
+  <data name="Line5.Top" type="System.Single, mscorlib">
+    <value>0.649606347</value>
+  </data>
+  <data name="Line5.Width" type="System.Single, mscorlib">
+    <value>10.6102362</value>
+  </data>
+  <data name="Line6.Height" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line6.Left" type="System.Single, mscorlib">
+    <value>0.01968504</value>
+  </data>
+  <data name="Line6.Top" type="System.Single, mscorlib">
+    <value>0.984252</value>
+  </data>
+  <data name="Line6.Width" type="System.Single, mscorlib">
+    <value>10.6102362</value>
+  </data>
+  <data name="TXT_数量.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TXT_数量.Height" type="System.Single, mscorlib">
+    <value>0.1968504</value>
+  </data>
+  <data name="TXT_数量.Left" type="System.Single, mscorlib">
+    <value>2.23818922</value>
+  </data>
+  <data name="TXT_数量.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TXT_数量.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TXT_数量.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TXT_数量.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TXT_数量.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TXT_数量.Width" type="System.Single, mscorlib">
+    <value>0.753543854</value>
+  </data>
+  <data name="TextBox7.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox7.Height" type="System.Single, mscorlib">
+    <value>0.1968504</value>
+  </data>
+  <data name="TextBox7.Left" type="System.Single, mscorlib">
+    <value>7.544883</value>
+  </data>
+  <data name="TextBox7.OutputFormat" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox7.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TextBox7.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox7.Text" xml:space="preserve">
+    <value>99/99/99</value>
+  </data>
+  <data name="TextBox7.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox7.Width" type="System.Single, mscorlib">
+    <value>0.5362209</value>
+  </data>
+  <data name="Label6.Height" type="System.Single, mscorlib">
+    <value>0.266141772</value>
+  </data>
+  <data name="Label6.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label6.Left" type="System.Single, mscorlib">
+    <value>0.3948819</value>
+  </data>
+  <data name="Label6.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: left; vertical-align: top; ddo-char-set: 1; ddo-shrink-to-fit: none</value>
+  </data>
+  <data name="Label6.Text" xml:space="preserve">
+    <value>得意先名</value>
+  </data>
+  <data name="Label6.Top" type="System.Single, mscorlib">
+    <value>0.6889764</value>
+  </data>
+  <data name="Label6.Width" type="System.Single, mscorlib">
+    <value>1.8893702</value>
+  </data>
+  <data name="Label2.Height" type="System.Single, mscorlib">
+    <value>0.266141772</value>
+  </data>
+  <data name="Label2.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label2.Left" type="System.Single, mscorlib">
+    <value>2.97440958</value>
+  </data>
+  <data name="Label2.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: right; vertical-align: top; white-space: nowrap; ddo-char-set: 1; ddo-shrink-to-fit: true; ddo-wrap-mode: nowrap</value>
+  </data>
+  <data name="Label2.Text" xml:space="preserve">
+    <value>締日</value>
+  </data>
+  <data name="Label2.Top" type="System.Single, mscorlib">
+    <value>0.6889764</value>
+  </data>
+  <data name="Label2.Width" type="System.Single, mscorlib">
+    <value>0.2952757</value>
+  </data>
+  <data name="Label3.Height" type="System.Single, mscorlib">
+    <value>0.266141772</value>
+  </data>
+  <data name="Label3.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label3.Left" type="System.Single, mscorlib">
+    <value>3.17480326</value>
+  </data>
+  <data name="Label3.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: center; vertical-align: top; ddo-char-set: 1; ddo-shrink-to-fit: none</value>
+  </data>
+  <data name="Label3.Text" xml:space="preserve">
+    <value>未請求分</value>
+  </data>
+  <data name="Label3.Top" type="System.Single, mscorlib">
+    <value>0.6889764</value>
+  </data>
+  <data name="Label3.Width" type="System.Single, mscorlib">
+    <value>0.753543854</value>
+  </data>
+  <data name="Label4.Height" type="System.Single, mscorlib">
+    <value>0.266141772</value>
+  </data>
+  <data name="Label4.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label4.Left" type="System.Single, mscorlib">
+    <value>3.94921279</value>
+  </data>
+  <data name="Label4.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: center; vertical-align: top; white-space: inherit; ddo-char-set: 1; ddo-shrink-to-fit: none; ddo-wrap-mode: char-wrap</value>
+  </data>
+  <data name="Label4.Text" xml:space="preserve">
+    <value>　前入金　　・過入金</value>
+  </data>
+  <data name="Label4.Top" type="System.Single, mscorlib">
+    <value>0.6889764</value>
+  </data>
+  <data name="Label4.Width" type="System.Single, mscorlib">
+    <value>0.753543854</value>
+  </data>
+  <data name="Label8.Height" type="System.Single, mscorlib">
+    <value>0.266141772</value>
+  </data>
+  <data name="Label8.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label8.Left" type="System.Single, mscorlib">
+    <value>8.59882</value>
+  </data>
+  <data name="Label8.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: center; vertical-align: top; white-space: inherit; ddo-char-set: 128; ddo-shrink-to-fit: none; ddo-wrap-mode: char-wrap</value>
+  </data>
+  <data name="Label8.Text" xml:space="preserve">
+    <value>請求書　発行日</value>
+  </data>
+  <data name="Label8.Top" type="System.Single, mscorlib">
+    <value>0.6889764</value>
+  </data>
+  <data name="Label8.Width" type="System.Single, mscorlib">
+    <value>0.5362209</value>
+  </data>
+  <data name="TextBox5.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox5.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox5.Left" type="System.Single, mscorlib">
+    <value>3.00196862</value>
+  </data>
+  <data name="TextBox5.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox5.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: center; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TextBox5.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox5.Text" xml:space="preserve">
+    <value>99</value>
+  </data>
+  <data name="TextBox5.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox5.Width" type="System.Single, mscorlib">
+    <value>0.212204337</value>
+  </data>
+  <data name="TextBox6.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox6.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox6.Left" type="System.Single, mscorlib">
+    <value>3.17480326</value>
+  </data>
+  <data name="TextBox6.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox6.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TextBox6.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox6.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox6.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox6.Width" type="System.Single, mscorlib">
+    <value>0.753543854</value>
+  </data>
+  <data name="TextBox10.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox10.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox10.Left" type="System.Single, mscorlib">
+    <value>3.94921279</value>
+  </data>
+  <data name="TextBox10.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox10.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TextBox10.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox10.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox10.Top" type="System.Single, mscorlib">
+    <value>0.00472441</value>
+  </data>
+  <data name="TextBox10.Width" type="System.Single, mscorlib">
+    <value>0.753543854</value>
+  </data>
+  <data name="TextBox11.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox11.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox11.Left" type="System.Single, mscorlib">
+    <value>4.661024</value>
+  </data>
+  <data name="TextBox11.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox11.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TextBox11.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox11.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox11.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox11.Width" type="System.Single, mscorlib">
+    <value>0.753543854</value>
+  </data>
+  <data name="TextBox12.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox12.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox12.Left" type="System.Single, mscorlib">
+    <value>5.3996067</value>
+  </data>
+  <data name="TextBox12.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox12.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TextBox12.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox12.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox12.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox12.Width" type="System.Single, mscorlib">
+    <value>0.753543854</value>
+  </data>
+  <data name="TextBox13.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox13.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox13.Left" type="System.Single, mscorlib">
+    <value>6.78189</value>
+  </data>
+  <data name="TextBox13.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox13.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TextBox13.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox13.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox13.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox13.Width" type="System.Single, mscorlib">
+    <value>0.753543854</value>
+  </data>
+  <data name="TextBox14.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox14.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox14.Left" type="System.Single, mscorlib">
+    <value>8.088189</value>
+  </data>
+  <data name="TextBox14.OutputFormat" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox14.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TextBox14.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox14.Text" xml:space="preserve">
+    <value>99/99/99</value>
+  </data>
+  <data name="TextBox14.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox14.Width" type="System.Single, mscorlib">
+    <value>0.5362209</value>
+  </data>
+  <data name="TextBox15.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox15.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox15.Left" type="System.Single, mscorlib">
+    <value>8.59882</value>
+  </data>
+  <data name="TextBox15.OutputFormat" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox15.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TextBox15.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox15.Text" xml:space="preserve">
+    <value>99/99/99</value>
+  </data>
+  <data name="TextBox15.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox15.Width" type="System.Single, mscorlib">
+    <value>0.5362209</value>
+  </data>
+  <data name="TextBox16.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox16.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox16.Left" type="System.Single, mscorlib">
+    <value>9.135827</value>
+  </data>
+  <data name="TextBox16.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox16.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TextBox16.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox16.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox16.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox16.Width" type="System.Single, mscorlib">
+    <value>0.753543854</value>
+  </data>
+  <data name="TextBox17.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox17.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox17.Left" type="System.Single, mscorlib">
+    <value>9.885827</value>
+  </data>
+  <data name="TextBox17.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox17.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TextBox17.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox17.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox17.Top" type="System.Single, mscorlib">
+    <value>0.002362205</value>
+  </data>
+  <data name="TextBox17.Width" type="System.Single, mscorlib">
+    <value>0.7535438</value>
+  </data>
+  <data name="Label7.Height" type="System.Single, mscorlib">
+    <value>0.266141772</value>
+  </data>
+  <data name="Label7.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label7.Left" type="System.Single, mscorlib">
+    <value>9.135827</value>
+  </data>
+  <data name="Label7.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: center; vertical-align: top; ddo-char-set: 1; ddo-shrink-to-fit: none</value>
+  </data>
+  <data name="Label7.Text" xml:space="preserve">
+    <value>手形残</value>
+  </data>
+  <data name="Label7.Top" type="System.Single, mscorlib">
+    <value>0.6889764</value>
+  </data>
+  <data name="Label7.Width" type="System.Single, mscorlib">
+    <value>0.753543854</value>
+  </data>
+  <data name="Label9.Height" type="System.Single, mscorlib">
+    <value>0.266141772</value>
+  </data>
+  <data name="Label9.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label9.Left" type="System.Single, mscorlib">
+    <value>9.901182</value>
+  </data>
+  <data name="Label9.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: center; vertical-align: top; ddo-char-set: 1; ddo-shrink-to-fit: none</value>
+  </data>
+  <data name="Label9.Text" xml:space="preserve">
+    <value>総債権残</value>
+  </data>
+  <data name="Label9.Top" type="System.Single, mscorlib">
+    <value>0.6889764</value>
+  </data>
+  <data name="Label9.Width" type="System.Single, mscorlib">
+    <value>0.6826772</value>
+  </data>
+  <data name="TextBox2.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox2.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox2.Left" type="System.Single, mscorlib">
+    <value>0.0377950668</value>
+  </data>
+  <data name="TextBox2.OutputFormat" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox2.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TextBox2.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox2.Text" xml:space="preserve">
+    <value>9999</value>
+  </data>
+  <data name="TextBox2.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox2.Width" type="System.Single, mscorlib">
+    <value>0.31496048</value>
+  </data>
+  <data name="TextBox3.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox3.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox3.Left" type="System.Single, mscorlib">
+    <value>0.3700781</value>
+  </data>
+  <data name="TextBox3.OutputFormat" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox3.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: left; vertical-align: middle; white-space: nowrap; ddo-char-set: 128; ddo-shrink-to-fit: true; ddo-wrap-mode: nowrap</value>
+  </data>
+  <data name="TextBox3.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox3.Text" xml:space="preserve">
+    <value>XXXXXXXXX1</value>
+  </data>
+  <data name="TextBox3.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox3.Width" type="System.Single, mscorlib">
+    <value>0.392913342</value>
+  </data>
+  <data name="TextBox4.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox4.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox4.Left" type="System.Single, mscorlib">
+    <value>2.23818922</value>
+  </data>
+  <data name="TextBox4.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox4.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; white-space: nowrap; ddo-char-set: 128; ddo-shrink-to-fit: true; ddo-wrap-mode: nowrap</value>
+  </data>
+  <data name="TextBox4.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox4.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox4.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox4.Width" type="System.Single, mscorlib">
+    <value>0.7535438</value>
+  </data>
+  <data name="TextBox20.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox20.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox20.Left" type="System.Single, mscorlib">
+    <value>3.17480326</value>
+  </data>
+  <data name="TextBox20.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox20.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; white-space: nowrap; ddo-char-set: 128; ddo-shrink-to-fit: true; ddo-wrap-mode: nowrap</value>
+  </data>
+  <data name="TextBox20.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox20.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox20.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox20.Width" type="System.Single, mscorlib">
+    <value>0.7535438</value>
+  </data>
+  <data name="TextBox21.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox21.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox21.Left" type="System.Single, mscorlib">
+    <value>3.94921279</value>
+  </data>
+  <data name="TextBox21.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox21.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; white-space: nowrap; ddo-char-set: 128; ddo-shrink-to-fit: true; ddo-wrap-mode: nowrap</value>
+  </data>
+  <data name="TextBox21.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox21.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox21.Top" type="System.Single, mscorlib">
+    <value>0.004724413</value>
+  </data>
+  <data name="TextBox21.Width" type="System.Single, mscorlib">
+    <value>0.7535438</value>
+  </data>
+  <data name="TextBox22.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox22.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox22.Left" type="System.Single, mscorlib">
+    <value>4.661024</value>
+  </data>
+  <data name="TextBox22.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox22.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; white-space: nowrap; ddo-char-set: 128; ddo-shrink-to-fit: true; ddo-wrap-mode: nowrap</value>
+  </data>
+  <data name="TextBox22.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox22.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox22.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox22.Width" type="System.Single, mscorlib">
+    <value>0.7535438</value>
+  </data>
+  <data name="TextBox23.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox23.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox23.Left" type="System.Single, mscorlib">
+    <value>5.3996067</value>
+  </data>
+  <data name="TextBox23.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox23.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; white-space: nowrap; ddo-char-set: 128; ddo-shrink-to-fit: true; ddo-wrap-mode: nowrap</value>
+  </data>
+  <data name="TextBox23.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox23.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox23.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox23.Width" type="System.Single, mscorlib">
+    <value>0.7535438</value>
+  </data>
+  <data name="TextBox24.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox24.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox24.Left" type="System.Single, mscorlib">
+    <value>6.770867</value>
+  </data>
+  <data name="TextBox24.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox24.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; white-space: nowrap; ddo-char-set: 128; ddo-shrink-to-fit: true; ddo-wrap-mode: nowrap</value>
+  </data>
+  <data name="TextBox24.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox24.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox24.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox24.Width" type="System.Single, mscorlib">
+    <value>0.7535438</value>
+  </data>
+  <data name="TextBox27.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox27.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox27.Left" type="System.Single, mscorlib">
+    <value>9.124802</value>
+  </data>
+  <data name="TextBox27.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox27.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; white-space: nowrap; ddo-char-set: 128; ddo-shrink-to-fit: true; ddo-wrap-mode: nowrap</value>
+  </data>
+  <data name="TextBox27.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox27.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox27.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox27.Width" type="System.Single, mscorlib">
+    <value>0.7535438</value>
+  </data>
+  <data name="TextBox28.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox28.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox28.Left" type="System.Single, mscorlib">
+    <value>9.874802</value>
+  </data>
+  <data name="TextBox28.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox28.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; white-space: nowrap; ddo-char-set: 128; ddo-shrink-to-fit: true; ddo-wrap-mode: nowrap</value>
+  </data>
+  <data name="TextBox28.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox28.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox28.Top" type="System.Single, mscorlib">
+    <value>0.00236220658</value>
+  </data>
+  <data name="TextBox28.Width" type="System.Single, mscorlib">
+    <value>0.7535438</value>
+  </data>
+  <data name="Label1.Height" type="System.Single, mscorlib">
+    <value>0.266141772</value>
+  </data>
+  <data name="Label1.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label1.Left" type="System.Single, mscorlib">
+    <value>6.111418</value>
+  </data>
+  <data name="Label1.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: right; text-justify: auto; vertical-align: top; ddo-char-set: 1; ddo-shrink-to-fit: none</value>
+  </data>
+  <data name="Label1.Text" xml:space="preserve">
+    <value>前前回請求</value>
+  </data>
+  <data name="Label1.Top" type="System.Single, mscorlib">
+    <value>0.697244167</value>
+  </data>
+  <data name="Label1.Width" type="System.Single, mscorlib">
+    <value>0.7535438</value>
+  </data>
+  <data name="TextBox9.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox9.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox9.Left" type="System.Single, mscorlib">
+    <value>6.111418</value>
+  </data>
+  <data name="TextBox9.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox9.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; ddo-char-set: 128</value>
+  </data>
+  <data name="TextBox9.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox9.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox9.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox9.Width" type="System.Single, mscorlib">
+    <value>0.7535438</value>
+  </data>
+  <data name="TextBox18.DistinctField" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox18.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="TextBox18.Left" type="System.Single, mscorlib">
+    <value>6.100788</value>
+  </data>
+  <data name="TextBox18.OutputFormat" xml:space="preserve">
+    <value>#,##0</value>
+  </data>
+  <data name="TextBox18.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; text-align: right; vertical-align: middle; white-space: nowrap; ddo-char-set: 128; ddo-shrink-to-fit: true; ddo-wrap-mode: nowrap</value>
+  </data>
+  <data name="TextBox18.SummaryGroup" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox18.Text" xml:space="preserve">
+    <value>999,999,999</value>
+  </data>
+  <data name="TextBox18.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBox18.Width" type="System.Single, mscorlib">
+    <value>0.7535438</value>
+  </data>
+  <data name="Line1.Height" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line1.Left" type="System.Single, mscorlib">
+    <value>0.01968504</value>
+  </data>
+  <data name="Line1.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Line1.Width" type="System.Single, mscorlib">
+    <value>10.610239</value>
+  </data>
+  <data name="Label10.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="Label10.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label10.Left" type="System.Single, mscorlib">
+    <value>1.61771667</value>
+  </data>
+  <data name="Label10.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: center; vertical-align: middle; ddo-char-set: 1; ddo-shrink-to-fit: none</value>
+  </data>
+  <data name="Label10.Text" xml:space="preserve">
+    <value>総合計</value>
+  </data>
+  <data name="Label10.Top" type="System.Single, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Label10.Width" type="System.Single, mscorlib">
+    <value>0.606693149</value>
+  </data>
+  <data name="Label11.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="Label11.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label11.Left" type="System.Single, mscorlib">
+    <value>0.0240158681</value>
+  </data>
+  <data name="Label11.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: left; vertical-align: middle; ddo-char-set: 1; ddo-shrink-to-fit: none</value>
+  </data>
+  <data name="Label11.Text" xml:space="preserve">
+    <value>年月日：</value>
+  </data>
+  <data name="Label11.Top" type="System.Single, mscorlib">
+    <value>0.4326772</value>
+  </data>
+  <data name="Label11.Width" type="System.Single, mscorlib">
+    <value>0.549606264</value>
+  </data>
+  <data name="Label12.Height" type="System.Single, mscorlib">
+    <value>0.196850419</value>
+  </data>
+  <data name="Label12.HyperLink" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="Label12.Left" type="System.Single, mscorlib">
+    <value>0.6248032</value>
+  </data>
+  <data name="Label12.Style" xml:space="preserve">
+    <value>color: Black; font-family: ＭＳ ゴシック; font-size: 9pt; font-weight: normal; text-align: left; vertical-align: middle; ddo-char-set: 1; ddo-shrink-to-fit: none</value>
+  </data>
+  <data name="Label12.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Label12.Top" type="System.Single, mscorlib">
+    <value>0.4393701</value>
+  </data>
+  <data name="Label12.Width" type="System.Single, mscorlib">
+    <value>1.09645689</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="$this.ScriptEditorPositionForUndo" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>0, 0</value>
+  </metadata>
+  <metadata name="$this.ScriptEditorPositionForRedo" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>0, 0</value>
+  </metadata>
+</root>
